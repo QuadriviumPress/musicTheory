@@ -4,6 +4,8 @@ title: "Composing a first-species counterpoint"
 
 # Composing a first-species counterpoint
 
+[Practice](#review-020-practice)
+
 Counterpoint is the mediation of two or more musical *lines* into a meaningful and pleasing *whole*. In first-species counterpoint, we not only write a smooth melody that has its own integrity of shape, variety, and goal-directed motion, but we also write a second melody that contains these traits. Further, and most importantly, we combine these melodies to create a whole texture that is smooth, exhibits variety and goal-oriented motion, and in which these melodies both maintain their independence and fuse together into consonant *simultaneities* (the general term for two or more notes sounding at the same time).
 
 In first species counterpoint, we begin with a *cantus firmus* (new or existing) and compose a single new line—called the *counterpoint*—above or below the cantus firmus. That new line contains one note for every note in the cantus: both the cantus firmus and the counterpoint will be all whole notes. Thus, first species is sometimes called one-against-one or 1:1 counterpoint.
@@ -59,6 +61,7 @@ In the following video, I illustrate the process of composing a first-species co
 
 <iframe src="https://player.vimeo.com/video/56828309" width="500" height="281" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe><br/>
 
+(review-020-practice)=
 ## Practice
 
 Before composing a first-species exercise from scratch, try the following practice exercises. Each has one or two errors. Try to find the error(s), and recompose the exercise to create a well formed exercise. (Note: the alto-clef part is the *cantus firmus*. Only change the counterpoint line.) Be sure to listen to and perform the exercises, both as they are written, and as you make changes. Your ear may already be able to direct you to errors. If not, use the principles outlined above one-by-one to search for errors. Once you identify an error, be sure to listen several times, singing along with one line or the other, to train your ear to recognize the problem.

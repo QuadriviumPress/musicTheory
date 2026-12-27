@@ -4,6 +4,8 @@ title: "Chromatic solfège syllables and sequentials"
 
 # Chromatic solfège syllables and sequentials
 
+[Exercises to build fluency](#review-016-practice)
+
 ## Chromatically raised pitches
 
 In a major key, *mi* and *ti* form a semitone with the pitches above them in the scale. As a result, they are not usually chromatically raised. The other scale degrees—*d*, *re*, *fa*, *sol*, and *la*—can all be raised by semitone without reproducing another tone in the scale. In each case, the vowel of the solfège syllable is changed to "i" to reflect the higher pitch. *Do* becomes *di*, *re* becomes *ri*, and so on. 
@@ -30,6 +32,7 @@ Following is a descending chromatic scale, using the lowered syllables for chrom
 
 Because *ti* and *la* belong to minor, and because *fa* is rarely ever chromatically lowered in a tonal context, the descending chromatic syllables in minor are the same as in major.
 
+(review-016-practice)=
 ## Exercises to build fluency
 
 Like the [melodic sequentials](ch-017-melodic-sequentials.md) for diatonic solfège syllables, some basic exercises can help build fluidity with chromatic syllables. 

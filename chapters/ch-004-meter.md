@@ -4,6 +4,8 @@ title: "Meter and time signatures"
 
 # Meter and time signatures
 
+[Examples](#review-004-practice)
+
 Meter involves the way multiple pulse layers work together to organize music in time. Standard meters in Western music can be classified into *simple meters* and *compound meters*, as well as *duple*, *triple*, and *quadruple* meters. 
 
 Duple, triple, and quadruple classifications result from the relationship between the counting pulse and the pulses that are *slower* than the counting pulse. In other words, it is a question of *grouping*: how many beats occur in each bar. If counting-pulse beats group into twos, we have duple meter; groups of three, triple meter; groups of four, quadruple meter. Conducting patterns are determined based on these classifications. 
@@ -52,6 +54,7 @@ Following are the musical examples referenced in the above videos:
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:40J9dEDG0unV6LyYOHfMi9" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><p class="caption">"The Tourist," Radiohead</p>
 
+(review-004-practice)=
 ## Examples
 
 ### Simple duple meter

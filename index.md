@@ -25,5 +25,8 @@ technical support for its interactive notation modules came from
 - Browse the [complete table of contents](chapters/ch-002-contents.md).
 - Begin with [Basic notation](chapters/ch-003-basic-notation.md).
 
+For practice, try the [chromatic solfège exercises](#review-016-practice)
+or [write a first-species counterpoint](#review-020-practice).
+
 The text is licensed under [CC BY-SA 4.0](LICENSE-CONTENT.md), so it can be
 shared and adapted with attribution under the same license.

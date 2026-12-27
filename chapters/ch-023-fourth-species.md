@@ -4,6 +4,8 @@ title: "Composing a fourth-species counterpoint"
 
 # Composing a fourth-species counterpoint
 
+[Exercise](#review-023-practice)
+
 In fourth-species counterpoint, the counterpoint line and cantus firmus both move once per bar, but they are rhythmically offset from each other by a half note. (Think syncopation on the bar level.) The counterpoint line will be notated in half notes, with each weak-beat half note tied across the bar line to the following strong beat. This arrangement means that in pure fourth-species counterpoint, the two lines always move in oblique motion. It also introduces a new kind of dissonance: the *suspension*. 
 
 ## The suspension
@@ -61,6 +63,7 @@ In the following videos, I illustrate the process of composing a fourth-species 
 
 <iframe src="https://player.vimeo.com/video/58488043" width="500" height="281" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe> <p><a href="http://vimeo.com/58488043">Composing a fourth-species counterpoint below the cantus firmus</a> from <a href="http://vimeo.com/user11692346">Kris Shaffer</a> on <a href="http://vimeo.com">Vimeo</a>.</p>
 
+(review-023-practice)=
 ## Exercise
 
 The following is a model fourth-species composition. In it, there is a single example of a "rule" being "broken." Find it, and attempt to recompose the exercise. Can you make a "correct" solution that is more musically satisfying than the original? If not, why do you think that is?
