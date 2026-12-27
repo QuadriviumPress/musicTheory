@@ -11,7 +11,7 @@ archived at the
 The original text and media are licensed under the
 [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/),
 except where an individual item states otherwise. This MyST migration preserves
-that license. See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+that license. See [LICENSE-CONTENT.md](https://github.com/QuadriviumPress/musicTheory/blob/main/LICENSE-CONTENT.md).
 
 ## MyST edition
 

@@ -183,6 +183,8 @@ project:
         - file: chapters/ch-123-gdrive.md
         - file: chapters/ch-124-add-cc.md
         - file: chapters/ch-125-link-to-twitter.md
+    - file: SOURCES.md
+      searchable: false
 site:
   template: book-theme
   title: Open Music Theory
@@ -192,11 +194,10 @@ site:
     logo_dark: images/logo-dark.svg
     logo_alt: Open Music Theory mark
     logo_text: Open Music Theory
-    logo_url: /
     style: css/custom.css
     hide_authors: false
   nav:
     - title: Book catalogue
       url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
-      url: https://github.com/QuadriviumPress/musicTheory/blob/main/SOURCES.md
+      url: /sources

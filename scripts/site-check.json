@@ -1,6 +1,7 @@
 {
   "search": {
-    "ch-001-about": true
+    "ch-001-about": true,
+    "sources": false
   },
   "maxWebBytes": 99000000,
   "maxExportBytes": 1000000

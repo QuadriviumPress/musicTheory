@@ -35,7 +35,7 @@ for (const file of tocFiles) {
   }
 }
 
-if (tocFiles.length !== 126) errors.push(`Expected 126 site pages, found ${tocFiles.length}`);
+if (tocFiles.length !== 127) errors.push(`Expected 127 site pages, found ${tocFiles.length}`);
 if (errors.length) throw new Error(errors.join('\n'));
 
 console.log(`Book structure, ${tocFiles.length} TOC pages, and old/ independence are valid.`);
