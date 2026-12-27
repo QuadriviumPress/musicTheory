@@ -14,7 +14,7 @@ Schemata have both *internal defining characteristics* and *normative placements
 
 ### “The Meyer”
 
-[![](../assets/graphics/form/meyer.png)](../assets/graphics/form/meyer.png)
+[![The Meyer pattern pairs two strong-to-weak gestures. The second moves from dominant to tonic.](../assets/graphics/form/meyer.png)](../assets/graphics/form/meyer.png)
 
 A Meyer is an archetypal “opening” schema in the galant style that prolongs the tonic contrapuntally. It begins and closes on a tonic chord, with non-tonic sonorities occurring in the middle two stages. Because the Meyer closes with mi/me in the top voice, it is not so strong as to imply the finality we associate with a cadence. So it works well at the beginning of a theme. This melodic skeleton is the most important feature of the Meyer, and occurs invariably even when the bass is somewhat altered.
 
@@ -27,7 +27,7 @@ A fairly exhaustive list of opening schemata can be found on the [Galant schemat
 
 ### “The Prinner”
 
-[![](../assets/graphics/form/prinner.png)](../assets/graphics/form/prinner.png)
+[![The Prinner descends in parallel thirds over four positions with an optional dominant before the final tonic.](../assets/graphics/form/prinner.png)](../assets/graphics/form/prinner.png)
 
 The Prinner is a typical response to an opening schema. It often occurs in a sentence (or a hybrid theme type) as the continuation phrase. Or if the harmonic rhythm is quicker, it may be used as the basis for a contrasting idea in an antecedent or consequent phrase.
 

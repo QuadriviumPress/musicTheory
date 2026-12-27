@@ -10,8 +10,8 @@ The complement of any *n-chord* is always a *12-n*  chord. Thus, a trichord's co
 
 Below you'll see the trichord [0,1,2]. Its *literal complement* is all of the notes not a part of it: [3,4,5,6,7,8,9,T,E]. When we put both of those pitch-class sets in prime form, the two are said to be *abstract complement*:
 
-[![](../assets/graphics/postTonal/complements.png)](../assets/graphics/postTonal/complements.png)
+[![Two literal complements partition all twelve pitch classes. The lower line gives the corresponding prime forms.](../assets/graphics/postTonal/complements.png)](../assets/graphics/postTonal/complements.png)
 
 On the set-class list, _abstract complements _are listed next to one another, and they have a very interesting intervallic relationship, as you can see by comparing their IC vectors. Complementary set classes have a similar "distribution" of intervals. Below, you'll see that the set (012345678) has exactly 6 more of each type of interval class than does its complement (012). That is, except for the tritone. It has only 3 more.
 
-[![](../assets/graphics/postTonal/complementAndItsVector.png)](../assets/graphics/postTonal/complementAndItsVector.png)
+[![Adding six to each interval count except the tritone count, which increases by three, gives the complementary nine-note vector.](../assets/graphics/postTonal/complementAndItsVector.png)](../assets/graphics/postTonal/complementAndItsVector.png)

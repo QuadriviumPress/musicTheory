@@ -1,36 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import process from 'node:process';
-import YAML from 'yaml';
+import { root, pages as tocFiles } from './verify-myst.mjs';
 
-const root = process.cwd();
-const required = ['myst.yml', 'index.md', '.github/workflows/ci.yml', '.github/workflows/deploy.yml', 'pwa/service-worker.js'];
-const missing = required.filter((file) => !fs.existsSync(path.join(root, file)));
-if (missing.length) throw new Error(`Missing required files: ${missing.join(', ')}`);
-
-const config = YAML.parse(fs.readFileSync(path.join(root, 'myst.yml'), 'utf8'));
 const errors = [];
-if (!config.project?.title) errors.push('project.title is required');
-if (!config.project?.short_title) errors.push('project.short_title is required');
-if (config.project?.open_access !== true) errors.push('project.open_access must be true');
-if (!config.project?.github) errors.push('project.github is required');
-if (!Array.isArray(config.project?.toc) || !config.project.toc.length) errors.push('project.toc must contain at least one page');
-
-function collectTocFiles(items) {
-  return items.flatMap((item) => [
-    ...(item.file ? [item.file] : []),
-    ...(Array.isArray(item.children) ? collectTocFiles(item.children) : []),
-  ]);
-}
-
-const tocFiles = collectTocFiles(config.project?.toc ?? []);
-const duplicateTocFiles = tocFiles.filter((file, index) => tocFiles.indexOf(file) !== index);
-if (duplicateTocFiles.length) errors.push(`Duplicate TOC files: ${[...new Set(duplicateTocFiles)].join(', ')}`);
-
-for (const file of tocFiles) {
-  if (!fs.existsSync(path.join(root, file))) errors.push(`TOC file does not exist: ${file}`);
-}
-
 const chapterFiles = fs.readdirSync(path.join(root, 'chapters'))
   .filter((file) => file.endsWith('.md'))
   .map((file) => `chapters/${file}`)

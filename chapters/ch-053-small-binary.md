@@ -9,7 +9,7 @@ The small binary often fulfills a structural role similar to that as the small t
 Small binaries have two parts, each of which is usually repeated. Unlike the ["rounded binary,"](ch-052-small-ternary.md##Binary characteristics) small binaries *do not* include a recapitulation of the material heard in the *first part*.
 
 <figure>	
-  <img src="../assets/graphics/ClassicalThemes/smallBinary.png">
+  <img alt="Small binary form has two repeated parts. After a contrasting middle the second part ends with a closing phrase in the home key." src="../assets/graphics/ClassicalThemes/smallBinary.png">
   <figcaption>The small binary</figcaption>
 </figure> 
 
@@ -23,7 +23,7 @@ The *second part* of a small binary quite often begins like a contrasting middle
 ### An example
 
 <figure>	
-  <img src="../assets/graphics/form/k305.png">
+  <img alt="The second repeated section closes the theme without a full recapitulation of the opening section." src="../assets/graphics/form/k305.png">
   <figcaption>Mozart, Violin Sonata in A major, K. 305</figcaption>
 </figure> 
 

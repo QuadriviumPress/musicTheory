@@ -10,12 +10,12 @@ Hybrid themes mixes the [functional features](ch-055-theme-functions.md) of [sen
 
 Hybrid 1 combines an [antecedent phrase](ch-055-theme-functions.md#antecedent) with a [continuation phrase](ch-055-theme-functions.md#continuation).
 
-<img src="../assets/graphics/ClassicalThemes/hybrid1.svg" onerror="this.src='../assets/graphics/ClassicalThemes/hybrid1.png'">
+<img alt="Hybrid 1 joins an antecedent ending in a weak cadence to a continuation that leads to a second cadence." src="../assets/graphics/ClassicalThemes/hybrid1.svg" onerror="this.src='../assets/graphics/ClassicalThemes/hybrid1.png'">
 
 <!--This results in a complete presentation–continuation–cadential function progression in the antecedent phrase followed by an incomplete continuation–cadential function progression. On the large scale, the antecedent phrase functions like a big presentation function zone (like the presentation phrase does).-->
 
 <figure>	
-  <img src="../assets/graphics/form/k330-ii.png">
+  <img alt="An opening four-measure antecedent gives way to continuation material in the second four measures." src="../assets/graphics/form/k330-ii.png">
   <figcaption>Antecedent + Continuation: Mozart, Piano Sonata in C major, K. 330 II, mm. 1–8</figcaption>
 </figure>
 
@@ -27,10 +27,10 @@ A prototypical example is found in the first eight measures of Mozart's Piano So
 
 Hybrid 2 combines an antecedent phrase with a four-measure cadential progression.
 
-<img src="../assets/graphics/ClassicalThemes/hybrid2.svg" onerror="this.src='../assets/graphics/ClassicalThemes/hybrid2.png'">
+<img alt="Hybrid 2 follows a four-measure antecedent with an extended cadential progression." src="../assets/graphics/ClassicalThemes/hybrid2.svg" onerror="this.src='../assets/graphics/ClassicalThemes/hybrid2.png'">
 
 <figure>	
-  <img src="../assets/graphics/form/haydn-III-66-ii.png">
+  <img alt="The first phrase closes weakly. The second devotes its entire length to a cadential progression." src="../assets/graphics/form/haydn-III-66-ii.png">
   <figcaption>Antecedent + Cadential: Haydn, String Quartet in G major, Hob. III:66, II, mm. 1–8</figcaption>
 </figure>
 
@@ -53,10 +53,10 @@ Just as we sometimes find composers combining different features of the two prim
 
 The third hybrid type strongly resembles the [first hybrid](ch-049-hybrid-themes.md#hybrid-1). Rather than beginning with an initiating antecedent, however, its first phrase is a [CBI](ch-049-hybrid-themes.md#the-compound-basic-idea). Following the CBI, Hybrid 3 concludes with a continuation that ends with a cadence.
 
-<img src="../assets/graphics/ClassicalThemes/hybrid3.svg" onerror="this.src='../assets/graphics/ClassicalThemes/hybrid3.png'">
+<img alt="Hybrid 3 begins with a basic idea and contrasting idea without a cadence, followed by a continuation." src="../assets/graphics/ClassicalThemes/hybrid3.svg" onerror="this.src='../assets/graphics/ClassicalThemes/hybrid3.png'">
 
 <figure>	
-  <img src="../assets/graphics/form/beethoven_op30.png">
+  <img alt="The first four measures carry through without a cadence into a continuation that closes the theme." src="../assets/graphics/form/beethoven_op30.png">
   <figcaption>Compound Basic Idea + Continuation: Beethoven, Violin Sonata, Op. 30, No. 2, III, mm. 1–8</figcaption>
 </figure>
 
@@ -71,10 +71,10 @@ The concluding phrase is a typical continuation expressed through fragmentation,
 
 Hybrid 4 resembles the period, with the exception that the first phrase is comprised of a "compound basic idea" rather than an antecedent. Following the [CBI](ch-049-hybrid-themes.md#the-compound-basic-idea), the concluding phrase expresses the function of a consequent, typically altering the return of the contrasting idea so that the theme ends with a strong cadence.
 
-<img src="../assets/graphics/ClassicalThemes/hybrid4.svg" onerror="this.src='../assets/graphics/ClassicalThemes/hybrid4.png'">
+<img alt="Hybrid 4 pairs a compound basic idea lacking a cadence with a consequent ending in a perfect authentic cadence." src="../assets/graphics/ClassicalThemes/hybrid4.svg" onerror="this.src='../assets/graphics/ClassicalThemes/hybrid4.png'">
 
 <figure>	
-  <img src="../assets/graphics/form/beethoven_18_2.png">
+  <img alt="The quartet restates the opening idea in the consequent and closes more decisively than at the midpoint." src="../assets/graphics/form/beethoven_18_2.png">
   <figcaption>Compound Basic Idea + Consequent: Beethoven, String Quartet in G major, Op. 18/2, IV., mm. 1–8</figcaption>
 </figure>
 

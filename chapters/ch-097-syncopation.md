@@ -40,9 +40,9 @@ Once you have determined the level of syncopation, the duration of the shift, an
 
 Another common rhythmic pattern in pop/rock is to divide a beat (or two beats) into three almost-equal groups. For example, dividing a half note into two dotted-eighth notes and an eighth note (3+3+2). Since this pattern approximates a triplet while still maintaining the simple division of beats by 2, 4, 8, etc., we can call them *fake triplets*.
 
-![](../assets/graphics/syncopation/fakeTripletsBar.png)
+![A tied note crosses the beat, dividing the bar into three nearly equal attacks.](../assets/graphics/syncopation/fakeTripletsBar.png)
 
-![](../assets/graphics/syncopation/fakeTripletsHalfBar.png)
+![Two repetitions of the same unequal three-attack grouping imitate triplets within each half of the bar.](../assets/graphics/syncopation/fakeTripletsHalfBar.png)
 
 Fake triplets are more common than "real" triplets in most pop/rock genres, but both do occur, so take care to distinguish between the two. "Cathedrals" by Jump, Little Children contains examples of both (as well as  some straight syncopation), and is an excellent example for practicing performing and identifying fake and real triplets.
 
@@ -52,7 +52,7 @@ While fake triplets occur most often in 3+3+2 groupings, 3+2+3 and 2+3+3 are als
 
 A related pattern is what we might call *fake sextuplets*. Here the 3+3+2 pattern is doubled, resulting in 3+3+3+3+2+2. 
 
-![](../assets/graphics/syncopation/fakeSextuplets.png)
+![Six attacks grouped across the beat imitate sextuplets using unequal subdivisions and ties.](../assets/graphics/syncopation/fakeSextuplets.png)
 
 In the opening of "Electric Co." by U2, the guitar plays subdivisions (sixteenths) grouped 3+3+3+3+2+2, while the kick drum plays straight beats (quarters) under the hi-hat playing straight subdivisions. 
 

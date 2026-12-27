@@ -6,13 +6,13 @@ title: "Rhythmic values"
 
 Rhythm refers to the combination of long and short durations in time. Durations are notated with either unfilled or filled noteheads. Unfilled noteheads can appear with or without a stem; filled noteheads always appear with a stem. Flags can be added to the stems of filled noteheads; each flag shortens the duration by half. 
 
-<img src="../assets/graphics/durations.png" width="60%">
+<img alt="A branching chart halves each note value in turn from whole note through thirty-second note." src="../assets/graphics/durations.png" width="60%">
 
 ## Rests
 
 Rests represent silence in musical notation. For each durational symbol there exists a corresponding rest. 
 
-<img src="../assets/graphics/rests.png" width="60%">
+<img alt="A branching chart pairs each rest with two rests of half its length, from whole through thirty-second rests." src="../assets/graphics/rests.png" width="60%">
 
 ### Dots and ties
 
@@ -20,10 +20,10 @@ Dots and ties allow for basic durations to be lengthened. A dot occurs after a p
 
 Multiple dots can be added to a duration. Subsequent dots add half the duration of the previous dot. For example, a quarter note with two dots would be equivalent in duration to a quarter, eighth, and sixteenth note. 
 
-<a href="../assets/graphics/dots.png"><img src="../assets/graphics/dots.png" width="50%"></a>
+<a href="../assets/graphics/dots.png"><img alt="A single dot adds half the original duration. A second dot adds another quarter of the original duration." src="../assets/graphics/dots.png" width="50%"></a>
 
 A *tie* lengthens a duration by connecting two adjacent identical pitches. Ties are used to either sustain a pitch beyond the length of a single measure, or to make a particular rhythmic grouping in a measure more clear. 
 
 In the example below, the duration of the first pitch is longer than a single measure, so it is represented by tying the dotted half note, which lasts the full measure, to the first beat of the subsequent measure. 
 
-<a href="../assets/graphics/ties.png"><img src="../assets/graphics/ties.png" width="50%"></a>
+<a href="../assets/graphics/ties.png"><img alt="A tie joins a dotted half note filling a three-four measure to the first beat of the next measure." src="../assets/graphics/ties.png" width="50%"></a>

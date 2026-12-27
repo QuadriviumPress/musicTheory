@@ -18,7 +18,7 @@ Like the passing tone, a complete neighbor tone is a melodic embellishment that 
 
 ## Double Neighbor Figure (DN)
 
-![](../assets/graphics/embellishingTones/doubleNeighbor.png)
+![A circle marks the neighboring notes on opposite sides of the main pitch before its return.](../assets/graphics/embellishingTones/doubleNeighbor.png)
 
 Like the complete neighbor figure, the double neighbor figure begins and ends on the *same* stable tone (typically a chord tone). Between those two instances of the stable tone are two embellishing tones — one a step above and the other a step below the stable tone being embellished. Though individually we may consider each of the two embellishing tones to be incomplete neighbors (below), working together in the double-neighbor figure they balance each other out and create a contiguous whole, with the overall stability of a complete neighbor. A double neighbor figure is typically unaccented.
 
@@ -48,7 +48,7 @@ An anticipation is essentially an otherwise stable tone that comes too early. An
 
 ## Syncopation (SYN)
 
-![](../assets/graphics/embellishingTones/syncopatedNote.png)
+![A circle marks a syncopated note that begins off the beat and continues across the barline.](../assets/graphics/embellishingTones/syncopatedNote.png)
 
 [Syncopation](ch-097-syncopation.md) occurs when a rhythmic pattern that typically occurs on strong beats or strong parts of the beat occurs instead on weak beats or weak parts of the beat. Like the anticipation, the syncopated note is an early arrival — it tends to belong to the chord on the following beat. Unlike the anticipation, the syncopation is tied into a note in that chord; it is not rearticulated. Rather than anticipating a note in the chord that follows, a syncopation is simply an early arrival.
 

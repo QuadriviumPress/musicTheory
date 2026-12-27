@@ -8,7 +8,7 @@ title: "Basic notation"
 
 When written on a staff, a note indicates a pitch and rhythmic value. The notation consists of a *notehead* (either empty or filled in), and optionally can include a *stem*, *beam*, *dot*, or *flag*. 
 
-<img src="../assets/graphics/noteillustration.png" width="50%">
+<img alt="Arrows identify the notehead and stem, the beam joining two notes, and the flag and augmentation dot on a single note." src="../assets/graphics/noteillustration.png" width="50%">
 
 ### Staff
 
@@ -20,7 +20,7 @@ Notes *still* can't convey their pitch information if the staff doesn't include 
 
 Here is the pitch C4 placed on the treble, bass, alto, and tenor clefs.
 
-<img src="../assets/graphics/clefs.png" width="50%" height="50%">
+<img alt="Treble, bass, alto and tenor clefs place middle C below, above, on the middle line and on the fourth line of the staff, respectively." src="../assets/graphics/clefs.png" width="50%" height="50%">
 
 ### Grand staff
 
@@ -30,7 +30,7 @@ The grand staff consists of two staves, one that uses a treble clef, and one tha
 
 When the music's range exceeds what can be written on the staff, extra lines are drawn so that we can still clearly read the pitch. These extra lines are called *ledger lines.* In the example below, From Haydn's Piano Sonata in G (Hob. XVI: 39), Ab5 occurs just above the treble staff in the right hand, and G3 and B3 occur just below the treble staff in the left hand.
 
-<img src ="../assets/graphics/ledgerLines.png" width="80%" height="80%">
+<img alt="Red labels identify pitches on ledger lines above the treble staff, below it and above the bass staff." src ="../assets/graphics/ledgerLines.png" width="80%" height="80%">
 
 ### Accidentals
 
@@ -44,4 +44,4 @@ Accidentals are used to indicate when a pitch has been raised or lowered. They a
 
 The example below shows the symbols for flat, natural, sharp, double sharp, and double flat, respectively.
 
-<img src ="../assets/graphics/accidentals.png" width="50%" height="50%">
+<img alt="Five accidentals in order from left to right, flat, natural, sharp, double sharp and double flat." src ="../assets/graphics/accidentals.png" width="50%" height="50%">

@@ -6,14 +6,14 @@ title: "The sentence"
 
 The prototypical sentence is eight measures long and contains two four-measure phrases. The first of these is called the *presentation phrase* and the second is the *continuation phrase*.
 
-<img src="../assets/graphics/ClassicalThemes/sentence.svg" onerror="this.src='../assets/graphics/ClassicalThemes/sentence.png'">
+<img alt="A sentence begins with two statements of a basic idea without a cadence, then continues toward a cadence." src="../assets/graphics/ClassicalThemes/sentence.svg" onerror="this.src='../assets/graphics/ClassicalThemes/sentence.png'">
 
 ## Presentation phrase (mm. 1–4)
 
 The presentation phrase begins the sentence and has two primary components, one melodic and the other harmonic. Melodically, it contains two repeated *basic ideas* (BI). Harmonically, it prolongs the tonic, by means of either a [subsidiary harmonic progression](ch-039-harmonic-syntax2.md#subsidiary-harmonic-progressions) or [contrapuntal chords](ch-039-harmonic-syntax2.md#contrapuntal-prolongation-passing-chord).
 
 <figure>	
-  <img src="../assets/graphics/form/k283-presentation.png">
+  <img alt="A four-measure presentation pairs a two-measure basic idea with its repetition." src="../assets/graphics/form/k283-presentation.png">
   <figcaption>Presentation: Mozart, K. 283, i., mm. 1–4</figcaption>
 </figure>
 
@@ -40,7 +40,7 @@ Continuation phrases begin with [*continuation function*](ch-055-theme-functions
 - Accelerated harmonic rhythm
 
 <figure>	
-  <img src="../assets/graphics/form/k283.png">
+  <img alt="The opening presentation returns in full context, followed by shorter groups that lead to a cadence." src="../assets/graphics/form/k283.png">
   <figcaption>Presentation + Continuation: Mozart, K. 283, I, mm. 1–10</figcaption>
 </figure>
 

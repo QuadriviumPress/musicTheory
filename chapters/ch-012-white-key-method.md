@@ -14,18 +14,18 @@ Conveniently, there is a lot of repetition of interval size and quality among wh
 
 All of the seconds are *major* except for two: E-F, and B-C, which are *minor*.
 
-<img src="../assets/graphics/intervals/wnm-seconds.png">
+<img alt="Boxes mark the two minor seconds among white-key seconds, E to F and B to C." src="../assets/graphics/intervals/wnm-seconds.png">
 
 All of the thirds are *minor* except for three: C-E, F-A, and G-B, which are *major*.
 
-<img src="../assets/graphics/intervals/wnm-thirds.png">
+<img alt="Boxes mark the major thirds above C, F and G. The remaining white-key thirds are minor." src="../assets/graphics/intervals/wnm-thirds.png">
 
 All of the fourths are *perfect* except for one: F-B, which is *augmented*.
 
-<img src="../assets/graphics/intervals/wnm-fourths.png">
+<img alt="The boxed F to B spans an augmented fourth. The other white-key fourths are perfect." src="../assets/graphics/intervals/wnm-fourths.png">
 
 Believe it or not, you now know *all* of the white-key intervals, as long as you understand the concept of *interval inversion*. For example, if you know that all seconds are major except for E-F and B-C (which are minor), then you know that all *sevenths* are minor except for F-E and C-B (which are major).
 
-<img src="../assets/graphics/intervals/wnm-sevenths.png">
+<img alt="Boxes mark the major sevenths above C and F, inversions of the two minor seconds." src="../assets/graphics/intervals/wnm-sevenths.png">
 
 Once you've mastered the white-key intervals, you can figure out any other interval by adjusting the size accordingly.

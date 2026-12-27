@@ -55,7 +55,7 @@ The following excerpt is from Mozart's Piano Sonata in A Major, K. 331, I., mm. 
 - In contrast, the entire tonic-prolongation zone is made up of *contrapuntal chords* — variable scale degrees in the bass — with the exception of the **I** chord that triggered the tonic function.  
 - The **vi** chord is a root-position chord, but still an embellishing chord, while the <strong>ii<sup>6</sup></strong> is an inverted chord, but still a functional/cadential chord. The difference is not the inversion, but the scale degree of the bass.
 
-[![](../assets/graphics/harmony/k331-reduction.png)](../assets/graphics/harmony/k331-reduction.png)
+[![The reduction below the original passage removes surface ornamentation to reveal the bass motion and chord functions.](../assets/graphics/harmony/k331-reduction.png)](../assets/graphics/harmony/k331-reduction.png)
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:5yfZxPrcN0hjwzU1OKIsdQ" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br/>
 

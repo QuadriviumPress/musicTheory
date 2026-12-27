@@ -32,6 +32,6 @@ A phrase ending with an authentic cadence will have a functional analysis that l
 
 Following is an excerpt from the opening of Haydn's Piano Sonata in C Major, Hob. HVI:21, I. Chords are labeled with Roman numerals and a **T/S/D** functional label for each chord. The tonic prolongation is shown below that with a T followed by a line for the duration of the tonic zone. The cadential progression is comprised of the last tonic chord (m. 4) through **S D T** to the **PAC** in m. 6.
 
-[![](../assets/graphics/harmony/XVI-21-prolongation.png)](../assets/graphics/harmony/XVI-21-prolongation.png)
+[![A line extends the tonic label through the opening measures before the final subdominant, dominant and tonic progression.](../assets/graphics/harmony/XVI-21-prolongation.png)](../assets/graphics/harmony/XVI-21-prolongation.png)
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:6k7Sa5GrujYsn7Ul85gjWQ" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br/>

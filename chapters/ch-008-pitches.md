@@ -34,7 +34,7 @@ Pitches on the alto staff are as follows:
 
 Pitches on the tenor staff are as follows:
 
-<a href="../assets/graphics/pitchesTenor.png"><img src="../assets/graphics/pitchesTenor.png" width="70%"></a>
+<a href="../assets/graphics/pitchesTenor.png"><img alt="A tenor-clef staff labels successive pitches from D3 to D4, with middle C on the fourth line." src="../assets/graphics/pitchesTenor.png" width="70%"></a>
 
 Any accidentals follow the octave designation of the natural pitch with the same generic name. Thus a half step below C4 is C-flat4 (even though it sounds the same as B3), and a half step above C4 is C-sharp4. 
 

@@ -41,7 +41,7 @@ In the following example from Beethoven's Piano Sonata in G minor, Op. 49, No. 1
 
 **Beethoven, Piano Sonata in G minor, Op. 49, No. 1, i**
 
-[![](../assets/graphics/form/TR.png)](../assets/graphics/form/TR.png)
+[![The opening resembles another presentation before the continuation takes on the role of a transition.](../assets/graphics/form/TR.png)](../assets/graphics/form/TR.png)
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:5NSEaoEaSNdD3XQM54e0C6" width="300" height="80" frameborder="0" allowtransparency="true"></iframe>
 

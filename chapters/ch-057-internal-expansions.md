@@ -14,7 +14,7 @@ Music in the classical tradition was quite often less subservient to the two- an
 When a two-measure basic idea or contrasting idea is expanded, that expansion is often accomplished through motivic repetition within the basic idea: a motive or other small melodic figure is repeated, either exactly or with simple embellishment, causing the overall length of the sub-phrase to be larger than the expected.  
 
 <figure>	
-  <img src="../assets/graphics/form/k494.png">
+  <img alt="A small figure repeats within the basic idea, lengthening the opening group." src="../assets/graphics/form/k494.png">
   <figcaption>Sub-phrase Expansion: Mozart, Rondo, K. 494, mm. 1–12</figcaption>
 </figure>
 	
@@ -31,7 +31,7 @@ In other words, [*irregular lengths*](ch-057-internal-expansions.md#non-standard
 Phrases are often expanded by repetition as well—most often in the concluding portion of a theme as a means to delay cadential arrival.
 		
 <figure>	
-  <img src="../assets/graphics/form/op2no3.png">
+  <img alt="The closing portion of the phrase repeats, postponing the stronger cadence." src="../assets/graphics/form/op2no3.png">
   <figcaption>Phrase Expansion: Beethoven, Piano Sonata, Op. 2, No. 3</figcaption>
 </figure>
 	
@@ -44,7 +44,7 @@ The main theme's first eight measures form a simple sentence. But at the moment 
 In the example above, the cadence in m. 8 gave rise to an expansion because as it was weaker than expected. ([Primary themes](ch-062-sonata-thematic-modules.md#primary-theme-module-p) rarely conclude with IACs.) This is one of the most common musical motivations for a phrase expansion. In addition to IACs, deceptive cadences can lead to expanded phrases, and not uncommonly, an expected cadence never materializes at all—an event often called an "evaded cadence."
 
 <figure>	
-  <img src="../assets/graphics/form/k309.png">
+  <img alt="A further attempt at the closing gesture extends the phrase past its expected ending." src="../assets/graphics/form/k309.png">
   <figcaption>Phrase Expansion: Mozart, Piano Sonata in C major, K. 309, III</figcaption>
 </figure>
 

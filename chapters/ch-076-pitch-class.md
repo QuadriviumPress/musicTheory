@@ -26,7 +26,7 @@ Pitch classes are *pitches* under octave equivalence that are also spelled the s
 
 **Pitch Space**
 
-[![](../assets/graphics/postTonal/Pitch-Space.jpg)](../assets/graphics/postTonal/Pitch-Space.jpg)
+[![A pitch line connects two pitches one octave apart. They occupy different positions but share a pitch class.](../assets/graphics/postTonal/Pitch-Space.jpg)](../assets/graphics/postTonal/Pitch-Space.jpg)
 
 ## Integer notation
 
@@ -36,7 +36,7 @@ This type of pitch-class, which assumes octave and enharmonic equivalence is eas
 
 **Pitch-Class Space**
 
-[![](../assets/graphics/postTonal/Pitch-class-Space.jpg)](../assets/graphics/postTonal/Pitch-class-Space.jpg)
+[![A clock face assigns pitch classes 0 through 11 clockwise, with every octave of C at the top.](../assets/graphics/postTonal/Pitch-class-Space.jpg)](../assets/graphics/postTonal/Pitch-class-Space.jpg)
 
 ## Disclaimer!
 

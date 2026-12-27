@@ -8,7 +8,7 @@ The [classical sentence](ch-047-sentence.md) lends itself well to *galant* schem
 
 Take the opening theme from Haydn's Piano Sonata in G Major, Hob. XVI:27, third movement.
 
-[![](../assets/graphics/HaydnXVI27.png)](../assets/graphics/HaydnXVI27.png)  
+[![The theme opens with a basic idea followed by a varied repetition in the presentation.](../assets/graphics/HaydnXVI27.png)](../assets/graphics/HaydnXVI27.png)
 *Public domain score excerpted from [IMSLP](http://www.imslp.org). Click image to enlarge.*
 
 Bars 1–4 (the presentation phrase) give an embellishment of the Meyer schema. Note the two-bar basic idea that is repeated in mm. 3–4, transposed up a step (for the most part).

@@ -10,11 +10,11 @@ It's important to remember that notation is intended to be read by performers. Y
 
 In this example, the eighth notes are not grouped with beams, making it difficult to interpret the triple meter. 
 
-<a href="../assets/graphics/withoutbeams.png"><img src="../assets/graphics/withoutbeams.png" width="70%"></a>
+<a href="../assets/graphics/withoutbeams.png"><img alt="A three-four rhythm uses individually flagged short notes, making the beat groups hard to see." src="../assets/graphics/withoutbeams.png" width="70%"></a>
 
 If we re-notate the above example so that the notes that fall within the same beat are grouped together with a beam, it makes the music much easier to read. 
 
-<a href="../assets/graphics/beams.png"><img src="../assets/graphics/beams.png" width="70%"></a>
+<a href="../assets/graphics/beams.png"><img alt="The same rhythm beams short notes together to show the three quarter-note beats in each measure." src="../assets/graphics/beams.png" width="70%"></a>
 
 ### Borrowed divisions
 
@@ -22,8 +22,8 @@ Typically, a meter is defined by the presence of a consistent beat division: div
 
 *Triplets* are borrowed from compound meter, and may occur at both the beat division and subdivision levels, as seen below.
 
-<a href="../assets/graphics/triplets.png"><img src ="../assets/graphics/triplets.png" width="70%"></a>
+<a href="../assets/graphics/triplets.png"><img alt="Brackets marked 3 group three equal notes into the time normally occupied by two." src ="../assets/graphics/triplets.png" width="70%"></a>
 
 Likewise, *duplets* can be imported from simple meter into a compound meter.
 
-<a href="../assets/graphics/duplets.png"><img src="../assets/graphics/duplets.png" width="70%"></a>
+<a href="../assets/graphics/duplets.png"><img alt="Brackets marked 2 divide a dotted-quarter beat in six-eight time into two equal parts." src="../assets/graphics/duplets.png" width="70%"></a>

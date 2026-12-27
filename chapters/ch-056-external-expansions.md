@@ -11,7 +11,7 @@ A theme is often preceded or followed by material outside of its typical boundar
 An *prefix* is a passage—short or [long](ch-065-sonata-framing-modules.md#introduction)—that *precedes* a theme. Short prefixes lack distinct motivic material and/or harmonic progression. While connected to the theme that follows, when removed prefixes do not disturb the logic of the phrase itself. 
 
 <figure>	
-  <img src="../assets/graphics/form/sym101.png">
+  <img alt="A short accompaniment figure begins before the melody enters, forming a prefix to the theme." src="../assets/graphics/form/sym101.png">
   <figcaption>Prefix: Haydn, Symphony No. 101, "Clock</figcaption>
 </figure>
 
@@ -28,7 +28,7 @@ A suffix prolongs the harmony that closed the theme. Suffixes are described, and
 Sometimes called *codettas*, *closing sections* follow themes that end with PACs.
 
 <figure>	
-  <img src="../assets/graphics/form/k330.png">
+  <img alt="Short closing gestures reinforce the tonic after the theme has already reached a perfect authentic cadence." src="../assets/graphics/form/k330.png">
   <figcaption>Closing Section: Mozart, Piano Sonata in C major, K. 330</figcaption>
 </figure>
 
@@ -41,7 +41,7 @@ The [compound period](ch-050-compound-period.md) here ends with a PAC in m. 16. 
 When a *suffix* follows a half cadence, we refer to it as *standing on the dominant*. These passages are often signals for thematic entrances (such as the [second theme](ch-062-sonata-thematic-modules.md#subordinate-theme-module-s) of a sonata form movement) or thematic returns (such as the recapitulation in a [small ternary](ch-052-small-ternary.md#three-thematic-functions)). 
 
 <figure>	
-  <img src="../assets/graphics/form/sym40.png">
+  <img alt="Repeated gestures sustain the dominant harmony while delaying the arrival of the next theme." src="../assets/graphics/form/sym40.png">
   <figcaption>Standing on the Dominant: Mozart, Symphony No. 40, K. 550, i</figcaption>
 </figure>
 

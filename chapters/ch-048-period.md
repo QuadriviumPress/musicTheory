@@ -8,7 +8,7 @@ A period is one type of theme, like the [sentence](ch-047-sentence.md), common t
 
 The period is generally eight measures long and contains two four-measure phrases, called  *antecedent* and *consequent*.
 
-<img src="../assets/graphics/ClassicalThemes/period.svg" onerror="this.src='../assets/graphics/ClassicalThemes/period.png'">
+<img alt="A period pairs an antecedent ending with a weak cadence and a consequent ending with a perfect authentic cadence." src="../assets/graphics/ClassicalThemes/period.svg" onerror="this.src='../assets/graphics/ClassicalThemes/period.png'">
 
 The period is characterized by balance and symmetry. Its antecedent phrase is initiated by a basic idea that recurs at the beginning of the consequent phrase. Unlike the sentence, which exhibits a single cadence, the period contains *two cadences*, a weak one to end the *antecedent* and a strong one to end the *consequent*.
 
@@ -17,7 +17,7 @@ The period is characterized by balance and symmetry. Its antecedent phrase is in
 Unlike the sentence, which contains a basic idea followed by a repetition, the two measure basic idea that begins the a period's antecedent is always followed by a two-measure *contrasting idea* (CI). That contrasting idea supports a cadential progression that ends the antecedent with a weak cadence, either a HC or an IAC.
 
 <figure>	
-  <img src="../assets/graphics/form/antecedent.png">
+  <img alt="The four-measure antecedent moves from a basic idea to a contrasting idea and a weak cadence." src="../assets/graphics/form/antecedent.png">
   <figcaption>Antecedent: Haydn, Piano Trio in C major, Hob. XV:27, III, mm. 1-4 </figcaption>
 </figure> 
 
@@ -42,7 +42,7 @@ or
 Consequent phrases always begin with a restatement of the BI, occasionally varied, and end with a CI. A consequent phrase's CI often resembles the antecedent's, but slightly altered to accommodate a stronger cadence. It is also common for a consequent phrase's CI to be entirely new. While a sentence can close with a number of cadence types, the period's consequent phrase always ends with a PAC:
 
 <figure>	
-  <img src="../assets/graphics/form/xv27.png">
+  <img alt="The consequent recalls the opening idea and gives the second phrase a stronger ending than the first." src="../assets/graphics/form/xv27.png">
   <figcaption>Antecedent + Consequent: Haydn, Piano Trio in C major, Hob. XV:27, III, mm. 1-8 </figcaption>
 </figure> 
 

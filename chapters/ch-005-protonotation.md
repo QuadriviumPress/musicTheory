@@ -6,9 +6,9 @@ title: "Protonotation"
 
 *Protonotation* is a system of musical notation stripped of complicating elements, and focusing only on basic elements of meter, rhythm, and scale degree. (This system is drawn from Gary Karpinski's *Manual for Ear Training and Sight Singing*.) Following is an example melody in both standard notation and protonotation (click images to view full size).
 
-[![](../assets/graphics/protonotation/demoMel.png)](../assets/graphics/protonotation/demoMel.png)
+[![A melody in protonotation uses vertical beat marks, solfège syllables and horizontal lines for sustained sounds.](../assets/graphics/protonotation/demoMel.png)](../assets/graphics/protonotation/demoMel.png)
 
-[![](../assets/graphics/protonotation/demoMelStaff.png)](../assets/graphics/protonotation/demoMelStaff.png)
+[![The preceding protonotation example written on a treble staff in four-four time.](../assets/graphics/protonotation/demoMelStaff.png)](../assets/graphics/protonotation/demoMelStaff.png)
 
 Note that protonotation does not contain information about *tonic*, nor the *duration of the beat* (nor, by extension, the bottom number of the time signatures). It only represents the pitch and rhythm elements that can be heard by someone without absolute pitch: meter, rhythm, and scale degree. (Mode—major or minor—can be inferred from the scale degrees.) Since it only represents what can be heard, without any additional notational factors, it is a helpful system for practicing rhythmic dictation, melodic dictation, and sight-singing.
 
@@ -46,22 +46,22 @@ Finally insert the notes into each bar. The register, solfège syllable, and ton
 Following are additional examples.
 
 **Example 1.**  
-[![](../assets/graphics/protonotation/dupleMel.png)](../assets/graphics/protonotation/dupleMel.png)
+[![Example 1 groups solfège syllables in pairs of beats, with subdivisions and a sustained final tonic.](../assets/graphics/protonotation/dupleMel.png)](../assets/graphics/protonotation/dupleMel.png)
 
 Bass clef, tonic: G, bottom number: 8.  
-[![](../assets/graphics/protonotation/duple-G.png)](../assets/graphics/protonotation/duple-G.png)
+[![The first duple example written in bass clef with G as tonic and the eighth note as the unit of division.](../assets/graphics/protonotation/duple-G.png)](../assets/graphics/protonotation/duple-G.png)
 
 Alto clef, tonic: B-flat, bottom number: 4.
-[![](../assets/graphics/protonotation/duple-Bb.png)](../assets/graphics/protonotation/duple-Bb.png)
+[![The same duple example in alto clef with B-flat as tonic and quarter notes marking the beat.](../assets/graphics/protonotation/duple-Bb.png)](../assets/graphics/protonotation/duple-Bb.png)
 
 **Example 2.**  
-[![](../assets/graphics/protonotation/quadrupleMel.png)](../assets/graphics/protonotation/quadrupleMel.png)
+[![Example 2 groups the protonotation into four-beat measures with several subdivided beats.](../assets/graphics/protonotation/quadrupleMel.png)](../assets/graphics/protonotation/quadrupleMel.png)
 
 Treble clef, tonic: E-flat, bottom number: 4.  
-[![](../assets/graphics/protonotation/quadruple-Es.png)](../assets/graphics/protonotation/quadruple-Es.png)
+[![The quadruple example in treble clef with E-flat as tonic and quarter-note beats.](../assets/graphics/protonotation/quadruple-Es.png)](../assets/graphics/protonotation/quadruple-Es.png)
 
 Tenor clef, tonic: C-sharp, bottom number: 8.
-[![](../assets/graphics/protonotation/quadruple-Cis.png)](../assets/graphics/protonotation/quadruple-Cis.png)
+[![The same quadruple example in tenor clef with C-sharp as tonic and eighth-note divisions.](../assets/graphics/protonotation/quadruple-Cis.png)](../assets/graphics/protonotation/quadruple-Cis.png)
 
 Bass clef, tonic: F, bottom number: 1.
-[![](../assets/graphics/protonotation/quadruple-F.png)](../assets/graphics/protonotation/quadruple-F.png)
+[![The same quadruple example in bass clef with F as tonic and whole-note beats.](../assets/graphics/protonotation/quadruple-F.png)](../assets/graphics/protonotation/quadruple-F.png)

@@ -93,7 +93,7 @@ For instance, consider the following possible harmonic progression for a phrase:
 
 The first progression through the **T–S–D–T** cycle does not produce a cadence when it returns to T. However, it cannot be said to be a contrapuntal prolongation because it follows the normal functional cycle perfectly. Thus, it is a subsidiary progression. 
 
-[![](../assets/graphics/harmony/subsidiaryProgression.png)](../assets/graphics/harmony/subsidiaryProgression.png)
+[![A shorter progression lies within the larger tonic span that precedes the closing dominant and tonic.](../assets/graphics/harmony/subsidiaryProgression.png)](../assets/graphics/harmony/subsidiaryProgression.png)
 
 ## Plagal progressions
 

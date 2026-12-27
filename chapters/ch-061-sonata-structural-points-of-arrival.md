@@ -16,7 +16,7 @@ In the following example (from Mozart's Piano Sonata in D major, K. 284), the tr
 
 **Mozart Piano Sonata in D major, K. 284, i**
 
-[![](../assets/graphics/form/medialCaesura.png)](../assets/graphics/form/medialCaesura.png)
+[![Repeated dominant harmony leads to three emphatic left-hand attacks and a pause separating the sections.](../assets/graphics/form/medialCaesura.png)](../assets/graphics/form/medialCaesura.png)
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:2DuicS9kJJcP1sIyIGxGpE" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br/>
 

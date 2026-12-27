@@ -9,7 +9,7 @@ Like the smaller [sentence](ch-047-sentence.md), [period](ch-048-period.md), and
 This theme type is normally expressed through three [thematic functions](ch-055-theme-functions.md): "exposition (A)," "contrasting middle (B)," and "recapitulation (A)." 
 
 <figure>	
-  <img src="../assets/graphics/ClassicalThemes/smallTernary.png">
+  <img alt="Small ternary form repeats the exposition, then pairs a contrasting middle with a return ending in the home key." src="../assets/graphics/ClassicalThemes/smallTernary.png">
   <figcaption>The small ternary</figcaption>
 </figure> 
 
@@ -22,7 +22,7 @@ Located between the *exposition* and *recapitulation,* the *contrasting middle* 
 
 ### An example
 <figure>	
-  <img src="../assets/graphics/form/k284.png">
+  <img alt="Repeat signs separate the opening exposition from the contrasting middle and return of the opening material." src="../assets/graphics/form/k284.png">
   <figcaption>Mozart, Piano Sonata in D major, K. 284, "Tema con variazione"</figcaption>
 </figure> 
  

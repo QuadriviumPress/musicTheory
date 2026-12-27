@@ -20,11 +20,11 @@ These functional requirements tend to result in three types of compound period.
 Both sentences in the compound period will have the same basic idea, each exhibiting presentation function. In the first sentence, the presentation is followed by a continuation that ends with a weak cadence. In the second, the continuation culminates in a strong cadence, most commonly a PAC.
 
 
-<img src="../assets/graphics/ClassicalThemes/16period-sent.svg" onerror="this.src='../assets/graphics/ClassicalThemes/16period-sent.png'" />
+<img alt="Two eight-bar sentences form a period. The second continuation ends more strongly than the first." src="../assets/graphics/ClassicalThemes/16period-sent.svg" onerror="this.src='../assets/graphics/ClassicalThemes/16period-sent.png'" />
 
 
 <figure>	
-  <img src="../assets/graphics/form/k284-ii.png">
+  <img alt="Each half has its own presentation and continuation. The second half supplies the stronger cadence." src="../assets/graphics/form/k284-ii.png">
   <figcaption>Compound Period (Sent. + Sent.): Mozart, Piano Sonata in D major, K. 284, II, mm. 1–8 </figcaption>
 </figure> 
 
@@ -40,11 +40,11 @@ The large antecedent is constructed as a sentence whose basic idea is a presenta
 If the initiating phrase is composed of an antecedent, rather than a presentation, the 8-bar antecedent phrase will be a hybrid of the ["antecedent + continuation"](ch-049-hybrid-themes.md#hybrid-1) variety. 
 
 
-<img src="../assets/graphics/ClassicalThemes/16period-hybrid1.svg" onerror="this.src='../assets/graphics/ClassicalThemes/16period-hybrid1.png'" />
+<img alt="Both halves of this sixteen-bar period pair an antecedent with a continuation in the pattern of Hybrid 1." src="../assets/graphics/ClassicalThemes/16period-hybrid1.svg" onerror="this.src='../assets/graphics/ClassicalThemes/16period-hybrid1.png'" />
 
 
 <figure>	
-  <img src="../assets/graphics/form/k332.png">
+  <img alt="Two parallel eight-measure groups each begin with an antecedent and end with a continuation." src="../assets/graphics/form/k332.png">
   <figcaption>Compound Period (Hybrid 1 + Hybrid 1): Mozart, Piano Sonata in F major, K. 332, I, mm. 41–56 </figcaption>
 </figure> 
 
@@ -58,4 +58,4 @@ In this example the large antecedent begins with a small antecedent, comprising 
 By contrast, if the initiating phrase is composed of a ["compound basic idea"](ch-049-hybrid-themes.md#the-compound-basic-idea), the large antecedent will be a type-3 hybrid: compound basic idea + continuation. This type of compound period is *very similar* to the previous variety. The only distinction is that the initiating phrase will not culminate in a cadence, thus giving the theme's initiation a looser quality.
 
 
-<img src="../assets/graphics/ClassicalThemes/16period-hybrid3.svg" onerror="this.src='../assets/graphics/ClassicalThemes/16period-hybrid3.png'" />
+<img alt="The two halves of the period each join an unclosed compound basic idea to a continuation." src="../assets/graphics/ClassicalThemes/16period-hybrid3.svg" onerror="this.src='../assets/graphics/ClassicalThemes/16period-hybrid3.png'" />
