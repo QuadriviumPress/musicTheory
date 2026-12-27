@@ -25,3 +25,10 @@ npm run check
 ## Presentation gap
 
 Figures, captions, and quotations are raw HTML, and chapters have no `{exercise}` or `{solution}` directives. That older web-textbook markup is left in place until a later presentation pass.
+
+## Published site checks
+
+Both `build` and `check` run `scripts/check-site.mjs`. Keep the published
+page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
+For reviewed JPEG photographs, `node scripts/web-photos.mjs images/photo.jpg`
+writes a sibling AVIF. Preserve the original and its attribution.

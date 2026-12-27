@@ -11,9 +11,9 @@
   },
   "scripts": {
     "start": "myst start",
-    "build": "myst build --html && node scripts/setup-pwa.mjs",
+    "build": "myst build --html && node scripts/setup-pwa.mjs && node scripts/check-site.mjs",
     "verify": "node scripts/verify-book.mjs",
-    "check": "npm run verify && myst build --html --strict --check-links"
+    "check": "npm run verify && myst build --html --strict --check-links && node scripts/check-site.mjs"
   },
   "devDependencies": {
     "mystmd": "1.15.0",
