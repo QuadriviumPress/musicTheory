@@ -19,7 +19,7 @@ npm run check
 
 - `verify` runs `node scripts/verify-book.mjs`.
 - `myst.yml` warns, rather than fails, on `spotify:track:*` link checks. Those URIs are player links, not pages the checker can fetch. Other links still follow the baseline.
-- `scripts/setup-pwa.mjs` uses theme color `#7a3553` so the installed app matches this book's branding.
+- `myst-tools pwa` uses theme color `#7a3553` so the installed app matches this book's branding.
 - `package.json` `license` is `MIT` for the tooling. The textbook content license is `CC-BY-SA-4.0` in `myst.yml`.
 
 ## Presentation gap
@@ -28,7 +28,7 @@ Figures, captions, and quotations are raw HTML, and chapters have no `{exercise}
 
 ## Published site checks
 
-Both `build` and `check` run `scripts/check-site.mjs`. Keep the published
+Both `build` and `check` run `myst-tools check-site`. Keep the published
 page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
-For reviewed JPEG photographs, `node scripts/web-photos.mjs images/photo.jpg`
+For reviewed JPEG photographs, `npx myst-tools photos images/photo.jpg`
 writes a sibling AVIF. Preserve the original and its attribution.
