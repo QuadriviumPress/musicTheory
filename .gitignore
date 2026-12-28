@@ -1,16 +1,19 @@
+# Bindery defaults
 node_modules/
 _build/
 .myst/
 .env
 .env.*
 .DS_Store
+npm-debug.log*
+# End Bindery defaults
+
 .DS_Store?
 ._*
 .Spotlight-V100
 .Trashes
 ehthumbs.db
 Thumbs.db
-npm-debug.log*
 
 # Legacy Jekyll build caches (safe to remove after old/ is deleted)
 _site/
