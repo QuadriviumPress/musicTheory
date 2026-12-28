@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   title: Open Music Theory
   short_title: OMT
@@ -186,7 +188,6 @@ project:
     - file: SOURCES.md
       searchable: false
 site:
-  template: book-theme
   title: Open Music Theory
   options:
     favicon: images/favicon.svg
@@ -196,8 +197,3 @@ site:
     logo_text: Open Music Theory
     style: css/custom.css
     hide_authors: false
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources

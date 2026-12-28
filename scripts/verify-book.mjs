@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { root, pages as tocFiles } from './verify-myst.mjs';
+import { root, pages as tocFiles } from '@quadriviumpress/myst-tools/verify';
 
 const errors = [];
 const chapterFiles = fs.readdirSync(path.join(root, 'chapters'))
