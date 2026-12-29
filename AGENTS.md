@@ -25,7 +25,7 @@ npm run check
 
 ## Intentional differences
 
-- `verify` runs `node scripts/verify-book.mjs`.
+- `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. `check:project` (`scripts/verify-book.mjs`) holds the checks that only this book needs: the page count and leftovers from the Jekyll edition.
 - `myst.yml` warns, rather than fails, on `spotify:track:*` link checks. Those URIs are player links, not pages the checker can fetch. Other links still follow the baseline.
 - `myst-tools pwa` uses theme color `#7a3553` so the installed app matches this book's branding.
 - `package.json` `license` is `MIT` for the tooling. The textbook content license is `CC-BY-SA-4.0` in `myst.yml`.
