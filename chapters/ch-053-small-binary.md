@@ -6,7 +6,7 @@ title: "The small binary"
 
 The small binary often fulfills a structural role similar to that as the small ternary. It can be the main theme of any of the full-movement forms, but is most often found as the theme of a theme and variations, [rondo](ch-067-thematic-function-in-rondo.md), or the [minuet and trio](ch-070-minuet.md).
 
-Small binaries have two parts, each of which is usually repeated. Unlike the ["rounded binary,"](ch-052-small-ternary.md##Binary characteristics) small binaries *do not* include a recapitulation of the material heard in the *first part*.
+Small binaries have two parts, each of which is usually repeated. Unlike the ["rounded binary,"](ch-052-small-ternary.md#binary-characteristics) small binaries *do not* include a recapitulation of the material heard in the *first part*.
 
 <figure>	
   <img alt="Small binary form has two repeated parts. After a contrasting middle the second part ends with a closing phrase in the home key." src="../assets/graphics/ClassicalThemes/smallBinary.png">
