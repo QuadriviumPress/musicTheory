@@ -14,7 +14,7 @@ The *diatonic collection* is any transposition of the 7 white keys on the piano.
 
 When these collections gain a tonic note, they morph into scales, which by tradition we name according to the “modal” system established centuries ago. (Note that while these modes share their names with the modes of the Medieval Christian church, they function quite differently. The similarity is principally one of name.) 
 
-One way to look at these "modes" is to think of the seven white keys of the piano {C, D, E, F, A, B}. These notes, when starting on different pitches, create the different modal scales. By taking each note of the seven-white-key collection, and treating it as the tonic, all seven modal scales can be played.  Ionian treats C as tonic, Dorian treats D as tonic, Phrygian treats E as tonic, Lydian treats F as tonic, Mixolydian treats G as tonic, Aeolian treats A as tonic, and Locrian treats B as tonic:
+One way to look at these "modes" is to think of the seven white keys of the piano {C, D, E, F, G, A, B}. These notes, when starting on different pitches, create the different modal scales. By taking each note of the seven-white-key collection, and treating it as the tonic, all seven modal scales can be played.  Ionian treats C as tonic, Dorian treats D as tonic, Phrygian treats E as tonic, Lydian treats F as tonic, Mixolydian treats G as tonic, Aeolian treats A as tonic, and Locrian treats B as tonic:
 
 Ionian mode (major scale): *do re mi fa sol la ti do*
 
