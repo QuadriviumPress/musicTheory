@@ -13,7 +13,8 @@
     "start": "myst start",
     "build": "myst build --html && myst-tools pwa && myst-tools check-site",
     "verify": "node scripts/verify-book.mjs",
-    "check": "npm run verify && myst build --html --strict --check-links && myst-tools check-site"
+    "deploy": "npm run verify && myst build --html --strict && myst-tools pwa && myst-tools check-site",
+    "check": "npm run verify && myst build --html --strict --check-links && myst-tools pwa && myst-tools check-site"
   },
   "devDependencies": {
     "mystmd": "1.15.0",
