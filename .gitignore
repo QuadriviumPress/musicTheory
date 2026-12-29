@@ -6,6 +6,19 @@ _build/
 .env.*
 .DS_Store
 npm-debug.log*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.sass-cache/
+*.scssc
+.ipynb_checkpoints/
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+Thumbs.db
 # End Bindery defaults
 
 .DS_Store?
@@ -13,10 +26,3 @@ npm-debug.log*
 .Spotlight-V100
 .Trashes
 ehthumbs.db
-Thumbs.db
-
-# Legacy Jekyll build caches (safe to remove after old/ is deleted)
-_site/
-.bundle/
-.sass-cache/
-old/vendor/
