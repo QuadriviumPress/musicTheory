@@ -42,7 +42,7 @@ BASE_URL=/musicTheory npm run build
 | `assets/audio/` | Audio examples |
 | `images/` | Site branding and landing-page imagery |
 | `SOURCES.md` | Source and license attribution |
-| `scripts/` and `pwa/` | Validation, build, and offline-reading support |
+| `scripts/` | Validation and build support |
 
 Textbook content is available under CC BY-SA 4.0. Template and build-system
 code is available under the MIT License; see `LICENSE` and
