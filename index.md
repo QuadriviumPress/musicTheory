@@ -30,3 +30,10 @@ or [write a first-species counterpoint](#review-020-practice).
 
 The text is licensed under [CC BY-SA 4.0](LICENSE-CONTENT.md), so it can be
 shared and adapted with attribution under the same license.
+
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
