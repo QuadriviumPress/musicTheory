@@ -9,7 +9,7 @@ college-level music theory courses. It supports active music making with
 concise explanations, reference material, score examples, audio, video, and
 interactive notation exercises.
 
-```{image} images/open-books-on-path.jpg
+```{image} images/open-books-on-path.avif
 :alt: Open books arranged along a wooded path
 :class: omt-hero
 ```

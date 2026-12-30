@@ -31,7 +31,7 @@ source edition unless a chapter or file states otherwise. Embedded Spotify,
 Vimeo, YouTube, Trinket, and other third-party resources remain hosted by their
 respective providers and are subject to those providers' terms.
 
-The landing-page photograph, `images/open-books-on-path.jpg`, was credited in
+The landing-page photograph, `images/open-books-on-path.avif`, was credited in
 the legacy page metadata to **muffin9101985**; the source edition did not include
 a credit URL. The accessible twelve-tone operation diagram at
 `assets/graphics/postTonal/abstracted-row-class.svg` was newly drawn for this

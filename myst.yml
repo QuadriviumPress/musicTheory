@@ -15,6 +15,12 @@ project:
   license: CC-BY-SA-4.0
   open_access: true
   github: QuadriviumPress/musicTheory
+  thumbnail: images/social-card.png
+  subject: Music
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
     - music theory
     - aural skills
@@ -26,6 +32,8 @@ project:
   # spotify:track URIs are player links, not fetchable pages. Warn instead of
   # failing --strict, so a mistyped id still shows up in the build log.
   error_rules:
+    - id: static-action-file-copied
+      severity: warn
     - rule: link-resolves
       severity: warn
       keys:
@@ -36,6 +44,291 @@ project:
         - "{http,https}://**"
     - rule: doi-link-valid
       severity: ignore
+  downloads:
+    - file: exports/music-theory.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/music-theory.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/music-theory.pdf
+      articles:
+        - title: "Introduction"
+          level: -1
+        - file: chapters/ch-001-about.md
+          level: 0
+        - file: chapters/ch-002-contents.md
+          level: 0
+        - title: "Fundamentals"
+          level: -1
+        - file: chapters/ch-003-basic-notation.md
+          level: 0
+        - file: chapters/ch-004-meter.md
+          level: 0
+        - file: chapters/ch-005-protonotation.md
+          level: 0
+        - file: chapters/ch-006-rhythmic-values.md
+          level: 0
+        - file: chapters/ch-007-beams.md
+          level: 0
+        - file: chapters/ch-008-pitches.md
+          level: 0
+        - file: chapters/ch-009-scales.md
+          level: 0
+        - file: chapters/ch-010-key-signatures.md
+          level: 0
+        - file: chapters/ch-011-intervals.md
+          level: 0
+        - file: chapters/ch-012-white-key-method.md
+          level: 0
+        - file: chapters/ch-013-triads.md
+          level: 0
+        - file: chapters/ch-014-motion-types.md
+          level: 0
+        - file: chapters/ch-015-sight-singing.md
+          level: 0
+        - file: chapters/ch-016-chromatic-solfege.md
+          level: 0
+        - file: chapters/ch-017-melodic-sequentials.md
+          level: 0
+        - title: "Voice-leading and model composition"
+          level: -1
+        - file: chapters/ch-018-species-intro.md
+          level: 0
+        - file: chapters/ch-019-cantus-firmus.md
+          level: 0
+        - file: chapters/ch-020-first-species.md
+          level: 0
+        - file: chapters/ch-021-second-species.md
+          level: 0
+        - file: chapters/ch-022-third-species.md
+          level: 0
+        - file: chapters/ch-023-fourth-species.md
+          level: 0
+        - file: chapters/ch-024-thoroughbass-figures.md
+          level: 0
+        - file: chapters/ch-025-basso-continuo-history.md
+          level: 0
+        - file: chapters/ch-026-rnfrom-fb.md
+          level: 0
+        - file: chapters/ch-027-basso-continuo.md
+          level: 0
+        - file: chapters/ch-028-tendency.md
+          level: 0
+        - file: chapters/ch-029-tendency-tones-functional-dissonances.md
+          level: 0
+        - file: chapters/ch-030-tbdemo.md
+          level: 0
+        - file: chapters/ch-031-melodic-keyboard-style.md
+          level: 0
+        - file: chapters/ch-032-kbvlschemata.md
+          level: 0
+        - file: chapters/ch-033-melodic-kb.md
+          level: 0
+        - file: chapters/ch-034-unfigured-bass.md
+          level: 0
+        - file: chapters/ch-035-embellishing-tones.md
+          level: 0
+        - title: "Harmony"
+          level: -1
+        - file: chapters/ch-036-functions.md
+          level: 0
+        - file: chapters/ch-037-harmonic-functions.md
+          level: 0
+        - file: chapters/ch-038-harmonic-syntax1.md
+          level: 0
+        - file: chapters/ch-039-harmonic-syntax2.md
+          level: 0
+        - file: chapters/ch-040-harmonic-analysis.md
+          level: 0
+        - file: chapters/ch-041-cadence-types.md
+          level: 0
+        - file: chapters/ch-042-altered-subdominants.md
+          level: 0
+        - file: chapters/ch-043-applied-chords.md
+          level: 0
+        - file: chapters/ch-044-modal-mixture.md
+          level: 0
+        - file: chapters/ch-045-modulation.md
+          level: 0
+        - title: "Classical themes and phrase rhythm"
+          level: -1
+        - file: chapters/ch-046-thematic-structure-in-the-classical-style.md
+          level: 0
+        - file: chapters/ch-047-sentence.md
+          level: 0
+        - file: chapters/ch-048-period.md
+          level: 0
+        - file: chapters/ch-049-hybrid-themes.md
+          level: 0
+        - file: chapters/ch-050-compound-period.md
+          level: 0
+        - file: chapters/ch-051-compound-sentence.md
+          level: 0
+        - file: chapters/ch-052-small-ternary.md
+          level: 0
+        - file: chapters/ch-053-small-binary.md
+          level: 0
+        - file: chapters/ch-054-classical-themes.md
+          level: 0
+        - file: chapters/ch-055-theme-functions.md
+          level: 0
+        - file: chapters/ch-056-external-expansions.md
+          level: 0
+        - file: chapters/ch-057-internal-expansions.md
+          level: 0
+        - title: "Sonata form"
+          level: -1
+        - file: chapters/ch-058-sonata-theory-intro.md
+          level: 0
+        - file: chapters/ch-059-sonata-theory-exposition.md
+          level: 0
+        - file: chapters/ch-060-sonata-theory-modules.md
+          level: 0
+        - file: chapters/ch-061-sonata-structural-points-of-arrival.md
+          level: 0
+        - file: chapters/ch-062-sonata-thematic-modules.md
+          level: 0
+        - file: chapters/ch-063-sonata-recap.md
+          level: 0
+        - file: chapters/ch-064-sonata-development.md
+          level: 0
+        - file: chapters/ch-065-sonata-framing-modules.md
+          level: 0
+        - title: "Rondo, minuet, and galant schemata"
+          level: -1
+        - file: chapters/ch-066-rondo.md
+          level: 0
+        - file: chapters/ch-067-thematic-function-in-rondo.md
+          level: 0
+        - file: chapters/ch-068-five-part-rondo.md
+          level: 0
+        - file: chapters/ch-069-sonata-rondo.md
+          level: 0
+        - file: chapters/ch-070-minuet.md
+          level: 0
+        - file: chapters/ch-071-minuet-form.md
+          level: 0
+        - file: chapters/ch-072-schemata-opens-and-closes.md
+          level: 0
+        - file: chapters/ch-073-schemata-continuation-patterns.md
+          level: 0
+        - file: chapters/ch-074-schemata-summary.md
+          level: 0
+        - file: chapters/ch-075-schemata-improv.md
+          level: 0
+        - title: "Post-tonal music"
+          level: -1
+        - file: chapters/ch-076-pitch-class.md
+          level: 0
+        - file: chapters/ch-077-interval-class.md
+          level: 0
+        - file: chapters/ch-078-mod12.md
+          level: 0
+        - file: chapters/ch-079-scales2.md
+          level: 0
+        - file: chapters/ch-080-symmetry-and-centricity.md
+          level: 0
+        - file: chapters/ch-081-normal-order.md
+          level: 0
+        - file: chapters/ch-082-transposition.md
+          level: 0
+        - file: chapters/ch-083-inversion.md
+          level: 0
+        - file: chapters/ch-084-set-class-and-prime-form1.md
+          level: 0
+        - file: chapters/ch-085-set-class-and-prime-form2.md
+          level: 0
+        - file: chapters/ch-086-complements.md
+          level: 0
+        - file: chapters/ch-087-common-tones-under-transposition.md
+          level: 0
+        - file: chapters/ch-088-twelve-tone-basics.md
+          level: 0
+        - file: chapters/ch-089-twelve-tone-operations.md
+          level: 0
+        - file: chapters/ch-090-twelve-tone-intervallic-structure.md
+          level: 0
+        - file: chapters/ch-091-twelve-tone-music-derivation.md
+          level: 0
+        - file: chapters/ch-092-twelve-tone-music-invariance.md
+          level: 0
+        - file: chapters/ch-093-post-tonal-analysis.md
+          level: 0
+        - file: chapters/ch-094-atonal.md
+          level: 0
+        - file: chapters/ch-095-twelve-tone.md
+          level: 0
+        - file: chapters/ch-096-atonal-glossary.md
+          level: 0
+        - title: "Pop/rock music"
+          level: -1
+        - file: chapters/ch-097-syncopation.md
+          level: 0
+        - file: chapters/ch-098-pop-rock-harmony.md
+          level: 0
+        - file: chapters/ch-099-pop-rock-harmony-doo-wop.md
+          level: 0
+        - file: chapters/ch-100-pop-rock-harmony-sscp.md
+          level: 0
+        - file: chapters/ch-101-pop-rock-harmony-puff.md
+          level: 0
+        - file: chapters/ch-102-pop-rock-harmony-blues.md
+          level: 0
+        - file: chapters/ch-103-pop-rock-harmony-lament.md
+          level: 0
+        - file: chapters/ch-104-pop-rock-harmony-fifths.md
+          level: 0
+        - file: chapters/ch-105-pop-rock-harmony-plagal.md
+          level: 0
+        - file: chapters/ch-106-pop-rock-harmony-pachelbel.md
+          level: 0
+        - file: chapters/ch-107-pop-rock-harmony-minor.md
+          level: 0
+        - file: chapters/ch-108-pop-rock-harmony-everett-system2.md
+          level: 0
+        - file: chapters/ch-109-pop-rock-harmony-everett-system3.md
+          level: 0
+        - file: chapters/ch-110-pop-rock-harmony-everett-system4.md
+          level: 0
+        - file: chapters/ch-111-pop-rock-harmony-everett-system5.md
+          level: 0
+        - file: chapters/ch-112-pop-rock-form.md
+          level: 0
+        - file: chapters/ch-113-pop-rock-form-terms.md
+          level: 0
+        - file: chapters/ch-114-pop-rock-form-containers.md
+          level: 0
+        - file: chapters/ch-115-pop-rock-form-functions.md
+          level: 0
+        - file: chapters/ch-116-pop-rock-form-notation.md
+          level: 0
+        - title: "Text and music"
+          level: -1
+        - file: chapters/ch-117-analyzing-poetry.md
+          level: 0
+        - title: "Technology and teaching resources"
+          level: -1
+        - file: chapters/ch-118-trinket.md
+          level: 0
+        - file: chapters/ch-119-melodic-dictation-demo.md
+          level: 0
+        - file: chapters/ch-120-typesetting-kbstyle.md
+          level: 0
+        - file: chapters/ch-121-create-graphic.md
+          level: 0
+        - file: chapters/ch-122-vat.md
+          level: 0
+        - file: chapters/ch-123-gdrive.md
+          level: 0
+        - file: chapters/ch-124-add-cc.md
+          level: 0
+        - file: chapters/ch-125-link-to-twitter.md
+          level: 0
   abbreviations:
     PAC: perfect authentic cadence
     HC: half cadence
@@ -201,3 +494,10 @@ site:
     logo_text: Open Music Theory
     style: css/custom.css
     hide_authors: false
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/musicTheory/issues/new?labels=correction

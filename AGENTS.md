@@ -19,11 +19,15 @@ npm run start
 npm run build
 npm run verify
 npm run check
+npm run build:pdf
+npm run build:docx
 ```
 
 `npm run check` is the production-equivalent verification and HTML build.
 
 ## Intentional differences
+
+- Print exports: `build:exports`, `build:pdf`, `build:docx`.
 
 - `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. `check:project` (`scripts/verify-book.mjs`) holds the checks that only this book needs: the page count and leftovers from the Jekyll edition.
 - `myst.yml` warns, rather than fails, on `spotify:track:*` link checks. Those URIs are player links, not pages the checker can fetch. Other links still follow the baseline.

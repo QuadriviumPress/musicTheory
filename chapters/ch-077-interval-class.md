@@ -22,13 +22,13 @@ These intervals can be calculated with respect to their *order* (G4 to A-sharp5 
 
 **Ordered Pitch Interval**
 
-[![Two arrows between the same pitches give opposite signed intervals, plus 15 ascending and minus 15 descending.](../assets/graphics/postTonal/Ordered-Pitch-Interval.jpg)](../assets/graphics/postTonal/Ordered-Pitch-Interval.jpg)
+[![Two arrows between the same pitches give opposite signed intervals, plus 15 ascending and minus 15 descending.](../assets/graphics/postTonal/Ordered-Pitch-Interval.avif)](../assets/graphics/postTonal/Ordered-Pitch-Interval.avif)
 
 Ordered pitch intervals should always have a “+” or “-” sign appended to them, representing the direction we have to travel. The ordered pitch interval from G4 to B-flat5 is +15, but the ordered pitch interval from A-sharp5 to G4 is -15. 
 
 **Ordered Pitch-Class Interval**
 
-[![An arrow follows the pitch-class circle clockwise, counting semitone steps modulo twelve.](../assets/graphics/postTonal/Pitch-Class-Interval.jpg)](../assets/graphics/postTonal/Pitch-Class-Interval.jpg)
+[![An arrow follows the pitch-class circle clockwise, counting semitone steps modulo twelve.](../assets/graphics/postTonal/Pitch-Class-Interval.avif)](../assets/graphics/postTonal/Pitch-Class-Interval.avif)
 
 Ordered pitch-class intervals are measured going around the “clock” in clockwise fashion. Thus, from G to A-sharp = 3, and from A-sharp to G = 9.
 
@@ -38,13 +38,13 @@ Unordered intervals represent the *shortest distance* between two pitches or pit
 
 **Unordered Pitch Interval**
 
-[![An arc spans 15 semitones. The distance is the same in either direction.](../assets/graphics/postTonal/Unordered-Pitch-Interval.jpg)](../assets/graphics/postTonal/Unordered-Pitch-Interval.jpg)
+[![An arc spans 15 semitones. The distance is the same in either direction.](../assets/graphics/postTonal/Unordered-Pitch-Interval.avif)](../assets/graphics/postTonal/Unordered-Pitch-Interval.avif)
 
 The unordered pitch interval from G4 to A-sharp5 is 15. 
 
 **Unordered Pitch-Class Interval (Interval Class)**
 
-[![Arrows compare the two routes around the pitch-class circle. The shorter route gives the interval class.](../assets/graphics/postTonal/unorderedPitchClassInt.jpg)](../assets/graphics/postTonal/unorderedPitchClassInt.jpg)
+[![Arrows compare the two routes around the pitch-class circle. The shorter route gives the interval class.](../assets/graphics/postTonal/unorderedPitchClassInt.avif)](../assets/graphics/postTonal/unorderedPitchClassInt.avif)
 
 The unordered pitch-class interval from G to A-sharp is 3.
 

@@ -14,13 +14,18 @@
     "build": "myst build --html && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site",
     "verify": "myst-tools verify && myst-tools structure && npm run check:project",
     "check:project": "node scripts/verify-book.mjs",
-    "deploy": "npm run verify && myst build --html --strict && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site",
-    "check": "npm run verify && myst build --html --strict --check-links && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site"
+    "deploy": "node scripts/export-metadata.mjs prepare && npm run verify && myst build --html --check-links && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site",
+    "check": "npm run verify && myst build --html --strict --check-links && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site",
+    "build:exports": "scripts/build-exports.sh all",
+    "build:pdf": "scripts/build-exports.sh pdf",
+    "build:docx": "scripts/build-exports.sh docx"
   },
   "devDependencies": {
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "yaml": "2.9.1",
-    "@quadriviumpress/myst-tools": "2.12.1"
+    "@quadriviumpress/myst-media": "1.4.0",
+    "@quadriviumpress/myst-tools": "2.12.1",
+    "fflate": "0.8.4"
   }
 }
