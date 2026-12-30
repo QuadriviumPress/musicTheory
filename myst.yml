@@ -36,6 +36,9 @@ project:
         - "{http,https}://**"
     - rule: doi-link-valid
       severity: ignore
+  abbreviations:
+    PAC: perfect authentic cadence
+    HC: half cadence
   toc:
     - file: index.md
     - title: "Introduction"
@@ -190,6 +193,7 @@ project:
 site:
   title: Open Music Theory
   options:
+    outline_maxdepth: 2
     favicon: images/favicon.svg
     logo: images/logo.svg
     logo_dark: images/logo-dark.svg
