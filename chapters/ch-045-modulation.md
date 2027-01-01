@@ -4,6 +4,12 @@ title: "Modulation"
 
 # Modulation
 
+```{tip} As you read
+:class: qp-chapter
+
+Identify the first cadence that convincingly establishes a new key. How early did the change begin?
+```
+
 *Tonicization* occurs when a chord or short succession of chords are borrowed from another key in order to emphasize—or *tonicize*—a chord in the home key. (See [analyzing applied chords][Applied].) *Modulation* occurs when a longer succession of chords emphasizes a new tonic, leading to the perception of a new key. The principal difference between tonicization and modulation is the presence or absence of a cadence: tonicization does *not* incorporate a cadence in the tonicized key; modulation *does* incorporate at least one cadence (PAC, IAC, or HC) in a new key.
 
 There are several ways in which a composer can effect a modulation. The most common are described below.

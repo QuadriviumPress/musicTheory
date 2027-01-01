@@ -4,6 +4,12 @@ title: "Pop/rock tonality that draws on diatonic modes"
 
 # Pop/rock tonality that draws on diatonic modes
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the third, sixth and seventh scale degrees with the parallel major scale to identify the mode.
+```
+
 Much pop/rock music draws not (only) on the classical major/minor system, but also on diatonic modes. These are not the modes as used in the Medieval Christian church, but the diatonic modes common in Western (especially English and Celtic) folk music. 
 
 The most common modes used in this "tonal system" of pop/rock music are:

@@ -4,6 +4,12 @@ title: "Plagal progressions"
 
 # Plagal progressions
 
+```{tip} As you read
+:class: qp-chapter
+
+Identify a return to tonic from the subdominant side. Compare its effect with a dominant arrival.
+```
+
 The IV chord, while certainly an extremely frequent predominant/subdominant chord in common-practice repertoire, has an even more prominent place in pop/rock music. Perhaps borne out of the 5-6 neighboring motion found in shuffle-blues guitar accompaniment patterns, an alternation between I and IV is a common occurrence in numerous genres. 
 
 In "Soul Man" by Sam and Dave, the chord progression used in the verse consists of an alternation of I and IV (listen carefully to the bass).

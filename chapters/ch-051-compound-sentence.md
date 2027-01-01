@@ -4,6 +4,12 @@ title: "Compound Sentence"
 
 # Compound Sentence
 
+```{tip} As you read
+:class: qp-chapter
+
+Measure the length of the opening idea and its repetition. How does the continuation match their scale?
+```
+
 The compound (or 16-bar) sentence expands both the presentation and continuation phrases of a regular [sentence](ch-047-sentence.md) to a length of eight bars each. 
 
 Each 2-bar basic idea is replaced by a 4-bar [compound basic idea](ch-049-hybrid-themes.md#the-compound-basic-idea) in the expanded presentation.

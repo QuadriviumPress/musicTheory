@@ -4,6 +4,12 @@ title: "Hybrid themes"
 
 # Hybrid themes
 
+```{tip} As you read
+:class: qp-chapter
+
+Name the opening and closing functions separately. Which familiar theme types do they suggest?
+```
+
 Hybrid themes mixes the [functional features](ch-055-theme-functions.md) of [sentences](ch-047-sentence.md) and [periods](ch-048-period.md). William Caplin has identified four primary types: 
 
 ## Hybrid 1

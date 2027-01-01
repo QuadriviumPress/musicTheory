@@ -4,6 +4,12 @@ title: "Beams and borrowed divisions"
 
 # Beams and borrowed divisions
 
+```{tip} As you read
+:class: qp-chapter
+
+Redraw the beams in one measure to make the main beats visible. Keep every duration unchanged.
+```
+
 ## Beams
 
 It's important to remember that notation is intended to be read by performers. You should always strive to make your notation as easy to interpret as possible. Part of this includes grouping the rhythms such that they convey the beat unit and the beat division. *Beams* are used to group any notes at the beat division level or shorter that fall within the same beat. 

@@ -4,6 +4,12 @@ title: "Sonata form – thematic modules"
 
 # Sonata form – thematic modules
 
+```{tip} As you read
+:class: qp-chapter
+
+Track a motive across two modules. Does its formal role change when it returns?
+```
+
 The four thematic modules that comprise a typical two-part sonata exposition (P, TR, S, and C) create a thematic rotation that is found again in the recapitulation and often referenced in the development.
 
 ## Primary theme module (P)

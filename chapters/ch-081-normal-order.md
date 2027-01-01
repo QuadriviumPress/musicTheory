@@ -4,6 +4,12 @@ title: "Normal Order"
 
 # Normal Order
 
+```{tip} As you read
+:class: qp-chapter
+
+Rotate an ordered collection and compare outer spans. How do you break a tie?
+```
+
 Normal order (sometimes called normal form) has a lot in common with the concept of triad “root position.” Among other things, root position is a standard way to order the pitch-classes of triads and seventh chords so that we can classify and compare them easily. Normal order does the same, but in a more generalized way so as to apply to chords containing a variety of notes and intervals.
 
 Normal order is the most compressed way to write a given collection of pitch classes. Often, you’ll be able to determine normal order intuitively using a keyboard or a clockface, but it’s good to learn a process that will always give you the correct answer.

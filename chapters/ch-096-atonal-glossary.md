@@ -4,6 +4,12 @@ title: "Glossary of atonal musical terms"
 
 # Glossary of atonal musical terms
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose two terms that are easy to confuse. Give an example where the distinction changes your analysis.
+```
+
 *this glossary is far from complete, in the very early stages of being built*
 
 **collection** – The general term for treating multiple pitch classes as a single entity. Sets, set classes, scales, simultaneities, chords, and intervals are all specific kinds of collections.

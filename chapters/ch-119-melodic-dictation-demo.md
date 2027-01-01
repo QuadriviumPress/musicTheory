@@ -4,6 +4,12 @@ title: "Melodic dictation demo"
 
 # Melodic dictation demo
 
+```{tip} As you read
+:class: qp-chapter
+
+Separate rhythmic placement from pitch contour. Which can you record confidently on a first hearing?
+```
+
 The following video demonstrates my process when dictating/transcribing a melody in a small number of hearings:
 
 - Get oriented to tonic, mode, meter, counting pulse.  

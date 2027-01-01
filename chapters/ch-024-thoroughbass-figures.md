@@ -4,6 +4,12 @@ title: "Introduction to thoroughbass"
 
 # Introduction to thoroughbass
 
+```{tip} As you read
+:class: qp-chapter
+
+Read each figure as an interval above the bass. Which intervals does the notation leave implicit?
+```
+
 A *thoroughbass* (It. *Basso continuo*, Ger. *Generalbaß*, also called a *figured bass*) is a harmonic shorthand of a musical passage or work. It is composed of a bass line, and chord symbols—called *figures*. It is called a "thorough" bass or "continuous" bass line because it includes the lowest sounding note at any given moment, *regardless of the instrument or voice sounding the note*. It usually corresponds to a single instrument or vocal part, but not always.
 
 [![A fast upper line moves over a more sparsely moving bass with figures below it to guide the accompaniment.](../assets/graphics/Bach1033.png)](../assets/graphics/Bach1033.png)

@@ -4,6 +4,12 @@ title: "Collections and Scales"
 
 # Collections and Scales
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare two collections by their patterns of adjacent steps. Which differences survive transposition?
+```
+
 Folk, pop, classical, and modern composers often organize pitch materials using scales other than major and minor. Some of these scales, like the various diatonic *modes* and the pentatonic collection, are relatively familiar to most listeners. Others — such as octatonic, whole-tone, and acoustic collections/scales — are more novel, and usually (but not always) found in twentieth- and twenty-first-century compositions.
 
 When characterizing many of these new musical resources, the word “collection” is often more appropriate than "scale." A *collection* is a group of notes — usually five or more. Imagine a collection as a source from which a composer can draw musical material — a kind of “soup” within which pitch-classes float freely. Collections by themselves do not imply a tonal center. But in a composition a composer may establish a tonal center by privileging one note of the collection, which we then call a *scale*. 

@@ -4,6 +4,12 @@ title: "Triads and seventh chords"
 
 # Triads and seventh chords
 
+```{tip} As you read
+:class: qp-chapter
+
+Stack a chord in thirds. Identify its root before deciding whether it has a seventh.
+```
+
 A chord is any combination of three or more pitch classes that sound simultaneously.
 
 A three-note chord whose pitch classes can be arranged as thirds is called a *triad*.

@@ -4,6 +4,12 @@ title: "Typesetting a keyboard-style voice-leading exercise"
 
 # Typesetting a keyboard-style voice-leading exercise
 
+```{tip} As you read
+:class: qp-chapter
+
+Track each voice across the staves. Check whether stem direction makes the parts easy to follow.
+```
+
 In MuseScore, use the *voices* tool (the same is true for Finale and NoteFlight, though the specific process is a little different):
 
 <iframe src="https://player.vimeo.com/video/61032934" width="500" height="375" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe> <p><a href="http://vimeo.com/61032934">Typesetting a keyboard-style voice-leading exercise in MuseScore</a> from <a href="http://vimeo.com/user11692346">Kris Shaffer</a> on <a href="http://vimeo.com">Vimeo</a>.</p>

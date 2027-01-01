@@ -4,6 +4,12 @@ title: "Harmony in pop/rock music"
 
 # Harmony in pop/rock music
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the recurring bass pattern with the chord roots. Do they imply the same grouping?
+```
+
 Harmony in pop/rock music does not always follow the same norms and patterns of classical-era music. Thus, functional-bass notation does not work for all situations. Instead, we will primarily use Roman numerals for our analysis of harmony in pop/rock music, occasionally using functional bass as a supplement to help us make sense of a particular harmonic pattern or relate it to what we’ve studied in classical harmony.
 
 One key difference between rock and classical harmony is that chords in pop/rock music are almost always root-position triads or seventh chords. This affects the “rules” of harmonic syntax, as 6/3 chords in classical progressions are replaced by 5/3 chords in pop/rock progressions. (For instance, the classical progression **IV–IV<sup>6</sup>** becomes **IV–VI**. The same bass line does the same work, but by using a 5/3 chord instead of a 6/3 chord, the functional progression changes to something that would "break the rules" of classical syntax.) This can make harmonic analysis a little tricky in pop/rock music, especially since there is no published theory of rock harmony that is equal to Quinn’s functional theory of classical harmony. However, it makes chord labeling and harmonic dictation simpler. Most of the time, all you need is the scale degree of the bass.

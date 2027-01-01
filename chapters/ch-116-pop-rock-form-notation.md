@@ -4,6 +4,12 @@ title: "Form in pop/rock music – Analytical notation"
 
 # Form in pop/rock music – Analytical notation
 
+```{tip} As you read
+:class: qp-chapter
+
+Draw a form chart that distinguishes repeated music from repeated text. Can someone else follow it?
+```
+
 Following are notational conventions for analyses of musical form.
 
 ## Capital letters

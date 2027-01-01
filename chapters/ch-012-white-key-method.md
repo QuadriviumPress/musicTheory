@@ -4,6 +4,12 @@ title: "Calculating Intervals: The White-Key Method"
 
 # Calculating Intervals: The White-Key Method
 
+```{tip} As you read
+:class: qp-chapter
+
+Determine an interval on white keys first. Predict what raising only the upper pitch will change.
+```
+
 Ultimately, [intervals](ch-011-intervals.md) need to be committed to memory, both aurally and visually. There are, however, a few tricks to learning this quickly. One such trick is the so-called *white-key method*. 
 
 ## White-Key Method

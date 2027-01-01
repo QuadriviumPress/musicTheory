@@ -4,6 +4,12 @@ title: "The \"50s doo-wop\" progression"
 
 # The "50s doo-wop" progression
 
+```{tip} As you read
+:class: qp-chapter
+
+Locate the point where the cycle begins again. What makes that return audible?
+```
+
 **&#124;&#124;: I – VI – IV – V :&#124;&#124;**  
 or  
 **&#124;&#124;: I – VI – II – V :&#124;&#124;**

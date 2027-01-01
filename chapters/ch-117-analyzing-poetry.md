@@ -4,6 +4,12 @@ title: "Analyzing poetry"
 
 # Analyzing poetry
 
+```{tip} As you read
+:class: qp-chapter
+
+Mark stressed syllables and line endings. Do the rhyme scheme and stress pattern suggest the same divisions?
+```
+
 *This resource created by Jonathan Sircy, Department of English, Charleston Southern University.*
 
 ## What is poetry?

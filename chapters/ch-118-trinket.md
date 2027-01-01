@@ -4,6 +4,12 @@ title: "Using Trinket"
 
 # Using Trinket
 
+```{tip} As you read
+:class: qp-chapter
+
+Change one input in a small example. Predict the result before running it and compare with the output.
+```
+
 <iframe class="trinket" src="https://trinket.io/embed/music/a089e987ca" width="100%" height="300" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
 *Error-detection exercise from [Composing a first-species counterpoint](ch-020-first-species.md).*
 

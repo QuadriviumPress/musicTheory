@@ -4,6 +4,12 @@ title: "Protonotation"
 
 # Protonotation
 
+```{tip} As you read
+:class: qp-chapter
+
+Sketch a rhythm before choosing a time signature. Which details must your sketch preserve?
+```
+
 *Protonotation* is a system of musical notation stripped of complicating elements, and focusing only on basic elements of meter, rhythm, and scale degree. (This system is drawn from Gary Karpinski's *Manual for Ear Training and Sight Singing*.) Following is an example melody in both standard notation and protonotation (click images to view full size).
 
 [![A melody in protonotation uses vertical beat marks, solfège syllables and horizontal lines for sustained sounds.](../assets/graphics/protonotation/demoMel.png)](../assets/graphics/protonotation/demoMel.png)

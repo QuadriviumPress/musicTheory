@@ -4,6 +4,12 @@ title: "Analyzing a post-tonal piece from scratch"
 
 # Analyzing a post-tonal piece from scratch
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose a short segment and justify its boundaries before testing any pitch-class relationships.
+```
+
 What makes post-tonal music so interesting is the uniqueness of each piece. As György Ligeti points out, many post-tonal works make use of "one-of-a-kind forms" ("On Form in New Music," 1966). In the best cases, these one-of-a-kind forms can make listening to this music very engaging. (In the worst cases, it can be quite disorienting and frustrating.) In most cases, though, this constant uniqueness makes analysis difficult, as there is not one process or one set of tools that can help musicians figure out the structure and meaning of a piece.
 
 However, there are some general principles that can guide our engagement with post-tonal works. Keeping these principles — really, *questions* — in mind early in the analytical process can help us relate what we are hearing to what we already know, and can help us figure out what tools and procedures to use as we dig deeper into the piece.

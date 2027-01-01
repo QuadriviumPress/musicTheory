@@ -4,6 +4,12 @@ title: "Sonata form – expositional modules and cadences"
 
 # Sonata form – expositional modules and cadences
 
+```{tip} As you read
+:class: qp-chapter
+
+Label each module by its task. Which cadence gives the strongest evidence for the boundary?
+```
+
 Following are definitions for important modules and cadences found in sonata-form expositions.
 
 ## Cadences

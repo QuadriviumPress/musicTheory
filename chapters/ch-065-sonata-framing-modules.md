@@ -4,6 +4,12 @@ title: "Sonata form – framing modules (introduction & coda)"
 
 # Sonata form – framing modules (introduction & coda)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare an introduction and a coda. What tells you each lies outside the central action?
+```
+
 The *grammar* of a sonata — the basic harmonic and thematic story that anchors the formal style — is accomplished largely in the exposition, development, and especially the recapitulation. Of course, sonata-form movements typically have other narratives to tell musically, and the bigger the story, the more care composers take to hold it all together. 
 
 Larger sonata movements tend to have one or more framing modules: either an *introduction*, a *coda*, or both. These help to "frame" the big picture, and to create a coherent musical narrative — often an arc that builds in tension to a climax and resolves to a point of relative rest by the end of the movement.

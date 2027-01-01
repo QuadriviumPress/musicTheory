@@ -4,6 +4,12 @@ title: "Form in pop/rock music – Overview"
 
 # Form in pop/rock music – Overview
 
+```{tip} As you read
+:class: qp-chapter
+
+Sketch a section map using changes in lyrics, texture and harmony. Where do the clues disagree?
+```
+
 Pop/rock songs of the late twentieth century tend to follow one of three large-scale structural patterns. 
 
 ## Strophic form

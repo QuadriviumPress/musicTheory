@@ -4,6 +4,12 @@ title: "Complements"
 
 # Complements
 
+```{tip} As you read
+:class: qp-chapter
+
+List the pitch classes missing from a collection. Check that both sets together exhaust all twelve.
+```
+
 The *literal complement* of a pitch-class set is every pitch not included in that set. For example, the complement of the seven-note C major scale is the five-note pentatonic scale: F-sharp, G-sharp, A-sharp, C-sharp, and D-sharp.
 
 The complement of any *n-chord* is always a *12-n*  chord. Thus, a trichord's compliment will be a nonachord, a tetrachords an octachord, and so on.

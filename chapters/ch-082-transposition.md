@@ -4,6 +4,12 @@ title: "Transposition"
 
 # Transposition
 
+```{tip} As you read
+:class: qp-chapter
+
+Apply one transposition to every pitch class. Check that the intervals between pitches survive.
+```
+
 In post-tonal music, transposition is often associated with motion: Take a chord, motive, melody, and when it is transposed, the aural effect is of *moving* that chord, motive, or melody in some direction. That’s the effect here, in two disconnected passages from Debussy's, *La cathédrale engloutie*:
 
 [![Arcs connect corresponding groups of notes before and after transposition.](../assets/graphics/postTonal/transposition.png)](../assets/graphics/postTonal/transposition.png)

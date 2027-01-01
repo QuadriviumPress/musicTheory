@@ -4,6 +4,12 @@ title: "Form in pop/rock music – Formal functions"
 
 # Form in pop/rock music – Formal functions
 
+```{tip} As you read
+:class: qp-chapter
+
+Explain what a section does for the section that follows it. Does it build expectation or provide arrival?
+```
+
 ## Functions for Primary Modules
 
 ### Strophe (A)

@@ -4,6 +4,12 @@ title: "Twelve-Tone Music — Derived Rows"
 
 # Twelve-Tone Music — Derived Rows
 
+```{tip} As you read
+:class: qp-chapter
+
+Partition a row into equal groups. Can one transformation relate the groups?
+```
+
 _Derived rows_ are rows whose non-overlapping segments (*discrete* segments) belong to the same set class. Because they must not overlap, discrete subsets divide the row into either six 2-note segments, four 3-note segments, three 4-note segments, or two 6-note segments. (In general, we are mostly concerned with rows that are trichordally- or tetrachordally-derived.)
 
 An example is offered below. This row (from Webern's String Quartet, Op. 28) has been divided into discrete tetrachords and discrete dyads. All of the tetrachords belong to the set class (0123). Thus, we say that the row is tetrachordally derived, and that it is *generated* by (0123). Further, the discrete dyads indicated an interesting dyadic derivation, by (01).

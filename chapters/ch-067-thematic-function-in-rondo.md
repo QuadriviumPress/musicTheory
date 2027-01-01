@@ -4,6 +4,12 @@ title: "Thematic Function in Rondo Form"
 
 # Thematic Function in Rondo Form
 
+```{tip} As you read
+:class: qp-chapter
+
+Distinguish a refrain from an episode by its role in the whole movement.
+```
+
 Rondos are characterized by the alternation of *refrains* and *episodes*. Each return of the refrain is in the tonic key, and presents the same melodic/motivic material, while episodes contrast melodically and tonally.
 
 *Refrains* are generally simple, tight-knit themes that end with a PAC in the tonic key. Thematically, a rondo's refrain is most commonly constructed in one of two ways: (1) as a simple (usually tight-knit, often periodic) theme type, or (2) as a rounded binary.

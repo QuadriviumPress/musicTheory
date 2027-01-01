@@ -4,6 +4,12 @@ title: "External Expansions"
 
 # External Expansions
 
+```{tip} As you read
+:class: qp-chapter
+
+Find material outside the core theme. Does it prepare the opening or extend the close?
+```
+
 A theme is often preceded or followed by material outside of its typical boundaries, but which is clearly dependent on the theme. This material is *external* to the theme itself— “before-the-beginning” or “after-the-end," as William Caplin as termed it.
 
 ## Prefix

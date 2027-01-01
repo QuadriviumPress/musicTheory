@@ -4,6 +4,12 @@ title: "The blues progression"
 
 # The blues progression
 
+```{tip} As you read
+:class: qp-chapter
+
+Divide the blues pattern into phrases. What signals the turnaround in the final phrase?
+```
+
 A *12-bar blues progression* is composed of three (typically) four-bar phrases. The first phrase is entirely tonic harmony (I). The second phrase contains two bars of subdominant (IV) and two bars of tonic (I). The final phrase begins with one bar of dominant (V) followed by one bar of subdominant (IV) and two bars of tonic (I). The third phrase may or may not end with a *turnaround*.
 
 > I / / / | IV / I / | V IV I /

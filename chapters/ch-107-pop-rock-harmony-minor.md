@@ -4,6 +4,12 @@ title: "Harmonic functions in minor"
 
 # Harmonic functions in minor
 
+```{tip} As you read
+:class: qp-chapter
+
+Track the sixth and seventh scale degrees. How do their forms affect the available harmonies?
+```
+
 In classical harmony, usually the same chords are used in major and in minor with the same functions. For example, **T1 S4 D5 T1** (**I IV**-or-**II V I**) is common in both modes, though the quality of chords will change. In rock/pop music, especially that of the last 20 years or so, there are some common differences in the normative harmonic patterns of major and minor modes.
 
 For instance, the most common **S–D** progression in major is **IV–V**. While this is also common in minor, there is another common **S–D** progression that is far more common in minor than major: **bVI–bVII**. Thus the typical cadential bass line of *fa*–*sol*–*do* is replaced by *le*–*te*–*do*. In other words, **Dm–E(m)–Am** is replaced by **F–G–Am**.

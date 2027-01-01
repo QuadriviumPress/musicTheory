@@ -6,6 +6,12 @@ title: "Chromatic solfège syllables and sequentials"
 
 [Exercises to build fluency](#review-016-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the syllables for a raised degree and a lowered neighboring degree. What does each spelling suggest?
+```
+
 ## Chromatically raised pitches
 
 In a major key, *mi* and *ti* form a semitone with the pitches above them in the scale. As a result, they are not usually chromatically raised. The other scale degrees—*d*, *re*, *fa*, *sol*, and *la*—can all be raised by semitone without reproducing another tone in the scale. In each case, the vowel of the solfège syllable is changed to "i" to reflect the higher pitch. *Do* becomes *di*, *re* becomes *ri*, and so on. 

@@ -4,6 +4,12 @@ title: "Harmonic syntax - prolongation"
 
 # Harmonic syntax - prolongation
 
+```{tip} As you read
+:class: qp-chapter
+
+Bracket a span that prolongs one harmony. Which intervening chords support that reading?
+```
+
 Following are the primary techniques used to prolong functional zones in an idealized classical phrase. Examples of specific progressions and notational conventions are provided.
 
 ## Change-of-figure prolongation

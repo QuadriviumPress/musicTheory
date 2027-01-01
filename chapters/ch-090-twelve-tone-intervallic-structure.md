@@ -4,6 +4,12 @@ title: "Twelve-Tone Music — Intervallic Structure"
 
 # Twelve-Tone Music — Intervallic Structure
 
+```{tip} As you read
+:class: qp-chapter
+
+Trace successive directed intervals. Which patterns recur even when the starting pitch changes?
+```
+
 Pitch-class orderings are not the only things ordered by twelve-tone rows. Because pitch classes are always in relationships with one another, a twelve-tone row is also an ordered collection of *intervals.* Understanding the intervallic structure of a row class is the best way to get a sense of what it will sound like.    
 
 Below, you'll see the figure from resource on [operations](ch-089-twelve-tone-operations.md). Below each of the row forms in that example, I have shown the series of [ordered pitch-class intervals](ch-077-interval-class.md).

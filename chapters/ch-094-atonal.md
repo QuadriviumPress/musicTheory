@@ -4,6 +4,12 @@ title: "Analyzing atonal music"
 
 # Analyzing atonal music
 
+```{tip} As you read
+:class: qp-chapter
+
+Find a recurring interval or collection. Does its placement reinforce a phrase boundary?
+```
+
 Following are a few tips, terms, and common structures that will be helpful for analyzing early twentieth-century atonal music, such as that composed by members of the Second Viennese School (Schönberg, Berg, Webern).
 
 ## Intervals

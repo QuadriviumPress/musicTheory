@@ -4,6 +4,12 @@ title: "Common Tones under Transposition"
 
 # Common Tones under Transposition
 
+```{tip} As you read
+:class: qp-chapter
+
+Predict which pitches survive a transposition, then compare the original and shifted collections.
+```
+
 We've already seen that the set class list can tell us some very interesting and important things about the intervallic properties of a set class and its complement.
 
 It can also tell us how many common tones are retained when a set is transposed.  Here's how it works:

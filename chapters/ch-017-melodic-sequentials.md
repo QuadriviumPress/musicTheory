@@ -4,6 +4,12 @@ title: "Melodic sequentials"
 
 # Melodic sequentials
 
+```{tip} As you read
+:class: qp-chapter
+
+Mark the boundaries of a repeated melodic pattern. Which intervals change as the pattern moves?
+```
+
 The following exercises are called *sequentials*. They are performed by singing the same pattern transposed to each degree of a scale in sequence. For example, the first sequential, *do re mi*, is performed:
 
 do re mi | re mi fa | mi fa sol | etc.

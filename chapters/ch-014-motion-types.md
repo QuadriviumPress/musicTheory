@@ -4,6 +4,12 @@ title: "Types of contrapuntal motion"
 
 # Types of contrapuntal motion
 
+```{tip} As you read
+:class: qp-chapter
+
+Trace two voices between successive notes. Which move together, apart or against a stationary pitch?
+```
+
 There are four types of contrapuntal motion between two musical lines. Differentiating these four types of motion is essential to generating good voice-leading, both strict and free.
 
 In *parallel motion*, two voices move in the same direction by the same generic interval. For example, the following two voices both move up by a step. Note also that both dyads form the same generic interval (sixth). This will always be true when two voices move in parallel motion.

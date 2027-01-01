@@ -4,6 +4,12 @@ title: "Modal mixture"
 
 # Modal mixture
 
+```{tip} As you read
+:class: qp-chapter
+
+Locate a pitch borrowed from the parallel mode. Compare its effect with the diatonic alternative.
+```
+
 *Modal mixture* (also called *modal borrowing*) refers to the use of chords belonging to a parallel key—for example, a passage in F major incorporating one or more chords from F minor. Note that, like with the use of applied chords, this does not necessarily constitute modulation. Only a cadence can confirm a new key. Without a cadence in a new key, the non-diatonic chords are simply "borrowed."
 
 Note that the use of the leading-tone in place of the subtonic, or a melodic-minor figure (*sol–la–ti–do*) in a minor key does *not* constitute modal mixture. Those are considered "native" to the minor mode.

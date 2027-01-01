@@ -6,6 +6,12 @@ title: "Composing a fourth-species counterpoint"
 
 [Exercise](#review-023-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Trace one suspension through preparation, dissonance and resolution. Where does the tie cross the beat?
+```
+
 In fourth-species counterpoint, the counterpoint line and cantus firmus both move once per bar, but they are rhythmically offset from each other by a half note. (Think syncopation on the bar level.) The counterpoint line will be notated in half notes, with each weak-beat half note tied across the bar line to the following strong beat. This arrangement means that in pure fourth-species counterpoint, the two lines always move in oblique motion. It also introduces a new kind of dissonance: the *suspension*. 
 
 ## The suspension

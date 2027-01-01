@@ -4,6 +4,12 @@ title: "Form in pop/rock music – Formal containers and module structures"
 
 # Form in pop/rock music – Formal containers and module structures
 
+```{tip} As you read
+:class: qp-chapter
+
+Identify a repeated unit and count the phrases it contains. Which parts vary on repetition?
+```
+
 ## Formal Containers
 
 ### Phrase

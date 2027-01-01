@@ -4,6 +4,12 @@ title: "Circle-of-fifths progression, minor mode"
 
 # Circle-of-fifths progression, minor mode
 
+```{tip} As you read
+:class: qp-chapter
+
+Follow the roots around the circle. Where does the minor key affect the interval quality?
+```
+
 **&#124;&#124;: I – IV – VII – III :&#124;&#124;**
 
 Much more will be said about circle-of-fifths progressions in the context of classical music. In pop/rock music, we will focus on the above four-chord progression. This is considered a “descending” circle-of-fifths progression because each chord’s root moves down by fifth to the next root. In pop/rock, this progression often happens in minor beginning on I, moving to the relative major. Like the [“singer/songwriter” progression](ch-100-pop-rock-harmony-sscp.md), there is some key ambiguity in this progression, as the starting chord is easily considered tonic, but the motion from VII to III can easily be heard as V–I in the relative major key. And indeed, it can be used to move from the relative minor to the relative major.

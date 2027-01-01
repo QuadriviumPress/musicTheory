@@ -4,6 +4,12 @@ title: "The period"
 
 # The period
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the endings of the antecedent and consequent. What makes the second sound more conclusive?
+```
+
 A period is one type of theme, like the [sentence](ch-047-sentence.md), common to the Classical style.
 
 The period is generally eight measures long and contains two four-measure phrases, called  *antecedent* and *consequent*.

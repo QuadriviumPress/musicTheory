@@ -4,6 +4,12 @@ title: "The Singer/Songwriter chord progression"
 
 # The Singer/Songwriter chord progression
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare two rotations of a repeating chord pattern. Does the perceived tonic change?
+```
+
 **&#124;&#124;: VI – IV – I – V :&#124;&#124;** (in major)  
 **&#124;&#124;: I – VI – III – VII :&#124;&#124;** (in minor) 
 

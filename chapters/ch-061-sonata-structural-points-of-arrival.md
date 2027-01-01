@@ -4,6 +4,12 @@ title: "Sonata form – structural points of arrival"
 
 # Sonata form – structural points of arrival
 
+```{tip} As you read
+:class: qp-chapter
+
+Distinguish an apparent arrival from one confirmed by what follows. What delays closure?
+```
+
 A sonata exposition has two structural arrival points, all associated with, but not equivalent to, cadential arrivals.
 
 ## Medial caesura (MC)

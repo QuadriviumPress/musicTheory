@@ -4,6 +4,12 @@ title: "Sonata Rondo"
 
 # Sonata Rondo
 
+```{tip} As you read
+:class: qp-chapter
+
+Track both refrain returns and key changes. Where does the tonal plan resemble sonata form?
+```
+
 A sonata rondo (ABACABA) features the same refrain-episode alternation that we find in the five-part rondo, but certain aspects of sonata form are infiltrate this alternation.
 
 **Exposition**						**Development**		**Recapitulation**

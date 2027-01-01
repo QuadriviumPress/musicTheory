@@ -4,6 +4,12 @@ title: "Classical theme types"
 
 # Classical theme types
 
+```{tip} As you read
+:class: qp-chapter
+
+Classify a theme using both its opening pattern and its cadences. Do the clues agree?
+```
+
 The following diagrams outline the key internal characteristics and functional role of the various theme types presented in William Caplin’s [*Classical Form*.](https://openlibrary.org/works/OL2689355W/Classical_form) Follow the links below for further explanation and examples.
 
 See also [Classical theme functions](ch-055-theme-functions.md).

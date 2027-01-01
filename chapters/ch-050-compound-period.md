@@ -4,6 +4,12 @@ title: "Compound period"
 
 # Compound period
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the two large halves, then locate the smaller phrases nested inside each.
+```
+
 The compound period (also called the *16-bar period* because its typical form is 16 bars long) is made of *two themes* instead of *two phrases*. Like an [8-bar period](ch-048-period.md), the two halves of the compound period exhibit [antecedent](ch-055-theme-functions.md#antecedent) and [consequent](ch-055-theme-functions.md#consequent) function. To distinguish them, we will call these "large antecedents" and "large consequents."
 
 The thematic types available to the two halves of the compound period must be conducive to the functions of antecedent and consequent. Thus,

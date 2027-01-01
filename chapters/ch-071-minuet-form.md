@@ -4,6 +4,12 @@ title: "Minuet form"
 
 # Minuet form
 
+```{tip} As you read
+:class: qp-chapter
+
+Distinguish the repeats within a minuet from the return of the entire minuet after the trio.
+```
+
 ## Formal containers in the classical minuet
 
 A classical minuet movement typically contains a *main minuet*, followed by a *trio* that is very similar in structure with a minuet, followed by a *da capo* repeat of the main minuet (usually performed without taking the repeats). The movement, then, has a large-scale ABA' form: *minuet–trio–minuet da capo*.

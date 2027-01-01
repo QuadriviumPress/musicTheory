@@ -4,6 +4,12 @@ title: "Galant Schemata – continuation patterns"
 
 # Galant Schemata – continuation patterns
 
+```{tip} As you read
+:class: qp-chapter
+
+Find a sequential passage and mark the unit that moves. How does repetition sustain forward motion?
+```
+
 The three schema below were described first by the eighteenth-century theorist Joseph Riepel. They are ["continuation patterns"](http://www.mtosmt.org/issues/mto.05.11.2/mto.05.11.2.eckert.html), often found after the first double bar in a minuet. The "Fonte" and "Monte" are both sequential, the "Ponte" is a way of extending a harmony.
 
 

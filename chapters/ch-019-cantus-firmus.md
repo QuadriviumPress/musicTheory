@@ -6,6 +6,12 @@ title: "Composing a cantus firmus"
 
 [Practice exercise](#review-019-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Sketch the contour of a cantus firmus. Where is its highest point, and how is it approached?
+```
+
 Exercises in strict voice-leading, or species counterpoint, begin with a single, well formed musical line called the *cantus firmus* (fixed voice, or fixed melody; pl. *cantus firmi*). *Cantus firmus* composition gives us the opportunity to engage the following fundamental musical traits:
 
 - smoothness  

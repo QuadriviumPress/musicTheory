@@ -4,6 +4,12 @@ title: "Minor-pentatonic-based pop/rock tonality"
 
 # Minor-pentatonic-based pop/rock tonality
 
+```{tip} As you read
+:class: qp-chapter
+
+Mark the pitches of the minor pentatonic collection. Which chord tones lie outside it?
+```
+
 A uniquely rock phenomenon is the common use of major triads or power chords (open fifths) built upon members of the pentatonic scale. In such a "tonal system," songs make heavy use of **I**, **flat-III**, **IV**, **V**, and **flat-VII**. A related practice uses a different "rotation" of the pentatonic scale, replacing **V** with **flat-VI**.
 
 For example, the chorus of The Beatles' "Sgt. Pepper's Lonely Hearts Club Band" is based on **I**, **flat-III**, and **IV** (all major triads). 

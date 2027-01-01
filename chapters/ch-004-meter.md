@@ -6,6 +6,12 @@ title: "Meter and time signatures"
 
 [Examples](#review-004-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Tap six equal pulses. Accent every second pulse, then every third. Describe how the beat changes.
+```
+
 Meter involves the way multiple pulse layers work together to organize music in time. Standard meters in Western music can be classified into *simple meters* and *compound meters*, as well as *duple*, *triple*, and *quadruple* meters. 
 
 Duple, triple, and quadruple classifications result from the relationship between the counting pulse and the pulses that are *slower* than the counting pulse. In other words, it is a question of *grouping*: how many beats occur in each bar. If counting-pulse beats group into twos, we have duple meter; groups of three, triple meter; groups of four, quadruple meter. Conducting patterns are determined based on these classifications. 

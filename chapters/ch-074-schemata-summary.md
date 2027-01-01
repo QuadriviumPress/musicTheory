@@ -4,6 +4,12 @@ title: "Galant schemata – summary"
 
 # Galant schemata – summary
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare two schemata by bass motion and scale degrees in the upper voice.
+```
+
 ## Openings (presentations)
 
 The following schemata tend to appear at the opening of themes, often as the framework for a presentation phrase in a [sentence](ch-047-sentence.md).

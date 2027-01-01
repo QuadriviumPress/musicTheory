@@ -4,6 +4,12 @@ title: "Chromatically altered subdominant chords"
 
 # Chromatically altered subdominant chords
 
+```{tip} As you read
+:class: qp-chapter
+
+Identify the altered scale degree and follow its resolution. How does it intensify the approach to the dominant?
+```
+
 The most common chromatically altered subdominant chords (aside from the applied dominant of V) are the *Neapolitan chord* and the various *augmented-sixth chords*. 
 
 <img src="../assets/graphics/N-AugSixths.png" alt="Neapolitan chord and augmented sixth chords, as described below, notated on a staff in basso-continuo style in G minor or major." style="width: 75%; display: block; margin: auto;" />

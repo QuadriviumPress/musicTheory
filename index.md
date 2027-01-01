@@ -31,6 +31,34 @@ or [write a first-species counterpoint](#review-020-practice).
 The text is licensed under [CC BY-SA 4.0](LICENSE-CONTENT.md), so it can be
 shared and adapted with attribution under the same license.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} What distinguishes two groups of three eighth notes from three groups of two?
+:class: dropdown qp-review
+
+The main beats fall on notes one and four in the first grouping, and on one, three and five in the second. Clap the accents to feel the difference.
+
+[Review meter](chapters/ch-004-meter.md)
+```
+
+```{admonition} How many eighth notes fill the duration of a dotted quarter note?
+:class: dropdown qp-review
+
+Three. A quarter lasts two eighths, and the dot adds half the original duration.
+
+[Review rhythmic values](chapters/ch-006-rhythmic-values.md)
+```
+
+```{admonition} Where do the half steps fall in an ascending major scale?
+:class: dropdown qp-review
+
+Between degrees three and four, and between seven and the octave. The other adjacent steps are whole steps.
+
+[Review scales](chapters/ch-009-scales.md)
+```
+
 ## Downloadable editions
 
 <!-- export-downloads:start -->

@@ -4,6 +4,12 @@ title: "Intervals and dyads"
 
 # Intervals and dyads
 
+```{tip} As you read
+:class: qp-chapter
+
+Count letter names before counting semitones. Explain why both counts matter for naming an interval.
+```
+
 An *interval* is the distance between two pitches, usually measured as a number of steps on a scale.
 
 A *dyad* is a pair of pitches sounding together (in other words, a two-note chord). Since a dyad is defined by the interval between the two pitches, dyads are often simply called intervals.

@@ -4,6 +4,12 @@ title: "Embellishing tones"
 
 # Embellishing tones
 
+```{tip} As you read
+:class: qp-chapter
+
+Temporarily remove an embellishing tone. Which underlying pitches does it connect or decorate?
+```
+
 ## Passing Tone (PT)
 
 ![][passing]

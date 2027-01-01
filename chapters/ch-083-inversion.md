@@ -4,6 +4,12 @@ title: "Inversion"
 
 # Inversion
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose an inversion index. Verify that each original pitch class and its image sum to that index modulo twelve.
+```
+
 Inversion, like transposition, is often associated with motion that connects similar objects. You need to be able to (1) invert a collection of pitches and (2) determine the inversional relationship between two collections of pitches.
 
 [![An arrow links two three-note collections related by inversion followed by transposition by four semitones.](../assets/graphics/postTonal/inversion.png)](../assets/graphics/postTonal/inversion.png)

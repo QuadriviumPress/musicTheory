@@ -4,6 +4,12 @@ title: "Scales and scale degrees"
 
 # Scales and scale degrees
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose a tonic and label the scale degrees above it. Repeat with a different tonic.
+```
+
 A scale is a succession of pitches ascending or descending in steps. There are two types of steps: *half steps* and *whole steps*. A half step (H) consists of two adjacent pitches on the keyboard. A whole step (W) consists of two half steps. Usually, the pitches in a scale are each notated with different letter names, though this isn't always possible or desirable. 
 
 ## The Chromatic Scale

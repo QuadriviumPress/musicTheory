@@ -4,6 +4,12 @@ title: "Harmonic functions"
 
 # Harmonic functions
 
+```{tip} As you read
+:class: qp-chapter
+
+Find two chords that can serve the same harmonic function. What makes them interchangeable here?
+```
+
 If a musical function describes the role that a particular musical element plays in the creation of a larger musical unit, then *a harmonic function describes the role that a particular chord plays in the creating of a larger harmonic progression*. Each chord tends to occur in some musical situations more than others, to progress to some chords more than others. These tendencies work together to create meaningful harmonic progressions, which can in turn form the harmonic foundation for musical *phrases*, *themes*, and larger formal units.
 
 Generally speaking, the function of a chord concerns the notes that belong to it (its *internal characteristics*), the chords that tend to precede and follow it, and where it tends to be employed in the course of a musical phrase.

@@ -4,6 +4,12 @@ title: "Rhythmic values"
 
 # Rhythmic values
 
+```{tip} As you read
+:class: qp-chapter
+
+Replace one long note with shorter notes that fill exactly the same time.
+```
+
 Rhythm refers to the combination of long and short durations in time. Durations are notated with either unfilled or filled noteheads. Unfilled noteheads can appear with or without a stem; filled noteheads always appear with a stem. Flags can be added to the stems of filled noteheads; each flag shortens the duration by half. 
 
 <img alt="A branching chart halves each note value in turn from whole note through thirty-second note." src="../assets/graphics/durations.png" width="60%">

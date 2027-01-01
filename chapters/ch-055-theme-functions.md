@@ -4,6 +4,12 @@ title: "Thematic Function"
 
 # Thematic Function
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose one passage and explain how it signals a beginning, middle or ending.
+```
+
 This page is a quick-reference. For examples of these functions in musical contexts, see the resource on [Classical theme types](ch-054-classical-themes.md).
 
 ## Initiating Functions

@@ -4,6 +4,12 @@ title: "The Pachelbel progression"
 
 # The Pachelbel progression
 
+```{tip} As you read
+:class: qp-chapter
+
+Distinguish the recurring bass from the changing material above it. Which layer establishes continuity?
+```
+
 **&#124;&#124;: I – V – VI – III – IV – I – IV – V :&#124;&#124;**
 
 The Pachelbel progression comes from ‘Canon’ in D Major by ‘Pachelbel’ (the scare quotes indicate that the piece is neither a canon nor likely composed by Pachelbel). It’s prevalence in popular music has recently been made famous by comedian Rob Paravonian's ["Pachelbel Rant."](https://www.youtube.com/watch?v=JdxkVQy7QLM).

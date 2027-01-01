@@ -4,6 +4,12 @@ title: "Basic notation"
 
 # Basic notation
 
+```{tip} As you read
+:class: qp-chapter
+
+Find a notehead, stem and flag. Which features tell you duration, and which tell you pitch?
+```
+
 ## Notes
 
 When written on a staff, a note indicates a pitch and rhythmic value. The notation consists of a *notehead* (either empty or filled in), and optionally can include a *stem*, *beam*, *dot*, or *flag*. 

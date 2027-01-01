@@ -4,6 +4,12 @@ title: "Generating Roman numerals from a figured bass line"
 
 # Generating Roman numerals from a figured bass line
 
+```{tip} As you read
+:class: qp-chapter
+
+Build the pitches above the bass before assigning a Roman numeral. Does the bass carry the root?
+```
+
 Both bass lines and root progressions are important for the study and mastery of tonal harmony. Most of our work will focus on the bass lines, and what follows will help you analyze the root progressions present in any figured bass line. In other words, this will help you perform a Roman numeral analysis of a figured bass line. 
 
 Note that on the charts below, generic capital Roman numerals are provided. 

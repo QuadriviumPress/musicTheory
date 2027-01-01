@@ -4,6 +4,12 @@ title: "Tendency tones and functional harmonic dissonances"
 
 # Tendency tones and functional harmonic dissonances
 
+```{tip} As you read
+:class: qp-chapter
+
+Track one unstable tone across a chord change. Does its resolution occur in the same voice?
+```
+
 In strict keyboard style, there are two main types of pitch tendency to keep in mind: *tendency tones* and *functional dissonances*.
 
 ## Tendency tones

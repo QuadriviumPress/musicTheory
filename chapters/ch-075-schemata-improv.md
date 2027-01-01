@@ -4,6 +4,12 @@ title: "Improvising a sentence with galant schemata"
 
 # Improvising a sentence with galant schemata
 
+```{tip} As you read
+:class: qp-chapter
+
+Plan an opening, continuation and cadence. Decide where one pattern hands off to the next.
+```
+
 The [classical sentence](ch-047-sentence.md) lends itself well to *galant* schemata. In fact, we have labeled many of the schemata on our [summary page](ch-074-schemata-summary.md) as "presentation" or "continuation" schemata. Many four-stage schemata tend to appear with the melodic configuration common to the presentation phrase: a basic idea and its varied repetition.
 
 Take the opening theme from Haydn's Piano Sonata in G Major, Hob. XVI:27, third movement.

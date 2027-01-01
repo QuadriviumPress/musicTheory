@@ -4,6 +4,12 @@ title: "Twelve-Tone Music — Invariance"
 
 # Twelve-Tone Music — Invariance
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare corresponding segments before and after a transformation. What stays fixed in position or content?
+```
+
 *Invariance* refers to the preservation of something: intervals, dynamics, rhythms, pitches, and so on. In elementary twelve-tone theory, we are mostly concerned with *intervallic* invariance and *pitch class segmental* invariance.
 
 **Intervallic Invariance**

@@ -4,6 +4,12 @@ title: "The Small Ternary"
 
 # The Small Ternary
 
+```{tip} As you read
+:class: qp-chapter
+
+Identify the returning opening material. What changes after the contrasting middle?
+```
+
 Like the smaller [sentence](ch-047-sentence.md), [period](ch-048-period.md), and [hybrid](ch-049-hybrid-themes.md) themes, the small ternary can act alone as the theme of a full-movement form. The small ternary is larger, however--constructed from themes just as the smaller theme types were constructed from phrases and sub-phrases. As a slightly larger structure, this theme type involves interesting questions about formal organization and perception--questions that stem from its historical pedigree among other things--that we will also find in the full-movement forms.
 
 This theme type is normally expressed through three [thematic functions](ch-055-theme-functions.md): "exposition (A)," "contrasting middle (B)," and "recapitulation (A)." 

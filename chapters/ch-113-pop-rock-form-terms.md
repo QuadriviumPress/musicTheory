@@ -4,6 +4,12 @@ title: "Form in pop/rock music – Terminology and basic concepts"
 
 # Form in pop/rock music – Terminology and basic concepts
 
+```{tip} As you read
+:class: qp-chapter
+
+Distinguish a recurring refrain within a verse from a separate chorus.
+```
+
 This document is a glossary of terms and concepts that we will use in our analysis of pop/rock music. Terms, concepts, definitions, and notational guidelines in this document are taken either from common convention; the published or unpublished work of Jason Summach, John Covach, Walter Everett, Mark Spicer, or Daniel Harrison; or some combination thereof.
 
 ## Poetic terminology

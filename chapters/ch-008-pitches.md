@@ -4,6 +4,12 @@ title: "Pitches and octave designations"
 
 # Pitches and octave designations
 
+```{tip} As you read
+:class: qp-chapter
+
+Locate the boundary between two numbered octaves. Name the pitches immediately on either side.
+```
+
 ## The Keyboard
 
 The keyboard is great for helping you develop a visual, aural, and tactile understanding of music theory. On the illustration below, the *pitch-class* letter names are written on the keyboard. 
