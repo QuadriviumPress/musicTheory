@@ -5,6 +5,8 @@ open, interactive textbook for college-level music theory and aural skills.
 The original Jekyll pages have been migrated into a structured MyST book while
 preserving their figures, handouts, source files, audio, and embedded media.
 
+The [archived graphics directory](https://github.com/QuadriviumPress/musicTheory/tree/fe257dd8665cbeca7d8a6a8b09547659826ab45b/assets/graphics) preserves 32 PNG files and 28 PDFs outside the current lesson sequence. The [editable handout](assets/graphics/Handouts/HarmoniesByBassScaleDegree.md) remains in this repository. The original attribution and licensing in [SOURCES.md](SOURCES.md) apply.
+
 ## Develop locally
 
 Use Node 26 and npm 11.20.0, then install the pinned dependencies:
