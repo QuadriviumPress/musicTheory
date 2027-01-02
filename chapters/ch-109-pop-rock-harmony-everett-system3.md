@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-109-pop-rock-harmony-everett-system3.pdf
+    title: Download lesson PDF
+    static: true
 title: "Pop/rock tonality with modal borrowing"
 ---
 

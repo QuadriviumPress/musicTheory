@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-091-twelve-tone-music-derivation.pdf
+    title: Download lesson PDF
+    static: true
 title: "Twelve-Tone Music — Derived Rows"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-079-scales2.pdf
+    title: Download lesson PDF
+    static: true
 title: "Collections and Scales"
 ---
 

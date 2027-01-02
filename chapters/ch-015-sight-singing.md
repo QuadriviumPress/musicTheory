@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-015-sight-singing.pdf
+    title: Download lesson PDF
+    static: true
 title: "Sight-singing tips"
 ---
 

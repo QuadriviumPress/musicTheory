@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-019-cantus-firmus.pdf
+    title: Download lesson PDF
+    static: true
 title: "Composing a cantus firmus"
 ---
 

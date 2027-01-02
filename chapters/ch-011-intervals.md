@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-011-intervals.pdf
+    title: Download lesson PDF
+    static: true
 title: "Intervals and dyads"
 ---
 

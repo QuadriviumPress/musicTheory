@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-052-small-ternary.pdf
+    title: Download lesson PDF
+    static: true
 title: "The Small Ternary"
 ---
 

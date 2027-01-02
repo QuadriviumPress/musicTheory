@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-117-analyzing-poetry.pdf
+    title: Download lesson PDF
+    static: true
 title: "Analyzing poetry"
 ---
 

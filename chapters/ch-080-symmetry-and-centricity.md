@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-080-symmetry-and-centricity.pdf
+    title: Download lesson PDF
+    static: true
 title: "Symmetry and Centricity"
 ---
 

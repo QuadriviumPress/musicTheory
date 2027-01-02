@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-008-pitches.pdf
+    title: Download lesson PDF
+    static: true
 title: "Pitches and octave designations"
 ---
 

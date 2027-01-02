@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-020-first-species.pdf
+    title: Download lesson PDF
+    static: true
 title: "Composing a first-species counterpoint"
 ---
 

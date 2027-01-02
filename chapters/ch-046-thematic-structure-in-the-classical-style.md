@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-046-thematic-structure-in-the-classical-style.pdf
+    title: Download lesson PDF
+    static: true
 title: "Thematic Structure in the Classical Style"
 ---
 

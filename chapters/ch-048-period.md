@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-048-period.pdf
+    title: Download lesson PDF
+    static: true
 title: "The period"
 ---
 

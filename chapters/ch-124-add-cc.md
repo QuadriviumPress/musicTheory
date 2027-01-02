@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-124-add-cc.pdf
+    title: Download lesson PDF
+    static: true
 title: "Adding a Creative Commons license to a blog post"
 ---
 

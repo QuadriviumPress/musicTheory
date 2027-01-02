@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-113-pop-rock-form-terms.pdf
+    title: Download lesson PDF
+    static: true
 title: "Form in pop/rock music – Terminology and basic concepts"
 ---
 

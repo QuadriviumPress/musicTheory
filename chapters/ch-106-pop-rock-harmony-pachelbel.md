@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-106-pop-rock-harmony-pachelbel.pdf
+    title: Download lesson PDF
+    static: true
 title: "The Pachelbel progression"
 ---
 

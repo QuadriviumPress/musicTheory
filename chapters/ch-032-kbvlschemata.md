@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-032-kbvlschemata.pdf
+    title: Download lesson PDF
+    static: true
 title: "Keyboard-style voice-leading schemata"
 ---
 

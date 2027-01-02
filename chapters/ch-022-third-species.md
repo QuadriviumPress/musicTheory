@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-022-third-species.pdf
+    title: Download lesson PDF
+    static: true
 title: "Composing a third-species counterpoint"
 ---
 

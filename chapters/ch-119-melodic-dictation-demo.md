@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-119-melodic-dictation-demo.pdf
+    title: Download lesson PDF
+    static: true
 title: "Melodic dictation demo"
 ---
 

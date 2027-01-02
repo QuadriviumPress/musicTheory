@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-026-rnfrom-fb.pdf
+    title: Download lesson PDF
+    static: true
 title: "Generating Roman numerals from a figured bass line"
 ---
 

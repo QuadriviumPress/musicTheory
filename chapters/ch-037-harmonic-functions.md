@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-037-harmonic-functions.pdf
+    title: Download lesson PDF
+    static: true
 title: "Harmonic functions"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-067-thematic-function-in-rondo.pdf
+    title: Download lesson PDF
+    static: true
 title: "Thematic Function in Rondo Form"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-051-compound-sentence.pdf
+    title: Download lesson PDF
+    static: true
 title: "Compound Sentence"
 ---
 

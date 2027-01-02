@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-108-pop-rock-harmony-everett-system2.pdf
+    title: Download lesson PDF
+    static: true
 title: "Pop/rock tonality that draws on diatonic modes"
 ---
 

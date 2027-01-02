@@ -47,3 +47,19 @@ BASE_URL=/musicTheory npm run build
 Textbook content is available under CC BY-SA 4.0. Template and build-system
 code is available under the MIT License; see `LICENSE` and
 `LICENSE-CONTENT.md`.
+
+## Individual lesson PDFs
+
+With the full PDF in `exports/` (from `npm run build:pdf` or the Exports
+artifact), run the following in a Python virtual environment before building
+the site.
+
+```sh
+python3 -m pip install PyMuPDF==1.26.7 PyYAML==6.0.3
+npm run build:chapters
+npm run build
+```
+
+Each lesson keeps the book's printed page numbers and includes its attribution
+page. Pages deployment runs the extraction automatically when a compatible
+book PDF is available.

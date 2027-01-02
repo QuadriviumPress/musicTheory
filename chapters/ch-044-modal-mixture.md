@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-044-modal-mixture.pdf
+    title: Download lesson PDF
+    static: true
 title: "Modal mixture"
 ---
 

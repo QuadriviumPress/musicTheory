@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-055-theme-functions.pdf
+    title: Download lesson PDF
+    static: true
 title: "Thematic Function"
 ---
 

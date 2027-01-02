@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-072-schemata-opens-and-closes.pdf
+    title: Download lesson PDF
+    static: true
 title: "Galant Schemata – opens and closes"
 ---
 

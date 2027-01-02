@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-053-small-binary.pdf
+    title: Download lesson PDF
+    static: true
 title: "The small binary"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-069-sonata-rondo.pdf
+    title: Download lesson PDF
+    static: true
 title: "Sonata Rondo"
 ---
 

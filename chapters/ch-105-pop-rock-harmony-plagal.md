@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-105-pop-rock-harmony-plagal.pdf
+    title: Download lesson PDF
+    static: true
 title: "Plagal progressions"
 ---
 

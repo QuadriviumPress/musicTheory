@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-021-second-species.pdf
+    title: Download lesson PDF
+    static: true
 title: "Composing a second-species counterpoint"
 ---
 

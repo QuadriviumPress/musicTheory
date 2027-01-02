@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-013-triads.pdf
+    title: Download lesson PDF
+    static: true
 title: "Triads and seventh chords"
 ---
 

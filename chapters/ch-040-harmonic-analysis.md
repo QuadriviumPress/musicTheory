@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-040-harmonic-analysis.pdf
+    title: Download lesson PDF
+    static: true
 title: "Performing a harmonic analysis"
 ---
 

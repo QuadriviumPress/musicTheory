@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-094-atonal.pdf
+    title: Download lesson PDF
+    static: true
 title: "Analyzing atonal music"
 ---
 

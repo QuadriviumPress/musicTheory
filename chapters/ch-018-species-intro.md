@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-018-species-intro.pdf
+    title: Download lesson PDF
+    static: true
 title: "Introduction to strict voice-leading"
 ---
 

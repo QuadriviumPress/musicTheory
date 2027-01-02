@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-088-twelve-tone-basics.pdf
+    title: Download lesson PDF
+    static: true
 title: "Twelve-Tone Theory — Basics"
 ---
 

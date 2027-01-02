@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-066-rondo.pdf
+    title: Download lesson PDF
+    static: true
 title: "Rondo"
 ---
 

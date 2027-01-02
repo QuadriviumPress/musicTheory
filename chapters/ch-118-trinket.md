@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-118-trinket.pdf
+    title: Download lesson PDF
+    static: true
 title: "Using Trinket"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-006-rhythmic-values.pdf
+    title: Download lesson PDF
+    static: true
 title: "Rhythmic values"
 ---
 

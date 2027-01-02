@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-054-classical-themes.pdf
+    title: Download lesson PDF
+    static: true
 title: "Classical theme types"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-087-common-tones-under-transposition.pdf
+    title: Download lesson PDF
+    static: true
 title: "Common Tones under Transposition"
 ---
 

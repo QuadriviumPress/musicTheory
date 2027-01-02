@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-121-create-graphic.pdf
+    title: Download lesson PDF
+    static: true
 title: "Creating a musical graphic and importing it into a text document"
 ---
 

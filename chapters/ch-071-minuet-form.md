@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-071-minuet-form.pdf
+    title: Download lesson PDF
+    static: true
 title: "Minuet form"
 ---
 

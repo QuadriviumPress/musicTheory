@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-102-pop-rock-harmony-blues.pdf
+    title: Download lesson PDF
+    static: true
 title: "The blues progression"
 ---
 

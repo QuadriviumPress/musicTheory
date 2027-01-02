@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-027-basso-continuo.pdf
+    title: Download lesson PDF
+    static: true
 title: "Composing in basso-continuo style"
 ---
 

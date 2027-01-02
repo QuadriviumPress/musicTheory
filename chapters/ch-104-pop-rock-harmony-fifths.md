@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-104-pop-rock-harmony-fifths.pdf
+    title: Download lesson PDF
+    static: true
 title: "Circle-of-fifths progression, minor mode"
 ---
 

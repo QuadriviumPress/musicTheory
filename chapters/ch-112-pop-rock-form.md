@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-112-pop-rock-form.pdf
+    title: Download lesson PDF
+    static: true
 title: "Form in pop/rock music – Overview"
 ---
 

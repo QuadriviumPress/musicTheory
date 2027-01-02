@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-012-white-key-method.pdf
+    title: Download lesson PDF
+    static: true
 title: "Calculating Intervals: The White-Key Method"
 ---
 

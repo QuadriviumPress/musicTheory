@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-007-beams.pdf
+    title: Download lesson PDF
+    static: true
 title: "Beams and borrowed divisions"
 ---
 

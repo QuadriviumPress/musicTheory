@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-098-pop-rock-harmony.pdf
+    title: Download lesson PDF
+    static: true
 title: "Harmony in pop/rock music"
 ---
 

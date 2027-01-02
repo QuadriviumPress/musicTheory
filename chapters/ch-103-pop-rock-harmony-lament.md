@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-103-pop-rock-harmony-lament.pdf
+    title: Download lesson PDF
+    static: true
 title: "The lament progression"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-014-motion-types.pdf
+    title: Download lesson PDF
+    static: true
 title: "Types of contrapuntal motion"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-028-tendency.pdf
+    title: Download lesson PDF
+    static: true
 title: "Style and tendency"
 ---
 

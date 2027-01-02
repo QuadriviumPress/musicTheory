@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-035-embellishing-tones.pdf
+    title: Download lesson PDF
+    static: true
 title: "Embellishing tones"
 ---
 

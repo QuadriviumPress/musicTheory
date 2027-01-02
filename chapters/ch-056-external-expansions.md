@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-056-external-expansions.pdf
+    title: Download lesson PDF
+    static: true
 title: "External Expansions"
 ---
 

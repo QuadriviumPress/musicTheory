@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-085-set-class-and-prime-form2.pdf
+    title: Download lesson PDF
+    static: true
 title: "Set Class and Prime Form (2)"
 ---
 

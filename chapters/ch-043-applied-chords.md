@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-043-applied-chords.pdf
+    title: Download lesson PDF
+    static: true
 title: "Applied chords"
 ---
 

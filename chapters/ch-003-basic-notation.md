@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-003-basic-notation.pdf
+    title: Download lesson PDF
+    static: true
 title: "Basic notation"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-122-vat.pdf
+    title: Download lesson PDF
+    static: true
 title: "Using Variations Audio Timeliner"
 ---
 

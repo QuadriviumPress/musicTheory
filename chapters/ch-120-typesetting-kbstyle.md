@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-120-typesetting-kbstyle.pdf
+    title: Download lesson PDF
+    static: true
 title: "Typesetting a keyboard-style voice-leading exercise"
 ---
 

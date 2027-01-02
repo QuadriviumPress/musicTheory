@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-081-normal-order.pdf
+    title: Download lesson PDF
+    static: true
 title: "Normal Order"
 ---
 

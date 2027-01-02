@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-062-sonata-thematic-modules.pdf
+    title: Download lesson PDF
+    static: true
 title: "Sonata form – thematic modules"
 ---
 

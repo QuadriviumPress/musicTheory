@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-034-unfigured-bass.pdf
+    title: Download lesson PDF
+    static: true
 title: "Realizing an unfigured bass line"
 ---
 

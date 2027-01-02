@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-050-compound-period.pdf
+    title: Download lesson PDF
+    static: true
 title: "Compound period"
 ---
 

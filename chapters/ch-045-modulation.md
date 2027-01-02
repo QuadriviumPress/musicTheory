@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-045-modulation.pdf
+    title: Download lesson PDF
+    static: true
 title: "Modulation"
 ---
 

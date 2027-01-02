@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-107-pop-rock-harmony-minor.pdf
+    title: Download lesson PDF
+    static: true
 title: "Harmonic functions in minor"
 ---
 

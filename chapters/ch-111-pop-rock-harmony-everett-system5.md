@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-111-pop-rock-harmony-everett-system5.pdf
+    title: Download lesson PDF
+    static: true
 title: "Minor-pentatonic-based pop/rock tonality"
 ---
 

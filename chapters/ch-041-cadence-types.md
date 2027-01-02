@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-041-cadence-types.pdf
+    title: Download lesson PDF
+    static: true
 title: "Classical cadence types"
 ---
 

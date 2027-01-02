@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-096-atonal-glossary.pdf
+    title: Download lesson PDF
+    static: true
 title: "Glossary of atonal musical terms"
 ---
 

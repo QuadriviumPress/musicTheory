@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-016-chromatic-solfege.pdf
+    title: Download lesson PDF
+    static: true
 title: "Chromatic solfège syllables and sequentials"
 ---
 

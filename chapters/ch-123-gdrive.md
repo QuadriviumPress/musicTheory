@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-123-gdrive.pdf
+    title: Download lesson PDF
+    static: true
 title: "Uploading and sharing a file via Google Drive"
 ---
 

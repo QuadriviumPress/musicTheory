@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-030-tbdemo.pdf
+    title: Download lesson PDF
+    static: true
 title: "Realizing a figured bass in strict basso continuo style"
 ---
 

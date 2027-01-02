@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-125-link-to-twitter.pdf
+    title: Download lesson PDF
+    static: true
 title: "Posting a blog link to Twitter"
 ---
 

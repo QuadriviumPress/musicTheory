@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-090-twelve-tone-intervallic-structure.pdf
+    title: Download lesson PDF
+    static: true
 title: "Twelve-Tone Music — Intervallic Structure"
 ---
 

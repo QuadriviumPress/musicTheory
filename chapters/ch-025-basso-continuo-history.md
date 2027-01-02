@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-025-basso-continuo-history.pdf
+    title: Download lesson PDF
+    static: true
 title: "A brief history of basso continuo keyboard-style voice-leading"
 ---
 

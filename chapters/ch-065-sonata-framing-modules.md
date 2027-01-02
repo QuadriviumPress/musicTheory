@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-065-sonata-framing-modules.pdf
+    title: Download lesson PDF
+    static: true
 title: "Sonata form – framing modules (introduction & coda)"
 ---
 

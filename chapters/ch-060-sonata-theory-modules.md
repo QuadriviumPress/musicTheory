@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-060-sonata-theory-modules.pdf
+    title: Download lesson PDF
+    static: true
 title: "Sonata form – expositional modules and cadences"
 ---
 

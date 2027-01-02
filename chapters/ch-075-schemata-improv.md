@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-075-schemata-improv.pdf
+    title: Download lesson PDF
+    static: true
 title: "Improvising a sentence with galant schemata"
 ---
 

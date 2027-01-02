@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-047-sentence.pdf
+    title: Download lesson PDF
+    static: true
 title: "The sentence"
 ---
 

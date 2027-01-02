@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-099-pop-rock-harmony-doo-wop.pdf
+    title: Download lesson PDF
+    static: true
 title: "The \"50s doo-wop\" progression"
 ---
 

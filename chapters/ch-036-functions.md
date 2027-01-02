@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-036-functions.pdf
+    title: Download lesson PDF
+    static: true
 title: "Introduction to musical functions"
 ---
 

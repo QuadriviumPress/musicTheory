@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-058-sonata-theory-intro.pdf
+    title: Download lesson PDF
+    static: true
 title: "Introduction to sonata theory"
 ---
 

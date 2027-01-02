@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-093-post-tonal-analysis.pdf
+    title: Download lesson PDF
+    static: true
 title: "Analyzing a post-tonal piece from scratch"
 ---
 

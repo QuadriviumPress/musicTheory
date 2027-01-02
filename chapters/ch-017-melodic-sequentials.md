@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-017-melodic-sequentials.pdf
+    title: Download lesson PDF
+    static: true
 title: "Melodic sequentials"
 ---
 

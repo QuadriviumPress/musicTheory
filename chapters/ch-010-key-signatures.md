@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-010-key-signatures.pdf
+    title: Download lesson PDF
+    static: true
 title: "Key signatures"
 ---
 

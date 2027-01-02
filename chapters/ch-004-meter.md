@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-004-meter.pdf
+    title: Download lesson PDF
+    static: true
 title: "Meter and time signatures"
 ---
 

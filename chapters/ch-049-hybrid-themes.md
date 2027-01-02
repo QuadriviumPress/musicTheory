@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-049-hybrid-themes.pdf
+    title: Download lesson PDF
+    static: true
 title: "Hybrid themes"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-095-twelve-tone.pdf
+    title: Download lesson PDF
+    static: true
 title: "Analyzing 12-tone music"
 ---
 

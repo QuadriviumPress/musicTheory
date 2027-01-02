@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-115-pop-rock-form-functions.pdf
+    title: Download lesson PDF
+    static: true
 title: "Form in pop/rock music – Formal functions"
 ---
 

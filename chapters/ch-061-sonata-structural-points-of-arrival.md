@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-061-sonata-structural-points-of-arrival.pdf
+    title: Download lesson PDF
+    static: true
 title: "Sonata form – structural points of arrival"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-101-pop-rock-harmony-puff.pdf
+    title: Download lesson PDF
+    static: true
 title: "The \"Puff\" progression"
 ---
 

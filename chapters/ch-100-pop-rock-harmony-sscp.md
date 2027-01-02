@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-100-pop-rock-harmony-sscp.pdf
+    title: Download lesson PDF
+    static: true
 title: "The Singer/Songwriter chord progression"
 ---
 

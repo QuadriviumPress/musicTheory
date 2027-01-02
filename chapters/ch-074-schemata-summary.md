@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-074-schemata-summary.pdf
+    title: Download lesson PDF
+    static: true
 title: "Galant schemata – summary"
 ---
 

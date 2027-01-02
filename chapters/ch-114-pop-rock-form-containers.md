@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-114-pop-rock-form-containers.pdf
+    title: Download lesson PDF
+    static: true
 title: "Form in pop/rock music – Formal containers and module structures"
 ---
 

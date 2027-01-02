@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-029-tendency-tones-functional-dissonances.pdf
+    title: Download lesson PDF
+    static: true
 title: "Tendency tones and functional harmonic dissonances"
 ---
 

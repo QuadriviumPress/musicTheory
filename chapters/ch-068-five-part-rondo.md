@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-068-five-part-rondo.pdf
+    title: Download lesson PDF
+    static: true
 title: "Five-Part Rondo Form"
 ---
 

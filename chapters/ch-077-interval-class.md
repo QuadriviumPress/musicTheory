@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-077-interval-class.pdf
+    title: Download lesson PDF
+    static: true
 title: "Interval (class)"
 ---
 

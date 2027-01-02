@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-063-sonata-recap.pdf
+    title: Download lesson PDF
+    static: true
 title: "Sonata form – the recapitulation"
 ---
 

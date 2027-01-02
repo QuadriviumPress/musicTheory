@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-083-inversion.pdf
+    title: Download lesson PDF
+    static: true
 title: "Inversion"
 ---
 

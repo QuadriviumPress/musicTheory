@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-073-schemata-continuation-patterns.pdf
+    title: Download lesson PDF
+    static: true
 title: "Galant Schemata – continuation patterns"
 ---
 

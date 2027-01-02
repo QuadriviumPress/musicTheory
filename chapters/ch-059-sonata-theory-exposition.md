@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-059-sonata-theory-exposition.pdf
+    title: Download lesson PDF
+    static: true
 title: "Sonata form – exposition types"
 ---
 

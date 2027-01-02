@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-092-twelve-tone-music-invariance.pdf
+    title: Download lesson PDF
+    static: true
 title: "Twelve-Tone Music — Invariance"
 ---
 

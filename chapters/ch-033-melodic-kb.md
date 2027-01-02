@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-033-melodic-kb.pdf
+    title: Download lesson PDF
+    static: true
 title: "Realizing a figured bass line in melodic keyboard style"
 ---
 

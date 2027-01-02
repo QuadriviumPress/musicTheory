@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-042-altered-subdominants.pdf
+    title: Download lesson PDF
+    static: true
 title: "Chromatically altered subdominant chords"
 ---
 

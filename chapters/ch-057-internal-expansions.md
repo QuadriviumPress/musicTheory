@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-057-internal-expansions.pdf
+    title: Download lesson PDF
+    static: true
 title: "Internal Expansions"
 ---
 

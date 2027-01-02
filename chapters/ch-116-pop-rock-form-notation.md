@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-116-pop-rock-form-notation.pdf
+    title: Download lesson PDF
+    static: true
 title: "Form in pop/rock music – Analytical notation"
 ---
 

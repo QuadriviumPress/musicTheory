@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-110-pop-rock-harmony-everett-system4.pdf
+    title: Download lesson PDF
+    static: true
 title: "Blues-based pop/rock tonality"
 ---
 

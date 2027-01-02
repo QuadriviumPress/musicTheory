@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-039-harmonic-syntax2.pdf
+    title: Download lesson PDF
+    static: true
 title: "Harmonic syntax - prolongation"
 ---
 

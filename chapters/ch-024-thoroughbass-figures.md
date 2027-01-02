@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-024-thoroughbass-figures.pdf
+    title: Download lesson PDF
+    static: true
 title: "Introduction to thoroughbass"
 ---
 

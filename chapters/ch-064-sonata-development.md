@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-064-sonata-development.pdf
+    title: Download lesson PDF
+    static: true
 title: "Sonata Form – the development"
 ---
 

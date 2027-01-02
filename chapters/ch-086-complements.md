@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-086-complements.pdf
+    title: Download lesson PDF
+    static: true
 title: "Complements"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-076-pitch-class.pdf
+    title: Download lesson PDF
+    static: true
 title: "Pitch (class)"
 ---
 

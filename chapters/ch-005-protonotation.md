@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-005-protonotation.pdf
+    title: Download lesson PDF
+    static: true
 title: "Protonotation"
 ---
 

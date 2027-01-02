@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-031-melodic-keyboard-style.pdf
+    title: Download lesson PDF
+    static: true
 title: "Melodic keyboard-style voice-leading"
 ---
 

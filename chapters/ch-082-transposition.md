@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-082-transposition.pdf
+    title: Download lesson PDF
+    static: true
 title: "Transposition"
 ---
 

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-009-scales.pdf
+    title: Download lesson PDF
+    static: true
 title: "Scales and scale degrees"
 ---
 

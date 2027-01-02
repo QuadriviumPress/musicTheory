@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-038-harmonic-syntax1.pdf
+    title: Download lesson PDF
+    static: true
 title: "Harmonic syntax - the idealized phrase"
 ---
 
