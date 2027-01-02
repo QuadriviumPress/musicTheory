@@ -4,6 +4,8 @@ title: "Complements"
 
 # Complements
 
+[Before you move on](#check-086)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -21,3 +23,10 @@ Below you'll see the trichord [0,1,2]. Its *literal complement* is all of the no
 On the set-class list, _abstract complements _are listed next to one another, and they have a very interesting intervallic relationship, as you can see by comparing their IC vectors. Complementary set classes have a similar "distribution" of intervals. Below, you'll see that the set (012345678) has exactly 6 more of each type of interval class than does its complement (012). That is, except for the tritone. It has only 3 more.
 
 [![Adding six to each interval count except the tritone count, which increases by three, gives the complementary nine-note vector.](../assets/graphics/postTonal/complementAndItsVector.png)](../assets/graphics/postTonal/complementAndItsVector.png)
+
+(check-086)=
+## Before you move on
+
+How many pitch classes belong to the complement of a five-note set?
+
+Next · [Common Tones under Transposition](ch-087-common-tones-under-transposition.md)

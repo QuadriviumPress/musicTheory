@@ -4,6 +4,8 @@ title: "Intervals and dyads"
 
 # Intervals and dyads
 
+[Chromatic intervals](#topic-011-1) · [Before you move on](#check-011)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -16,6 +18,7 @@ A *dyad* is a pair of pitches sounding together (in other words, a two-note chor
 
 Thus, the term *interval* regularly refers both to the distance between two pitches on a scale and to a dyad whose pitches are separated by that distance.
 
+(topic-011-1)=
 ## Chromatic intervals
 
 The simplest way to measure intervals, particularly at the keyboard, is to count the number of half-steps, or *semitones*, between two pitches. To determine the chromatic interval between C4 and E4, for example, start at C4 and ascend the chromatic scale to E4, counting steps along the way: C#4, D4, D#4, E4. E4 is four semitones higher than C4. Chromatic intervals are notated with a lower-case **i** followed by an Arabic numeral for the number of semitones. C4–E4 is four semitones, or **i4**.
@@ -152,3 +155,10 @@ All other *harmonic* intervals are *dissonant*, and must be employed in very spe
 [compound]: ../assets/graphics/intervals/compound.png
 [inversion]: ../assets/graphics/intervals/inversion.png
 [intervalChart]: ../assets/graphics/intervals/intervalTable.png
+
+(check-011)=
+## Before you move on
+
+Why do you need both letter names and semitones to name an interval?
+
+Next · [Calculating Intervals: The White-Key Method](ch-012-white-key-method.md)

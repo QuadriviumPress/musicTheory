@@ -4,6 +4,8 @@ title: "Compound period"
 
 # Compound period
 
+[A Compound Period Comprised of Two Sentences](#topic-050-1) · [A Compound Period Comprised of Two Hybrids](#topic-050-2) · [Before you move on](#check-050)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -20,6 +22,7 @@ The thematic types available to the two halves of the compound period must be co
 
 These functional requirements tend to result in three types of compound period. 
 
+(topic-050-1)=
 ## A Compound Period Comprised of Two Sentences
 
 
@@ -41,6 +44,7 @@ Both sentences in the compound period will have the same basic idea, each exhibi
 The large antecedent is constructed as a sentence whose basic idea is a presentation and whose contrasting idea is a continuation. Following the HC in m. 8, the next phrase restates the presentational basic idea in varied form. The final four measures culminate in a PAC. 
 
 
+(topic-050-2)=
 ## A Compound Period Comprised of Two Hybrids
 
 If the initiating phrase is composed of an antecedent, rather than a presentation, the 8-bar antecedent phrase will be a hybrid of the ["antecedent + continuation"](ch-049-hybrid-themes.md#hybrid-1) variety. 
@@ -65,3 +69,10 @@ By contrast, if the initiating phrase is composed of a ["compound basic idea"](c
 
 
 <img alt="The two halves of the period each join an unclosed compound basic idea to a continuation." src="../assets/graphics/ClassicalThemes/16period-hybrid3.svg" onerror="this.src='../assets/graphics/ClassicalThemes/16period-hybrid3.png'" />
+
+(check-050)=
+## Before you move on
+
+What groups four phrases into two larger units?
+
+Next · [Compound Sentence](ch-051-compound-sentence.md)

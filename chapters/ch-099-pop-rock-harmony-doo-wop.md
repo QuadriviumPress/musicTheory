@@ -4,6 +4,8 @@ title: "The \"50s doo-wop\" progression"
 
 # The "50s doo-wop" progression
 
+[Before you move on](#check-099)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -29,3 +31,10 @@ Because it is typically employed in cycles, it can also be found starting on a d
 **&#124;&#124;: IV – V – I – VI :&#124;&#124;**
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:1mea3bSkSGXuIRvnydlB5b" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br>
+
+(check-099)=
+## Before you move on
+
+How would you recognize the doo-wop pattern in a different key?
+
+Next · [The Singer/Songwriter chord progression](ch-100-pop-rock-harmony-sscp.md)

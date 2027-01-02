@@ -4,6 +4,8 @@ title: "Scales and scale degrees"
 
 # Scales and scale degrees
 
+[The Chromatic Scale](#topic-009-1) · [Before you move on](#check-009)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,12 +14,14 @@ Choose a tonic and label the scale degrees above it. Repeat with a different ton
 
 A scale is a succession of pitches ascending or descending in steps. There are two types of steps: *half steps* and *whole steps*. A half step (H) consists of two adjacent pitches on the keyboard. A whole step (W) consists of two half steps. Usually, the pitches in a scale are each notated with different letter names, though this isn't always possible or desirable. 
 
+(topic-009-1)=
 ## The Chromatic Scale
 
 The chromatic scale consists entirely of half steps, and uses every pitch on the keyboard within a single octave. Here is the chromatic scale that spans the pitches C4 through C5.
 
 ![The chromatic scale][chromaticscale]
 
+(quick-review-3)=
 ### The major scale
 
 A major scale, a sound with which you are undoubtedly familiar, consists of seven whole (W) and half (H) steps in the following succession: W-W-H-W-W-W-H. The first pitch of the scale, called the *tonic*, is the pitch upon which the rest of the scale is based. When the scale ascends, the tonic is repeated at the end an octave higher.
@@ -61,3 +65,10 @@ Truth be told, most composers don't really think about three different "forms" o
 [chromaticscale]: ../assets/graphics/chromaticscale.png
 [majorscale]: ../assets/graphics/majorscale.png
 [minorscale]: ../assets/graphics/minorscale.png
+
+(check-009)=
+## Before you move on
+
+Where do the half steps fall in a major scale?
+
+Next · [Key signatures](ch-010-key-signatures.md)

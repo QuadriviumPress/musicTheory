@@ -4,6 +4,8 @@ title: "The Small Ternary"
 
 # The Small Ternary
 
+[Three thematic functions](#topic-052-1) · [Before you move on](#check-052)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -19,6 +21,7 @@ This theme type is normally expressed through three [thematic functions](ch-055-
   <figcaption>The small ternary</figcaption>
 </figure> 
 
+(topic-052-1)=
 ## Three thematic functions
 The *exposition* and *recapitulation* are "tight-knit" functions usually expressed by one of the smaller theme types. Each ends with a cadence. Most commonly, a small-ternary's *exposition* will end with a I:PAC, but the exposition may also modulate to a closely related key. In major-mode pieces, a typical modulation will yield an exposition ending with a V:PAC, while in the minor mode, the mediant (III:PAC) key area is more common. 
 
@@ -38,3 +41,10 @@ A prototypical example is given above--the "theme" of the variation movement clo
 Mozart's theme gives us an example of one of the most common characteristics of the small ternary: the repeat signs. Those repeat signs divide the form into *two parts*, and therein lies one of the most discussed (and perhaps, most controversial and confusing) features of this thematic type. Because on the largest scale the three parts of this theme are nested within *two reprises*, many music theorists prefer to label these passages as *binaries*. Since we have chosen to emphasize the functional characteristics of classical form, of which there are three in this passage, the ternary understanding is more appropriate here. Throughout the history of music, we also find examples without repeats (or with perhaps only one repeat), and those examples establish the repeat signs as a non-obligatory feature.  
 
 But rather than settling the question, sophisticated analysts tend to understand the ambiguity present here. As a common hedge, many music theorists label passages like Mozart's (those with an *exposition*, *contrasting middle*, *recapitulation*, *and* repeat signs) as "rounded binaries." The "rounded" description refers to the return of the exposition material at the form's end, which has the effect of "rounding out" the structure.
+
+(check-052)=
+## Before you move on
+
+What signals the return of the opening material after the contrasting middle?
+
+Next · [The small binary](ch-053-small-binary.md)

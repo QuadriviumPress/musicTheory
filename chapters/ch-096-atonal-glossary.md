@@ -4,6 +4,8 @@ title: "Glossary of atonal musical terms"
 
 # Glossary of atonal musical terms
 
+[Before you move on](#check-096)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -46,3 +48,10 @@ For help finding the prime form of a set, Jay Tomlin's [set theory calculator][c
 [calc]: http://www.jaytomlin.com/music/settheory/
 [clock]: ../assets/graphics/postTonal/clockFace.png
 [Cmajor]: ../assets/graphics/postTonal/clockFace-diatonic.png
+
+(check-096)=
+## Before you move on
+
+Choose two easily confused terms and explain their difference with a diagram.
+
+Next · [Syncopation in pop/rock music](ch-097-syncopation.md)

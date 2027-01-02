@@ -4,6 +4,8 @@ title: "Internal Expansions"
 
 # Internal Expansions
 
+[Sub-phrase Expansion](#topic-057-1) · [Phrase Expansion](#topic-057-2) · [Non-standard Lengths](#topic-057-3) · [Before you move on](#check-057)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -15,6 +17,7 @@ For many different reasons, a great deal of music written in the late eighteenth
 
 Music in the classical tradition was quite often less subservient to the two- and four-bar units. While this topic has been the subject of a great deal of musical theoretical exploration, here we will concentrate on a simple and common type of *sub-phrase* and *phrase expansion*. 
 
+(topic-057-1)=
 ## Sub-phrase Expansion
 
 When a two-measure basic idea or contrasting idea is expanded, that expansion is often accomplished through motivic repetition within the basic idea: a motive or other small melodic figure is repeated, either exactly or with simple embellishment, causing the overall length of the sub-phrase to be larger than the expected.  
@@ -32,6 +35,7 @@ The *contrasting idea* is also three bars long. But in this case, it is *less cl
 
 In other words, [*irregular lengths*](ch-057-internal-expansions.md#non-standard-lengths) don't always indicate that an expansion has occurred.
 
+(topic-057-2)=
 ## Phrase Expansion
 
 Phrases are often expanded by repetition as well—most often in the concluding portion of a theme as a means to delay cadential arrival.
@@ -58,6 +62,7 @@ In the example above, the cadence in m. 8 gave rise to an expansion because as i
 
 The primary theme of this sonata is a [compound period](ch-050-compound-period.md#a-compound-period-comprised-of-two-sentences) made from two sentences. Following the half cadence in m. 8, the *large consequent* is expected to conclude with a PAC in m. 16. But the PAC never materializes: the leading tone in m. 15 is not resolved, the pianist's right hand leaps up to A5 instead. The cadence, in other words, is *evaded*. The next four measures (mm. 16–19) are a varied repeat of mm. 13-15, "one more time," culminating in a PAC in m. 19.
 
+(topic-057-3)=
 ## Non-standard Lengths
 We often find expansions in places where the size of a sub-phrase or phrase has been increased. The phrase expansion described above created an 11-bar continuation, for example. But irregular phrase lengths do not necessarily indicate the presence of a phrase expansion. 
 
@@ -66,3 +71,10 @@ For example, listen a few times to the first 30 seconds of the following passage
 <iframe src="https://embed.spotify.com/?uri=spotify%3Atrack%3A0Mkcj2eA2EMqMGfzwCnd0u" width="300" height="80" frameborder="0" allowtransparency="true"></iframe>
    
 We hear in this passage that the compound basic ideas are five measures long, each basic idea itself lasting three measures! But *no phrase expansion* has occurred here. The basic idea is simply longer than normal, and perhaps a bit looser feeling as a result. When in doubt, the central question is whether a passage might be recomposed, duple-fied *without* destroying its melodic, harmonic, and motivic structure. If you can, there is a case to be made that an *expansion* is present.
+
+(check-057)=
+## Before you move on
+
+Where does an expansion delay an expected arrival within a phrase?
+
+Next · [Introduction to sonata theory](ch-058-sonata-theory-intro.md)

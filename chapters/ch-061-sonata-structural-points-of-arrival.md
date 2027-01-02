@@ -4,6 +4,8 @@ title: "Sonata form – structural points of arrival"
 
 # Sonata form – structural points of arrival
 
+[Medial caesura (MC)](#topic-061-1) · [Essential expositional closure (EEC)](#topic-061-2) · [Before you move on](#check-061)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Distinguish an apparent arrival from one confirmed by what follows. What delays 
 
 A sonata exposition has two structural arrival points, all associated with, but not equivalent to, cadential arrivals.
 
+(topic-061-1)=
 ## Medial caesura (MC)
 
 James Hepokoski and Warren Darcy (whose theory forms the basis of these reference materials) recommend that when analyzing a sonata exposition, "the first task [is] to locate and identify the treatment of the _MC_" (p. 24). In a two-part exposition the moment marks the end of the part one of the exposition and thus indicates the imminent arrival of the subordinate theme, which begins part two. Prepared by energy that has been gained in the transition zone (TR), the MC is a rhetorical break–quite often a rest or silence–that dissipates the transition's energy, opening "space" for the onset of S. The first step in locating in an MC is to look for this break, which is often as simple as finding rests immediately before music in the subordinate key.
@@ -41,6 +44,7 @@ Other common, but by no means required, features are:
 
 *For an MC to be a real MC, it must be followed by a satisfactory subordinate (S) theme* (see below). A cadence that otherwise could function as an MC, but is not followed by a satisfactory S theme, is considered a case of "medial caesura declined," or could indicate the presence of a continuous exposition.
 
+(topic-061-2)=
 ## Essential expositional closure (EEC)
 
 In the exposition of a sonata movement, the EEC is "the first satisfactory PAC within the [subordinate] key that goes on to differing material" (Hepokoski/Darcy, p. 18). It is *not* optional, and it is _always_ in the subordinate key. In a major mode, it will nearly always be a V:PAC, and in the minor mode, it is most often a III:PAC. The closing zone (C) immediately follows the EEC.
@@ -48,3 +52,10 @@ In the exposition of a sonata movement, the EEC is "the first satisfactory PAC w
 Two features of the EEC are of great importance: (1) it coincides with the _first_ satisfactory PAC, and (2) it is followed by _differing_ material. _Often, the rhetorically strongest PAC in the dominant is not the EEC_.
 
 Once the PAC has been achieved, any new material is part of a _closing zone (C)_, as it is no longer under the purview of _S_.
+
+(check-061)=
+## Before you move on
+
+How would you defend your choice of a structural point of arrival?
+
+Next · [Sonata form – thematic modules](ch-062-sonata-thematic-modules.md)

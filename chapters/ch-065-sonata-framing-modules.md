@@ -4,6 +4,8 @@ title: "Sonata form – framing modules (introduction & coda)"
 
 # Sonata form – framing modules (introduction & coda)
 
+[Coda](#topic-065-1) · [Before you move on](#check-065)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -34,6 +36,7 @@ Haydn's Symphony 96 ("Miracle") exemplifies the same traits (0:00–1:30 in the 
 
 <iframe class="spotify" src="https://embed.spotify.com/?uri=spotify:track:3POiY0HHaGByp3AXTteZYY" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br/>
 
+(topic-065-1)=
 ## Coda
 
 A coda is a new module that follows the end of the recapitulation's thematic cycle. In other words, once the harmonic work of the recapitulation has been accomplished (the arrival of the **I:PAC ESC**) and the basic themes of the exposition have been presented (such as **P TR S C**), new material tends to fall into the coda module.
@@ -51,3 +54,10 @@ An example coda would be at the end of Beethoven's Piano Sonata in C Major, Op. 
 While the coda sits outside the definitive sonata structure, it often plays an important role rhetorically in the movement. For example, since flat-VI is a closely related key in minor, the flat-VI emphasis in Op. 2/3 could be seen as rounding out a bigger tonal story. Beethoven visits minor-V in the exposition and minor-I in the recapitulation as part of the double-MC form. The coda in flat-VI (closely related to minor-I) could be interpreted as rounding off that story — one that comes alongside the normal sonata-form story, but is not part of it. Other times codas may simply allow a composer to extend the resolution of tension built up in a long movement, or complete work begun but not finished during a development section. 
 
 Whatever the case, it is important to remember that while what happens in the exposition and recapitulation "makes a sonata a sonata," what happens in these framing modules (and the development) often defines what is special about one sonata in particular. A complete analysis engages both the normative and the deviant, the grammatical and the rhetorical.
+
+(check-065)=
+## Before you move on
+
+How can you tell a coda from the closing material that precedes it?
+
+Next · [Rondo](ch-066-rondo.md)

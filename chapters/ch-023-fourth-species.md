@@ -4,7 +4,7 @@ title: "Composing a fourth-species counterpoint"
 
 # Composing a fourth-species counterpoint
 
-[Exercise](#review-023-practice)
+[Exercise](#review-023-practice) · [Before you move on](#check-023)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -75,3 +75,10 @@ In the following videos, I illustrate the process of composing a fourth-species 
 The following is a model fourth-species composition. In it, there is a single example of a "rule" being "broken." Find it, and attempt to recompose the exercise. Can you make a "correct" solution that is more musically satisfying than the original? If not, why do you think that is?
 
 <iframe src="https://trinket.io/embed/music/22aa934458" width="100%" height="300" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
+
+(check-023)=
+## Before you move on
+
+Trace the preparation, suspension, and resolution of one dissonance.
+
+Next · [Introduction to thoroughbass](ch-024-thoroughbass-figures.md)

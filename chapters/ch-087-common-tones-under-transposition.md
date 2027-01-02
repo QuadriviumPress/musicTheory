@@ -4,6 +4,8 @@ title: "Common Tones under Transposition"
 
 # Common Tones under Transposition
 
+[Before you move on](#check-087)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -25,3 +27,10 @@ You can see this explicitly below. I've taken four arbitrary members of (027)—
 [![Three pairs of sets illustrate transpositions that preserve one, two or no common tones.](../assets/graphics/postTonal/commonTonesUnderTransposition2.png)](../assets/graphics/postTonal/commonTonesUnderTransposition2.png)
 
 If an interval class vector has a tritone, it will retain twice as many common tones under tritone transposition than is indicated in the vector. For example, the trichord (016) has an interval vector of <100011>. When transposed by *T6*, it will have 2—not 1—common tones.
+
+(check-087)=
+## Before you move on
+
+How could you predict common tones before carrying out a transposition?
+
+Next · [Twelve-Tone Theory — Basics](ch-088-twelve-tone-basics.md)

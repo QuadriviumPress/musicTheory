@@ -4,12 +4,15 @@ title: "Minuet form"
 
 # Minuet form
 
+[Formal containers in the classical minuet](#topic-071-1) · [Exposition](#topic-071-3) · [Recapitulation](#topic-071-5) · [Before you move on](#check-071)
+
 ```{tip} As you read
 :class: qp-chapter
 
 Distinguish the repeats within a minuet from the return of the entire minuet after the trio.
 ```
 
+(topic-071-1)=
 ## Formal containers in the classical minuet
 
 A classical minuet movement typically contains a *main minuet*, followed by a *trio* that is very similar in structure with a minuet, followed by a *da capo* repeat of the main minuet (usually performed without taking the repeats). The movement, then, has a large-scale ABA' form: *minuet–trio–minuet da capo*.
@@ -30,6 +33,7 @@ Thus, the minuet form has properties both of ternary or three-part form (three d
 
 Each container in the minuet's (or the trio's) small ternary form has its own formal function attached to it. The formal function exhibited in the A section is called *exposition* function; the B section *contrasting middle* function; and the A' section *recapitulation* function. As with all formal functions, each of these functions have *internal characteristics* that define and identify it as well as a *position within the larger formal structure* that define it.
 
+(topic-071-3)=
 ## Exposition
 
 The definitive internal characteristics of *exposition* function are the presence of a *characteristic melodic theme* that will define and identify the minuet, the *establishment of the home key*, and *movement toward a secondary key*. The characteristic melodic theme is typically a *period* or *hybrid 1* (antecedent + continuation), though it may also be a sentence or another hybrid type. In a typical exposition containing a period or hybrid 1, the home key is established by a cadence in the home key—usually a I:HC—at the end of the antecedent phrase. (A sentence would establish the home key through tonic prolongation in the presentation phrase.) Movement toward a secondary key takes place in a continuation or consequent phrase, ending almost always with a V:PAC (when coming from a major home key) or a III:PAC (minor home key). A *modulating Prinner* schema is often used in a continuation phrase modulating to V. Harmonic sequences are also common means of moving to the new key.
@@ -52,8 +56,16 @@ The definitive internal characteristics of *contrasting middle* function are a *
 
 The definitive position of *contrasting middle* function is immediately following *exposition function* at the beginning of the second reprise (B section in a small ternary). If you lose track of the boundary between the A and B sections, listen for the repeat of the second reprise, which will go back to the beginning of the B section.
 
+(topic-071-5)=
 ## Recapitulation
 
 The definitive internal characteristics of *recapitulation* function are the *return of the basic idea* from the A section at the beginning of the recapitulation, the *return of the home key* at the beginning of the recapitulation, and a final cadence in the home key—I:PAC. In a typical small ternary, the antecedent phrases that open A and A' are identical or nearly so. If a *modulating Prinner* was used in the A section's continuation phrase to modulate to V, a non-modulating Prinner will be used in the A' section's continuation phrase to prepare the final I:PAC.
 
 The definitive position of *recapitulation* function is at the end of the second reprise, immediately following *contrasting middle* function (and preceding the repeat of the *contrasting middle* function when the entire second reprise is repeated).
+
+(check-071)=
+## Before you move on
+
+How would you diagram the return of the minuet after the trio?
+
+Next · [Galant Schemata – opens and closes](ch-072-schemata-opens-and-closes.md)

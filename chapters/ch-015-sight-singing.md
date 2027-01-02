@@ -4,6 +4,8 @@ title: "Sight-singing tips"
 
 # Sight-singing tips
 
+[Before you move on](#check-015)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -29,3 +31,10 @@ Be sure to sing the lowest and highest notes out loud before you begin the melod
 Finally, with a comfortable key and tempo, and at least a rough handle on the toughest licks, sing the melody straight through, while conducting the meter, without stopping.
 
 [meter]: ch-004-meter.md
+
+(check-015)=
+## Before you move on
+
+How would you establish the tonic before sight-singing?
+
+Next · [Chromatic solfège syllables and sequentials](ch-016-chromatic-solfege.md)

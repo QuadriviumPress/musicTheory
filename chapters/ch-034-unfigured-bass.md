@@ -4,6 +4,8 @@ title: "Realizing an unfigured bass line"
 
 # Realizing an unfigured bass line
 
+[Before you move on](#check-034)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -21,3 +23,10 @@ The following chart provides the most common functions for each diatonic scale d
 [*View chart full size.*][figs]
 
 [figs]: ../assets/graphics/defaultFigures.png
+
+(check-034)=
+## Before you move on
+
+What evidence supports your choice of harmony over an unfigured bass note?
+
+Next · [Embellishing tones](ch-035-embellishing-tones.md)

@@ -4,6 +4,8 @@ title: "Pop/rock tonality that draws on diatonic modes"
 
 # Pop/rock tonality that draws on diatonic modes
 
+[Before you move on](#check-108)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -37,3 +39,10 @@ Irish band U2 uses modally based tonality frequently. For example, the intro and
 "Sunday, Bloody Sunday" is another prime Aeolian-based example from U2, with harmony built on **i**, **III**, and **flat-VI**. (Note the occasional tag in the parallel major, built on the "double-plagal" progression, **flat-VII IV I**.)
 
 <iframe class="spotify" src="https://embed.spotify.com/?uri=spotify:track:6C4LXC9UFH1IKiHYOp0BiJ" frameborder="0" allowtransparency="true"></iframe>
+
+(check-108)=
+## Before you move on
+
+Which scale degree offers the strongest clue to the mode?
+
+Next · [Pop/rock tonality with modal borrowing](ch-109-pop-rock-harmony-everett-system3.md)

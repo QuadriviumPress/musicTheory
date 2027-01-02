@@ -4,6 +4,8 @@ title: "Composing a third-species counterpoint"
 
 # Composing a third-species counterpoint
 
+[The counterpoint line](#topic-022-1) · [Before you move on](#check-022)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Follow four moving notes against one sustained note. Which pitches connect the c
 
 In third-species counterpoint, the counterpoint line moves in quarter notes against a cantus firmus in whole notes. This 4:1 rhythmic ratio creates a still greater differentiation between beats than in second species: *strong beats* (downbeats), *moderately strong beats* (the third quarter note of each bar), and *weak beats* (the second and fourth quarter notes of each bar). Third species also introduces the *neighbor tone* dissonance, and two related figures in which dissonances can participate in leaps.
 
+(topic-022-1)=
 ## The counterpoint line
 
 As in first and second species, the counterpoint line should be singable, have a good shape, with a single climax that does not coincide with the climax of the cantus firmus, and primarily stepwise motion (with some small leaps and an occasional large leap for variety). Like second species, a third-species counterpoint should be even *more dominated by stepwise motion* than in first species, because there are less sticky situations that would require a leap. If the counterpoint must leap, prefer to do so within the bar rather than across the barline. Also like second species, there should usually be one or two *secondary climaxes*—notes lower than the overall climax that serve as "local" climaxes for portions of the line.
@@ -82,3 +85,10 @@ The counterpoint can move in and out of consonant tones freely by step, as well 
 ***Video demonstration***
 
 ***Add trinkets above to have students construct the schemas***
+
+(check-022)=
+## Before you move on
+
+How do four notes against one change the possibilities for passing motion?
+
+Next · [Composing a fourth-species counterpoint](ch-023-fourth-species.md)

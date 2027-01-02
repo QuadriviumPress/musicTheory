@@ -4,6 +4,8 @@ title: "Twelve-Tone Music — Intervallic Structure"
 
 # Twelve-Tone Music — Intervallic Structure
 
+[Before you move on](#check-090)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -21,3 +23,10 @@ Rows that are **inversionally-related** (as **P10** and **I0** are) have *comple
 Rows that are **retrograde-related** have ordered pitch-class intervals that are _reverse complements_. Compare **P10** and **R10**. Reading **R10** backwards, the *final* three intervals (for example) are 4 1 8. Those are the complements of **P10**′s *first* three intervals: 8 11 4.
 
 Rows that are **retrograde-inversion related** have ordered pitch-class intervals that are _reverses_ of one another. Compare **P10** and **RI0**. Reading **RI0**′s intervals backwards, you'll notice that they are the _same_ as **P10**′s read forwards.
+
+(check-090)=
+## Before you move on
+
+What pattern appears when you compare successive intervals in a row?
+
+Next · [Twelve-Tone Music — Derived Rows](ch-091-twelve-tone-music-derivation.md)

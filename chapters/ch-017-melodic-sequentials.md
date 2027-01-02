@@ -4,6 +4,8 @@ title: "Melodic sequentials"
 
 # Melodic sequentials
 
+[1) Do re mi](#topic-017-1) · [4) Do mi](#topic-017-4) · [7) Do mi sol](#topic-017-7) · [Before you move on](#check-017)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -18,6 +20,7 @@ These sequentials are very helpful exercises for building fluidity with solfège
 
 The sequentials are provided below in major. To sing in natural minor, substitute *me* for *mi*, *le* for *la*, and *te* for *ti*. To sing in harmonic minor, sing natural minor, but use *ti* instead of *te*. (Note that 6 and 7 will sound awkward in harmonic minor, because of the augmented fifth *me*–*ti*. Those can easily be skipped, since that interval is seldom used in the classical literature.)
 
+(topic-017-1)=
 ## 1) Do re mi
 
 **ascending:**  
@@ -42,6 +45,7 @@ do mi re do | re fa mi re | mi sol fa mi | . . . | ti re do ti | do
 **descending:**  
 do la ti do | ti sol la ti | la fa sol la | . . . | re ti do re | do
 
+(topic-017-4)=
 ## 4) Do mi
 
 **ascending:**  
@@ -66,6 +70,7 @@ do sol | re la | mi ti | . . . | ti fa | do
 **descending:**  
 do fa | ti mi | la re | . . . | re sol | do
 
+(topic-017-7)=
 ## 7) Do mi sol
 
 **ascending:**  
@@ -73,3 +78,10 @@ do mi sol | re fa la | mi sol ti | . . . | ti re fa | do
 
 **descending:**  
 do la fa | ti sol mi | la fa re | . . . | re ti sol | do
+
+(check-017)=
+## Before you move on
+
+What stays the same when a melodic pattern moves to a new scale degree?
+
+Next · [Introduction to strict voice-leading](ch-018-species-intro.md)

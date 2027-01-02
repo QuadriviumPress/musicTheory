@@ -19,6 +19,10 @@ Brian Moseley, and edited by Kris Shaffer and Robin Wharton. Major funding and
 technical support for its interactive notation modules came from
 [Trinket](https://trinket.io/).
 
+## Who this book is for
+
+Start with the notation lessons if you are learning to read a score. If you already read pitches and rhythms, use the later lessons to practice hearing, writing, and analyzing harmony and musical form.
+
 ## Start reading
 
 - New to the project? Read [About Open Music Theory](chapters/ch-001-about.md).
@@ -40,7 +44,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 The main beats fall on notes one and four in the first grouping, and on one, three and five in the second. Clap the accents to feel the difference.
 
-[Review meter](chapters/ch-004-meter.md)
+[Review beat grouping and division](chapters/ch-004-meter.md#quick-review-1)
 ```
 
 ```{admonition} How many eighth notes fill the duration of a dotted quarter note?
@@ -48,7 +52,7 @@ The main beats fall on notes one and four in the first grouping, and on one, thr
 
 Three. A quarter lasts two eighths, and the dot adds half the original duration.
 
-[Review rhythmic values](chapters/ch-006-rhythmic-values.md)
+[Review dots and ties](chapters/ch-006-rhythmic-values.md#quick-review-2)
 ```
 
 ```{admonition} Where do the half steps fall in an ascending major scale?
@@ -56,7 +60,7 @@ Three. A quarter lasts two eighths, and the dot adds half the original duration.
 
 Between degrees three and four, and between seven and the octave. The other adjacent steps are whole steps.
 
-[Review scales](chapters/ch-009-scales.md)
+[Review the major scale](chapters/ch-009-scales.md#quick-review-3)
 ```
 
 ## Downloadable editions

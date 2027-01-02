@@ -4,6 +4,8 @@ title: "Modulation"
 
 # Modulation
 
+[Truck-driver modulation](#topic-045-1) · [Pivot-chord modulation](#topic-045-2) · [Before you move on](#check-045)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -36,6 +38,7 @@ In the pop literature, direct modulations by whole- or half-step are common near
 
 <iframe class="spotify"  src="https://embed.spotify.com/?uri=spotify:track:6vvmYYUvGXtZLU8msxKvzF" frameborder="0" allowtransparency="true"></iframe>
 
+(topic-045-1)=
 ## Truck-driver modulation
 
 A *truck-driver* modulation is a direct modulation that moves from the old key (usually the tonic chord) to the dominant chord of the new key to prepare that tonic arrival, again common in pop music. The idea behind the name (coined by Walter Everett) is that the music loses energy briefly while in "neutral" (the new key dominant) before moving to a higher state of energy (the new-key tonic, a step above the old-key tonic). A truck-driver modulation is notated like a direct modulation.
@@ -44,6 +47,7 @@ Billy Ocean's "Get Outta My Dreams" contains a classic truck-driver modulation (
 
 <iframe class="spotify" src="https://embed.spotify.com/?uri=spotify:track:3v8vsQfMQio7ohYqFrEsaZ"></iframe>
 
+(topic-045-2)=
 ## Pivot-chord modulation
 
 A *pivot-chord* modulation makes use of at least one chord that is native to both the old key and the new key. It is the most common type of modulation in common-practice tonal music. The smoothest type of pivot-chord modulation uses a pivot-chord that expresses the same function in both keys — commonly subdominant function, but other functional arrangements are possible and commonly used.
@@ -57,3 +61,10 @@ A pivot-chord modulation is notated in a special way. The pivot chord receives i
 
 [Applied]: ch-043-applied-chords.md
 [mod]: ../assets/graphics/harmony/modEx.png
+
+(check-045)=
+## Before you move on
+
+What evidence would distinguish a modulation from a brief tonicization?
+
+Next · [Thematic Structure in the Classical Style](ch-046-thematic-structure-in-the-classical-style.md)

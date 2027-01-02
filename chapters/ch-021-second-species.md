@@ -4,6 +4,8 @@ title: "Composing a second-species counterpoint"
 
 # Composing a second-species counterpoint
 
+[The counterpoint line](#topic-021-1) · [Demonstration](#topic-021-2) · [Before you move on](#check-021)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -18,6 +20,7 @@ In second-species counterpoint, the counterpoint line moves in half notes agains
 
 The introduction of harmonic dissonance into second species adds to the variety of the musical texture. However, it brings a tension that must be balanced with consonance to promote tonal fusion, and it requires careful attention in order to maintain smoothness in and out of the dissonance.
 
+(topic-021-1)=
 ## The counterpoint line
 
 As in first species, the counterpoint line should be singable, have a good shape, with a single climax and primarily stepwise motion (with some small leaps and an occasional large leap for variety). However, because a first-species counterpoint had so few notes, in order to maintain smoothness in other aspects of the exercise, the melody frequently employed small leaps. In second species, the increase in notes and the added freedom involving the use of dissonance makes it easier to move by step without causing other musical problems. Thus, a second-species counterpoint is even *more dominated by stepwise motion* than in first species. 
@@ -108,8 +111,16 @@ A *consonant neighbor tone* occurs when the counterpoint moves by step from down
 
 <iframe src="https://trinket.io/embed/music/043d342ffa" width="100%" height="300" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
 
+(topic-021-2)=
 ## Demonstration
 
 In the following video, I illustrate the process of composing a second-species counterpoint. This video provides new information about the compositional process, as well as concrete examples of the above rules and principles.
 
 <iframe src="https://player.vimeo.com/video/57085974" width="500" height="281" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe><br/><br/>
+
+(check-021)=
+## Before you move on
+
+Which weak-beat dissonances can you justify by stepwise motion?
+
+Next · [Composing a third-species counterpoint](ch-022-third-species.md)

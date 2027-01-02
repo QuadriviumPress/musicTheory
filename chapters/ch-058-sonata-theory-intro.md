@@ -4,6 +4,8 @@ title: "Introduction to sonata theory"
 
 # Introduction to sonata theory
 
+[Sonata form](#topic-058-1) · [Defaults and deformations](#topic-058-4) · [Further details](#topic-058-6) · [Before you move on](#check-058)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -13,6 +15,7 @@ Draw a provisional map of the large sections. Which tonal events support your bo
 A classical *sonata* is a multi-movement work for solo instrument, chamber ensemble, or orchestra with at least one movement in *sonata form*. Almost always, the first movement of a sonata is in sonata form. The last movement is typically an upbeat *finale*, which can be in a number of different forms. Inner movements (second movement of a three-movement sonata; second and third movements of a four-movement sonata) are typically slow movements and/or dance movements (minuets or scherzos). Any non-dance movement in a sonata can take sonata form, but rarely *all* of them at once. Commonly, only the first movement takes sonata form, or the first and one other movement. The other movements will take other standard forms, such as minuet/trio, theme-and-variations, rondo, or sonata-rondo. In this unit, we will focus on sonata forms, particularly as they are found in first movements of instrumental sonatas.
 
 
+(topic-058-1)=
 ## Sonata form
 
 Sonata form shares many structural properties with *small ternary* form (specifically the *rounded binary* variant). That is, the core music of a sonata movement can be understood as exhibiting a large, three-part pattern of ABA'.
@@ -78,6 +81,7 @@ or
 
 Commonly, the exposition and recapitulation each have an additional cadential goal that is not shared with other small-ternary-like forms. These goals each occur between the beginning of the module and the cadential goal (EEC or ESC), and they often—though not always—involve a pause or stoppage of melodic or harmonic motion. Thus, each of these halfway cadences is called a *medial caesura* (MC). Both PACs and HCs, in the home key or in a secondary key, can function as medial caesurae.
 
+(topic-058-4)=
 ## Defaults and deformations
 
 Sonata form is not a single recipe for structuring a movement. It is a set of norms that are almost always violated, or at least altered, in some way in a composition. Thus, we can talk about individual pieces being "in dialog with" sonata norms. That is, they incorporate enough of the definitive elements to be considered "in sonata form," but they carry enough unique elements to cause some tension with the norms. Over time, some of the unique elements used by classical composers were adopted by others and became norms for a later generation. Thus, even the "typical" sonata movement is different at different times and places in history.
@@ -90,6 +94,14 @@ Non-default properties of a particular sonata movement are called *deformations*
 
 Often the exposition–development–recapitulation structure is framed by an *introduction* and/or a *coda*. Though important musical activity can take place in these modules, they are outside the sonata proper. The essential sonata elements, as well as the ones that are similar enough from piece to piece that we can generalize about them well, take place in the exposition, development, and recapitulation. Though we will address introduction and coda materials during in-class analyses, and you should address them in your own analyses, the properties of those modules are not covered by these online resources.
 
+(topic-058-6)=
 ## Further details
 
 The remaining sonata resources on this website are largely in reference format. Rather than walk through the details in the manner of a typical textbook, they will provide you with the defining features of the elements described in as concise a manner possible. This concision will serve you well when referencing these resources quickly during analytical activities. However, it will also force you to wrestle with them in the context of real pieces in order to understand them fully. If you simply read these resources, you will not understand sonata form. You must make use of them while listening to and analyzing music in order to assimilate the information and develop the skills necessary to apply them musically.
+
+(check-058)=
+## Before you move on
+
+What tonal problem does the exposition leave for the recapitulation?
+
+Next · [Sonata form – exposition types](ch-059-sonata-theory-exposition.md)

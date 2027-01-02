@@ -4,6 +4,8 @@ title: "Circle-of-fifths progression, minor mode"
 
 # Circle-of-fifths progression, minor mode
 
+[Before you move on](#check-104)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -27,3 +29,10 @@ For a complete circle-of-fifths progression, see Gloria Gaynor’s “I Will Sur
 **&#124;&#124;: I – IV – VII – III – VI – II – V / :&#124;&#124;**
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:2DX0WG5OGLQLaXb41Cq1IA" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br>
+
+(check-104)=
+## Before you move on
+
+Which root motion repeats in the minor-mode sequence?
+
+Next · [Plagal progressions](ch-105-pop-rock-harmony-plagal.md)

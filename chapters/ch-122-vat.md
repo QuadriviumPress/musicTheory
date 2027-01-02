@@ -4,6 +4,8 @@ title: "Using Variations Audio Timeliner"
 
 # Using Variations Audio Timeliner
 
+[Before you move on](#check-122)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -15,3 +17,10 @@ The following video explains the basics of using [Variations Audio Timeliner][VA
 <iframe src="https://player.vimeo.com/video/42041355" width="500" height="197" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe> <p><a href="http://vimeo.com/42041355">Introduction to Variations Audio Timeliner</a> from <a href="http://vimeo.com/user11692346">Kris Shaffer</a> on <a href="http://vimeo.com">Vimeo</a>.</p>
 
 [VAT]: http://variations.sourceforge.net/vat/
+
+(check-122)=
+## Before you move on
+
+Which two events would you mark to show the boundaries of a section?
+
+Next · [Uploading and sharing a file via Google Drive](ch-123-gdrive.md)

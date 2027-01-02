@@ -4,6 +4,8 @@ title: "Galant Schemata – continuation patterns"
 
 # Galant Schemata – continuation patterns
 
+[Fonte](#topic-073-1) · [Monte](#topic-073-2) · [Ponte](#topic-073-3) · [Before you move on](#check-073)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -13,6 +15,7 @@ Find a sequential passage and mark the unit that moves. How does repetition sust
 The three schema below were described first by the eighteenth-century theorist Joseph Riepel. They are ["continuation patterns"](http://www.mtosmt.org/issues/mto.05.11.2/mto.05.11.2.eckert.html), often found after the first double bar in a minuet. The "Fonte" and "Monte" are both sequential, the "Ponte" is a way of extending a harmony.
 
 
+(topic-073-1)=
 ## Fonte
 
 A *Fonte* (It. for "fountain" or "well"—think *going down*) is a common pattern to begin the *contrasting middle* of a small ternary form. In other words, it follows the double-bar in a minuet, minuet trio, or rounded-binary theme. A Fonte is a *model/sequence* schema: a two-bar pattern is immediately repeated one step lower than the original.
@@ -33,12 +36,14 @@ A common model for a minuet containing a Fonte is as follows:
 
 The Fonte is a quick and easy way for a composer to transition from the key of the dominant (where a major-key minuet's exposition cadences immediately before the double-bar) to the key of the tonic. It will usually be followed by a phrase that stands on or moves to the dominant of the home key. The half cadence or *dominant arrival* at the end of that phrase will prepare for the return to the opening material in the home key, the *recapitulation* of the minuet or small ternary.
 
+(topic-073-2)=
 ## Monte
 
 A *Monte* (It. for "mountain"—think *going up*) functions similarly to a Fonte. It typically occurs as part of the *contrasting middle* section of a minuet or other small ternary, it is a model/sequence schema, and it involves an applied chord resolving to a tonicized chord—typically a **D7 T1** pattern. The difference is that where a Fonte goes *down* (**D7/II T1/II D7 T1**), a Monte goes *up* (**D7/IV T1/IV D7/V T1/V**). And where a Fonte is almost exclusively four bars long (one model followed by one transposed repetition), a Monte sometimes extends to six or more bars (one model followed by one *or more* transposed repetitions).
 
 [![The Monte repeats a dominant-to-tonic gesture one step higher.](../assets/graphics/form/monte.png)](../assets/graphics/form/monte.png)
 
+(topic-073-3)=
 ## Ponte
 
 A *Ponte* (It. for "bridge") was another common schema for the *contrasting middle* of a minuet. Unlike the Fonte and the Monte, the Ponte need not be a model/sequence schema. It effects *delay* rather than *motion*. A Ponte typically functions like what Caplin calls *standing on the dominant*. The exposition of the major-key minuet will end with a PAC in the dominant of the home key. When a Ponte follows that cadence, it holds onto that **T1/V**, heightens tension melodically, and often adds a seventh to the chord (making it D5 of the home key). A passage built on a Ponte does not have a cadence, since there is no harmonic progression, but instead ends with a punctuated dominant chord in the home key, which Caplin calls a *dominant arrival* rather than a half cadence. This dominant arrival prepares the return of the home key and the opening basic idea that come at the minuet's recapitulation.
@@ -51,3 +56,10 @@ Caplin, William. *Classical Form*. Oxford University Press, 2000.
 Gjerdingen, Robert O. *Music in the Galant Style*. Oxford University Press, 2007.
 
 [Haydn27]: ../assets/graphics/Schemata/Haydn27fonteAnnotated.png width="75%"
+
+(check-073)=
+## Before you move on
+
+Which voice carries the pattern forward during a continuation?
+
+Next · [Galant schemata – summary](ch-074-schemata-summary.md)

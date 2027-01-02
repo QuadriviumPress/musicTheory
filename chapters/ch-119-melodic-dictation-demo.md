@@ -4,6 +4,8 @@ title: "Melodic dictation demo"
 
 # Melodic dictation demo
 
+[Before you move on](#check-119)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -24,3 +26,10 @@ The following video demonstrates my process when dictating/transcribing a melody
 <iframe src="https://player.vimeo.com/video/61037478" width="500" height="375" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe> 
 
 <p><a href="http://vimeo.com/61037478">Melodic dictation (demo)</a> from <a href="http://vimeo.com/user11692346">Kris Shaffer</a> on <a href="http://vimeo.com">Vimeo</a>.</p>
+
+(check-119)=
+## Before you move on
+
+Which landmarks help you reconstruct a melody after the first hearing?
+
+Next · [Typesetting a keyboard-style voice-leading exercise](ch-120-typesetting-kbstyle.md)

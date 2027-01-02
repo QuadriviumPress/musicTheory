@@ -4,7 +4,7 @@ title: "Meter and time signatures"
 
 # Meter and time signatures
 
-[Examples](#review-004-practice)
+[Examples](#review-004-practice) · [Before you move on](#check-004)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -37,6 +37,7 @@ In a time signature, the *top number* (and the top number only!) describes the t
 - compound quadruple: 12
 
 
+(quick-review-1)=
 ## Notating meter
 
 In *simple meters*, the bottom number of the time signature corresponds to the type of note corresponding to *a single beat*. If a simple meter is notated such that each quarter note corresponds to a beat, the bottom number of the time signature is 4. If a simple meter is notated such that each half note corresponds to a beat, the bottom number of the time signature is 2. If a simple meter is notated such that each eighth note corresponds to a beat, the bottom number of the time signature is 8. And so on. 
@@ -110,3 +111,10 @@ Following are the musical examples referenced in the above videos:
 <iframe src="https://embed.spotify.com/?uri=spotify:track:70TI9J2rsGIuXyFqVzOswh" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><p class="caption">Sonata No. 14 in C-sharp Minor, Op. 27, No. 2, "Moonlight," Movement I., Ludwig van Beethoven</p>
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:6M1Eo5wuTl8f5qbpLCuph0" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><p class="caption">St. Matthew Passion, No. 1, Chorus, "Kommt, ihr Töchter, helft mir klagen," J.S. Bach</p>
+
+(check-004)=
+## Before you move on
+
+How would you show two different groupings of six equal pulses?
+
+Next · [Protonotation](ch-005-protonotation.md)

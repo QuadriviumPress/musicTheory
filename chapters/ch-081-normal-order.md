@@ -4,6 +4,8 @@ title: "Normal Order"
 
 # Normal Order
 
+[Before you move on](#check-081)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -28,3 +30,10 @@ For example, given {G-sharp4, A2, D-sharp3, A4}:
 
 
 Occasionally you’ll have a tie in step 3. In these cases, write the ordering implied by each tie and calculate the interval from the first to the penultimate pitch class. The ordering with the smallest interval is the normal order.
+
+(check-081)=
+## Before you move on
+
+How do you break a tie between equally compact orderings?
+
+Next · [Transposition](ch-082-transposition.md)

@@ -4,6 +4,8 @@ title: "Inversion"
 
 # Inversion
 
+[Before you move on](#check-083)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -31,3 +33,10 @@ Fortunately, there is a much quicker way to invert a pitch or collection of pitc
 Conversely, to determine the _TnI_ that relates two collections of pitch classes, find a common value to which they all sum. That is the _n_ in _TnI:_
 
 [![Each pair of corresponding pitch classes sums to four modulo twelve, identifying the inversion.](../assets/graphics/postTonal/sums.png)](../assets/graphics/postTonal/sums.png)
+
+(check-083)=
+## Before you move on
+
+Which pairs of pitch classes map onto each other under inversion about zero?
+
+Next · [Set Class and Prime Form (1)](ch-084-set-class-and-prime-form1.md)

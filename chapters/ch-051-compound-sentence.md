@@ -4,6 +4,8 @@ title: "Compound Sentence"
 
 # Compound Sentence
 
+[Before you move on](#check-051)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -31,3 +33,10 @@ Initially, the continuation seems as if it will end after only 4 bars, in m. 12.
 
 
 <!--Note that *bar length is not the important issue* when deciding whether a theme is a regular sentence or a compound sentence. Sometimes a regular sentence is written down in a fast duple meter, and it takes up 16 bars. At other times, a compound theme is set to such a slow tempo that it takes only 8 bars (like the compound period in Mozart's K. 332, above). The key difference between the regular sentence and the compound sentence is that the regular sentence begins with two basic ideas and the compound sentence begins with two *compound basic ideas*. Even that distinction will, at times, seem like splitting hairs, though at other times it will be quite obvious. Use your best judgment based on the musical features that you find to be the most salient.-->
+
+(check-051)=
+## Before you move on
+
+At what level does the basic idea repeat in a compound sentence?
+
+Next · [The Small Ternary](ch-052-small-ternary.md)

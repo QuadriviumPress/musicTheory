@@ -4,6 +4,8 @@ title: "Sonata Form – the development"
 
 # Sonata Form – the development
 
+[Tonal organization](#topic-064-1) · [Thematic organization](#topic-064-2) · [Four modules](#topic-064-3) · [Before you move on](#check-064)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -14,6 +16,7 @@ The development section, the second large-scale section of a sonata form, succee
 
 That said, developments should not be understood as completely unstructured or lacking conventional schematic routines. When analyzing a development section, you should keep track of at least three types of organization, outlined below. Rarely will a development section follow these models of organization precisely. Rather, you should treat them as [heuristic](https://en.wikipedia.org/wiki/Heuristic) tools to help reveal the individuality of a composition.
 
+(topic-064-1)=
 ## Tonal organization
 
 Development sections tend to explore subordinate keys, and especially those in the minor mode. A major key sonata will often explore the submediant, mediant, and supertonic are in the development, while a minor key development will often touch upon the subdominant and minor dominant.
@@ -22,6 +25,7 @@ Most development sections do not confirm these keys through authentic cadences, 
 
 Near its end, a development section quite often reaches a HC in the tonic key to prepare the recapitulation. That HC is often prolonged through a ["standing on the dominant"](ch-056-external-expansions.md)—a module we will call the "retransition."
 
+(topic-064-2)=
 ## Thematic organization
 
 There is no single standard order in which themes are presented in the development. In theory, a composer may touch on any of the themes that were part of the exposition's thematic cycle, or even introduce new themes.
@@ -30,6 +34,7 @@ However, some thematic layouts are more common than others. Developments that ar
 
 As a first principle, you should analyze a development in reference to the thematic cycle of the exposition (P-TR-S-C), realizing that leaving out some exposition modules is typical.
 
+(topic-064-3)=
 ## Four modules
 
 There are generally four modules available to a development, and not all of them will necessarily be present in a given work, though they do proceed in the order shown below. The tonal and thematic layout of a development is grafted onto these modules in a variety of ways:
@@ -45,3 +50,10 @@ When analyzing the CAZ you should be particularly attentive of sequence techniqu
 Following a passage of fragmentation, a CAZ concludes with a HC in the tonic key.
 
 **(4)  Retransition:** This follows the HC. Most often it contains a "standing on the dominant" and motivically may foreshadow the primary theme in order to build anticipation for the recapitulation.
+
+(check-064)=
+## Before you move on
+
+Trace one idea from the exposition into the development.
+
+Next · [Sonata form – framing modules (introduction & coda)](ch-065-sonata-framing-modules.md)

@@ -4,12 +4,15 @@ title: "Pitches and octave designations"
 
 # Pitches and octave designations
 
+[The Keyboard](#topic-008-1) · [Before you move on](#check-008)
+
 ```{tip} As you read
 :class: qp-chapter
 
 Locate the boundary between two numbered octaves. Name the pitches immediately on either side.
 ```
 
+(topic-008-1)=
 ## The Keyboard
 
 The keyboard is great for helping you develop a visual, aural, and tactile understanding of music theory. On the illustration below, the *pitch-class* letter names are written on the keyboard. 
@@ -50,3 +53,10 @@ Note that a complete designation contains both the pitch-class name (a letter na
 [C4toC3]: ../assets/graphics/C4toC3.png
 [F3toG4]: ../assets/graphics/F3toG4-alto.png
 [keyboard]: ../assets/graphics/keyboardlayout-small.png
+
+(check-008)=
+## Before you move on
+
+What changes when you move a pitch up one octave?
+
+Next · [Scales and scale degrees](ch-009-scales.md)

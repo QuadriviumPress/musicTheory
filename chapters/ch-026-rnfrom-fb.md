@@ -4,6 +4,8 @@ title: "Generating Roman numerals from a figured bass line"
 
 # Generating Roman numerals from a figured bass line
 
+[Chords of the fifth](#topic-026-1) · [Before you move on](#check-026)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -14,6 +16,7 @@ Both bass lines and root progressions are important for the study and mastery of
 
 Note that on the charts below, generic capital Roman numerals are provided. 
 
+(topic-026-1)=
 ## Chords of the fifth
 
 In any chord of the fifth ("root position": 5/3 or 7/5/3 chord), the bass note and the root of the chord are the same. The Roman numeral to be assigned to any chord of the fifth, then, is the scale degree of its bass note. If *do* is in the bass, the bass is scale-degree 1, and the Roman numeral is **I**. If *re* is in the bass, the Roman numeral is **II**. And so on.
@@ -53,3 +56,10 @@ Chords of the sixth that take the figure 6/4/2 (or its abbreviation 4/2 or simpl
 [64chords]: ../assets/graphics/Inversions/6-4chords.png
 [43chords]: ../assets/graphics/Inversions/4-3chords.png
 [42chords]: ../assets/graphics/Inversions/4-2chords.png
+
+(check-026)=
+## Before you move on
+
+How do you find the chord root when the bass is a chord member other than the root?
+
+Next · [Composing in basso-continuo style](ch-027-basso-continuo.md)

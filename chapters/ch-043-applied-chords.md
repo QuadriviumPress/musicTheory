@@ -4,6 +4,8 @@ title: "Applied chords"
 
 # Applied chords
 
+[Notes on functional-bass notation](#topic-043-1) · [Scale degrees in applied chords](#topic-043-2) · [Functional dissonances in applied chords](#topic-043-3) · [Before you move on](#check-043)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -53,6 +55,7 @@ Following is a short keyboard-style passage that includes two different applied 
 <iframe src="https://trinket.io/embed/music/45c20d9624" width="100%" height="400" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
 
 
+(topic-043-1)=
 ## Notes on functional-bass notation
 
 Like [chromatically altered subdominant chords][alteredSubdominants], every applied chord will have two elements to its functional bass symbol. First, on the normal line of functional bass analysis will be a symbol showing its function in the current key and the scale degree of the bass note (with "+" or "–" for altered bass pitches), surrounded by square brackets to signify that the chord is chromatically altered. (The square brackets are necessary no matter in which voice the chromatic alteration occurs.) Second, below the normal line of functional bass analysis will be a symbol denoting the key from which it is borrowed and the functional bass symbol the chord would have in that key. 
@@ -66,6 +69,7 @@ Here is the same example above, but with the top layer of functional bass analys
 (You can find the interpreted functional bass version [here](https://trinket.io/music/406c96fec0).)
 
 
+(topic-043-2)=
 ## Scale degrees in applied chords
 
 Just as the various dominant functioning chords in a key will contain some combination of the dominant-functioning scale degrees—*sol*, *ti*/*te*, *re*, *fa*, and/or *la*/*le* (usually *le*)—each category of applied dominant chords will have their own set of usual scale degrees. They are as follows. 
@@ -80,6 +84,7 @@ Just as the various dominant functioning chords in a key will contain some combi
 **D/lowered-VII (minor)** — *la*, *do*, *me*, and *fa*.
 
 
+(topic-043-3)=
 ## Functional dissonances in applied chords
 
 Since tonicization temporarily borrows a chord from another key, and since that chord is made up of scale degrees from that other key, an applied chord involves *borrowing scale-degree tendency from that other key*. In other words, in an applied chord, judge functional consonances (triggers and associates) and dissonances, as well as tendency tones like *ti*, relative to the key borrowed from, not the home key.
@@ -96,3 +101,10 @@ In functional bass, use the functional label before the slash and the Roman nume
 [D7ofV]: ../assets/graphics/D7ofV.png
 [alteredSubdominants]: ch-042-altered-subdominants.md
 [appliedBassLine]: ../assets/graphics/appliedChordBassLine.png
+
+(check-043)=
+## Before you move on
+
+Which chord is temporarily treated as a tonic by an applied dominant?
+
+Next · [Modal mixture](ch-044-modal-mixture.md)

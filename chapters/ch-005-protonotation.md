@@ -4,6 +4,8 @@ title: "Protonotation"
 
 # Protonotation
 
+[Elements of protonotation](#topic-005-1) · [Converting protonotation to staff notation](#topic-005-2) · [Before you move on](#check-005)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -18,6 +20,7 @@ Sketch a rhythm before choosing a time signature. Which details must your sketch
 
 Note that protonotation does not contain information about *tonic*, nor the *duration of the beat* (nor, by extension, the bottom number of the time signatures). It only represents the pitch and rhythm elements that can be heard by someone without absolute pitch: meter, rhythm, and scale degree. (Mode—major or minor—can be inferred from the scale degrees.) Since it only represents what can be heard, without any additional notational factors, it is a helpful system for practicing rhythmic dictation, melodic dictation, and sight-singing.
 
+(topic-005-1)=
 ## Elements of protonotation
 
 Following are blank protonotation grids for duple, triple, and quadruple meters.
@@ -37,6 +40,7 @@ Notes are notated by using horizontal lines for rhythmic duration and moveable-*
 
 Rests are represented by the lack of horizontal line in a given beat or part of a beat. When using protonotation for transcription or dictation, however, it can be helpful to use an **X** instead of a blank, so you can distinguish a rest you are sure about from a part of the music you have left blank because you have not yet determined what is going on at that moment.
 
+(topic-005-2)=
 ## Converting protonotation to staff notation
 
 Protonotation is not enough to produce staff notation. However, if you know 1) the clef, 2) the tonic pitch, and 3) either the beat duration or bottom number of the time signature, you can convert it to staff notation easily.
@@ -71,3 +75,10 @@ Tenor clef, tonic: C-sharp, bottom number: 8.
 
 Bass clef, tonic: F, bottom number: 1.
 [![The same quadruple example in bass clef with F as tonic and whole-note beats.](../assets/graphics/protonotation/quadruple-F.png)](../assets/graphics/protonotation/quadruple-F.png)
+
+(check-005)=
+## Before you move on
+
+Which details of a melody can you recover from protonotation alone?
+
+Next · [Rhythmic values](ch-006-rhythmic-values.md)

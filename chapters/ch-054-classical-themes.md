@@ -4,6 +4,8 @@ title: "Classical theme types"
 
 # Classical theme types
 
+[Before you move on](#check-054)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -64,3 +66,10 @@ Small Binary
 For further details, click [here](ch-053-small-binary.md).
 
 <img alt="Small binary form has two repeated parts. After a contrasting middle the second part ends with a closing phrase in the home key." src="../assets/graphics/ClassicalThemes/smallBinary.svg" onerror="this.src='../assets/graphics/ClassicalThemes/smallBinary.png'">
+
+(check-054)=
+## Before you move on
+
+Which cadence would help you decide between two possible theme types?
+
+Next · [Thematic Function](ch-055-theme-functions.md)

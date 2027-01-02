@@ -4,6 +4,8 @@ title: "Chromatically altered subdominant chords"
 
 # Chromatically altered subdominant chords
 
+[Neapolitan chord](#topic-042-1) · [Augmented-sixth chords](#topic-042-2) · [Before you move on](#check-042)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -14,6 +16,7 @@ The most common chromatically altered subdominant chords (aside from the applied
 
 <img src="../assets/graphics/N-AugSixths.png" alt="Neapolitan chord and augmented sixth chords, as described below, notated on a staff in basso-continuo style in G minor or major." style="width: 75%; display: block; margin: auto;" />
 
+(topic-042-1)=
 ## Neapolitan chord
 
 The Neapolitan chord contains lowered scale-degree 2, along with scale-degree 4, and lowered scale-degree 6: *ra*, *fa*, and *le*. It is a major triad, and it usually appears with *fa* in the bass (first-inversion), which is also doubled in a four-voice texture. 
@@ -28,6 +31,7 @@ Several prominent Neapolitan chords occur in "Der Müller und der Bach" from Sch
 
 <iframe src="https://embed.spotify.com/?uri=spotify%3Atrack%3A4vKJZfXIU7c3qPKMegSDBW" width="300" height="80" frameborder="0" allowtransparency="true"></iframe>
 
+(topic-042-2)=
 ## Augmented-sixth chords
 
 Augmented-sixth chords are so named because of the augmented sixth that occurs between *le* and *fi*, two scale-degrees that are present in every augmented-sixth chord. The other pitch(es) in the chord determine which kind of augmented-sixth chord is present. 
@@ -85,3 +89,10 @@ In a Roman numeral analysis, **Sw.** replaces a Roman numeral. The figured bass 
 When *le* occurs in the bass, the functional-bass designation is **[S6]**. Under that functional bass symbol, we also label the chord **Sw.**
 
 Like the German sixth, the Swiss augmented-sixth is almost always followed by a cadential 6/4 chord. However, the Swiss chord tends to appear in major keys, with *ri* proceeding to *mi* and *do* carrying over into the cadential 6/4.
+
+(check-042)=
+## Before you move on
+
+Which altered note gives a subdominant chord its distinctive pull?
+
+Next · [Applied chords](ch-043-applied-chords.md)

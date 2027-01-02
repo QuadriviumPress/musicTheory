@@ -4,6 +4,8 @@ title: "Twelve-Tone Music — Invariance"
 
 # Twelve-Tone Music — Invariance
 
+[Before you move on](#check-092)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -31,3 +33,10 @@ To determine when and if a pitch-class segment of a row will be held invariant:
 (2) Determine the transpositional or inversional relationship between them.
 
 (3) When the row is transposed or inverted by that *same* relationship a segment will be held invariant.
+
+(check-092)=
+## Before you move on
+
+Which pitches or segments survive a row operation unchanged?
+
+Next · [Analyzing a post-tonal piece from scratch](ch-093-post-tonal-analysis.md)

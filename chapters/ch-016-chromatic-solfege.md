@@ -4,7 +4,7 @@ title: "Chromatic solfège syllables and sequentials"
 
 # Chromatic solfège syllables and sequentials
 
-[Exercises to build fluency](#review-016-practice)
+[Exercises to build fluency](#review-016-practice) · [Before you move on](#check-016)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -106,3 +106,10 @@ do ra do | do me re | do mi me | do fi fa | do le sol | do la le | do ti te | do
 
 **descending major:**  
 do ra do | do ti te | do la le | do le sol | do fi fa | do mi me | do me re | do ra do |
+
+(check-016)=
+## Before you move on
+
+Which syllables change when a scale degree is raised or lowered?
+
+Next · [Melodic sequentials](ch-017-melodic-sequentials.md)

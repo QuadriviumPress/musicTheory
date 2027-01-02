@@ -4,6 +4,8 @@ title: "Twelve-Tone Theory — Basics"
 
 # Twelve-Tone Theory — Basics
 
+[Before you move on](#check-088)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -33,3 +35,10 @@ Rows can be transposed, inverted, retrograded, or any combination of those opera
 Reading either row from right to left gives its retrograde, as the arrows above show. When a P-form is retrograded, we call it an "R-form." When an I-form is retrograded, it's called an "RI-form." As the example shows, R- and RI-forms are labeled according to their _last pitch class_.
 
 That graphic shows only four row forms, but each of those forms has twelve transpositions. Thus, a single row breeds a total of 48 rows: 12 *4.  That collection of rows is called a *row class*, and it is the *row class* that the composer draws from when writing his or her music.
+
+(check-088)=
+## Before you move on
+
+How would you check that a row uses each pitch class once?
+
+Next · [Twelve-Tone Music — Operations](ch-089-twelve-tone-operations.md)

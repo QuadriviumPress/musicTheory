@@ -4,7 +4,7 @@ title: "Composing a cantus firmus"
 
 # Composing a cantus firmus
 
-[Practice exercise](#review-019-practice)
+[Practice exercise](#review-019-practice) · [Before you move on](#check-019)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -62,3 +62,10 @@ Before composing a *cantus firmus* from scratch, try building a well formed *can
 <iframe class="trinket" src="https://trinket.io/embed/music/2df65adf8b" width="100%" height="240" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
 
 [CFs]: ../assets/graphics/counterpoint/cantusFirmi.pdf
+
+(check-019)=
+## Before you move on
+
+How would you revise a cantus firmus with two competing high points?
+
+Next · [Composing a first-species counterpoint](ch-020-first-species.md)

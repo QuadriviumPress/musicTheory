@@ -4,6 +4,8 @@ title: "Thematic Function"
 
 # Thematic Function
 
+[Initiating Functions](#topic-055-1) · [Medial Functions](#topic-055-4) · [Closing Functions](#topic-055-6) · [Before you move on](#check-055)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Choose one passage and explain how it signals a beginning, middle or ending.
 
 This page is a quick-reference. For examples of these functions in musical contexts, see the resource on [Classical theme types](ch-054-classical-themes.md).
 
+(topic-055-1)=
 ## Initiating Functions
 
 ## Presentation
@@ -22,6 +25,7 @@ This page is a quick-reference. For examples of these functions in musical conte
 
 *Antecedent function* comes at the *beginning* of a theme or phrase. It involves the statement of a *basic idea* followed by a *contrasting idea.* An *antecedent* should close with a weak cadence, usually a HC or IAC.
 
+(topic-055-4)=
 ## Medial Functions
 
 ## Continuation
@@ -36,6 +40,7 @@ Following are important terms/concepts associated with continuation function. No
 - *Acceleration of melodic rhythm* – Changing from predominately quarter notes and eighth notes in the melody to predominately eighth notes and sixteenth notes, for example.  
 - *Acceleration of harmonic rhythm* – Chord changes coming more frequently (changing from one chord per bar to two chords per bar, for example).  
 
+(topic-055-6)=
 ## Closing Functions
 
 ## Cadential
@@ -64,3 +69,10 @@ An authentic-cadential progression will begin with the final **T** chord, progre
 Just as there is exactly one progression through **T (S) D T** for every cadence in classical music, there is exactly one progression through **presentation – continuation – cadential** functions for every cadence in classical music.
 
 None of these functions are optional; all must be present in a normative formal progression.-->
+
+(check-055)=
+## Before you move on
+
+How can the same material serve different functions in different locations?
+
+Next · [External Expansions](ch-056-external-expansions.md)

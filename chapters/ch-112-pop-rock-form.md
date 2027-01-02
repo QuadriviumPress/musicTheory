@@ -4,6 +4,8 @@ title: "Form in pop/rock music – Overview"
 
 # Form in pop/rock music – Overview
 
+[Strophic form](#topic-112-1) · [Simple verse-chorus form](#topic-112-4) · [Going into detail](#topic-112-6) · [Before you move on](#check-112)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Sketch a section map using changes in lyrics, texture and harmony. Where do the 
 
 Pop/rock songs of the late twentieth century tend to follow one of three large-scale structural patterns. 
 
+(topic-112-1)=
 ## Strophic form
 
 Consider "Blue Suede Shoes" by Carl Perkins. This song contains multiple *modules*, all of which have the same basic underlying music. Though the instrumentation and the lyrics change, the section beginning at 0:19 contains the same -- or, at least, very similar -- melody, harmony, and phrase structure as the sections that begin at 0:58, 1:37, and 1:54. Listening a bit more closely, we can hear a similar, but abbreviated, version of the same patterns at the opening of the song. Even the instrumental sections at 0:41 and 1:21 have the same underlying pattern, just a different melody in the form of a guitar solo. The entire song is a repetition of this same basic pattern, or slight variations of it, modeled at 0:19–0:41. Songs that follow this structure of repeating the same basic multi-phrase unit throughout are called *strophic* songs. The form is called *strophic form* (sometimes abbreviated AAA, because the same basic material A is repeated), and the basic unit that is repeated is called a *strophe*. Strophic form is more common in early rock-and-roll (1950s–1960s) than in the 1970s and beyond.
@@ -75,6 +78,7 @@ A full cycle containing all modules except for B would be {VPCZ}. These four fun
 
 Common non-bridge cycles include {VC}, {VPC}, and occasionally (especially as the first cycle in a song) {VVC}, with Z potentially added to the end of any. Common cycles including bridge are {BC} and {BPC}, with Z potentially added to the end of either.
 
+(topic-112-4)=
 ## Simple verse-chorus form
 
 *Simple verse-chorus form* is a term coined by John Covach, referring to songs in verse-chorus form where the harmonic progression underlying the verse is the same as that underlying the chorus. A prime example of this is U2's "With or Without You."
@@ -90,6 +94,7 @@ Spotify URI: [spotify:track:5JGEAz15LkPoOtFHttDtVs](spotify:track:5JGEAz15LkPoOt
 *Super-simple verse-chorus form* is a term coined by [Jay Summach](http://gradworks.umi.com/35/25/3525244.html) (based on Covach’s), referring to songs in verse-chorus form where both the harmonic progression and the melody are both the same for verse and chorus (Summach, p. 322).
 
 
+(topic-112-6)=
 ## Going into detail
 
 The following sections go into greater detail about these large-scale structures and the component structures that make them up. Terms, concepts, definitions, and notational guidelines in OMT are taken either from common convention; the published or unpublished work of [Jason Summach](http://gradworks.umi.com/35/25/3525244.html), John Covach, Walter Everett, Mark Spicer, or Daniel Harrison; or some combination thereof.
@@ -99,3 +104,10 @@ The following sections go into greater detail about these large-scale structures
 - [Formal containers and module structures](ch-114-pop-rock-form-containers.md)  
 - [Formal functions](ch-115-pop-rock-form-functions.md)  
 - [Analytical notation](ch-116-pop-rock-form-notation.md)
+
+(check-112)=
+## Before you move on
+
+Map the returns of music and lyrics separately. Where do they coincide?
+
+Next · [Form in pop/rock music – Terminology and basic concepts](ch-113-pop-rock-form-terms.md)

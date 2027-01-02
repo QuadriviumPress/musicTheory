@@ -4,6 +4,8 @@ title: "Tendency tones and functional harmonic dissonances"
 
 # Tendency tones and functional harmonic dissonances
 
+[Tendency tones](#topic-029-1) · [Functional dissonances](#topic-029-2) · [Before you move on](#check-029)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Track one unstable tone across a chord change. Does its resolution occur in the 
 
 In strict keyboard style, there are two main types of pitch tendency to keep in mind: *tendency tones* and *functional dissonances*.
 
+(topic-029-1)=
 ## Tendency tones
 
 A *tendency tone* is a pitch (class)—usually represented as a scale degree—that tends to progress to some pitch classes more than others. Sometimes this tendency is absolute within a style, but more often it is context-dependent.
@@ -28,6 +31,7 @@ Exceptions to these tendencies include:
 - When *ti* is in an inner voice, it can progress down to *sol* if necessary to accomplish good voice-leading in the other voices and ensure complete chords. This is called a *frustrated leading-tone*.  
 - When *ti* is a functional dissonance of a tonic-functioning chord (see below) it should progress down by step.
 
+(topic-029-2)=
 ## Functional dissonances
 
 Some tendencies, such as the tendency for *le* to progress down, are relatively context-independent. Others are heavily contextualized. The primary contextual tendency for how melodic notes progress is the concept of *functional dissonance*.
@@ -53,3 +57,10 @@ In strict keyboard style, these functional dissonances should be "prepared" (app
 Once a functional dissonance is introduced, it must be resolved down by step in the same voice when the function changes. The dissonance can also be *transferred* to another voice before resolution—for instance, if there are multiple chords in a row exhibiting the same function, a dissonance that appears in the alto can be transferred to the tenor in the following chord, and then resolve in the tenor when the function changes. (It is more typical, and smoother sounding, to transfer dissonances between inner voices or from an inner voice to an outer voice than from an outer voice to an inner voice. Once a dissonance appears in the melody or bass, where it is more noticeable, it tends to resolve in that voice.)
 
 Functional dissonance resolutions often cause conflicts with other principles of voice leading. Except in special cases such as *schemata* (standard patterns that are common enough to sound appropriate, even if they follow different rules), the functional dissonance resolution takes precedence over other principles such as the *law of the shortest way*, contrary motion with the bass, and preferring common tones and steps to melodic leaps. A dissonance resolution is never an excuse for illegal parallels, and only rarely will lead to non-standard doublings.
+
+(check-029)=
+## Before you move on
+
+How would you resolve a chordal seventh and a leading tone in separate voices?
+
+Next · [Realizing a figured bass in strict basso continuo style](ch-030-tbdemo.md)

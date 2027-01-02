@@ -4,12 +4,15 @@ title: "Basic notation"
 
 # Basic notation
 
+[Notes](#topic-003-1) · [Before you move on](#check-003)
+
 ```{tip} As you read
 :class: qp-chapter
 
 Find a notehead, stem and flag. Which features tell you duration, and which tell you pitch?
 ```
 
+(topic-003-1)=
 ## Notes
 
 When written on a staff, a note indicates a pitch and rhythmic value. The notation consists of a *notehead* (either empty or filled in), and optionally can include a *stem*, *beam*, *dot*, or *flag*. 
@@ -51,3 +54,10 @@ Accidentals are used to indicate when a pitch has been raised or lowered. They a
 The example below shows the symbols for flat, natural, sharp, double sharp, and double flat, respectively.
 
 <img alt="Five accidentals in order from left to right, flat, natural, sharp, double sharp and double flat." src ="../assets/graphics/accidentals.png" width="50%" height="50%">
+
+(check-003)=
+## Before you move on
+
+Which features of a written note tell you pitch, and which tell you duration?
+
+Next · [Meter and time signatures](ch-004-meter.md)

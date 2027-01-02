@@ -4,6 +4,8 @@ title: "Rhythmic values"
 
 # Rhythmic values
 
+[Rests](#topic-006-1) · [Before you move on](#check-006)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -14,12 +16,14 @@ Rhythm refers to the combination of long and short durations in time. Durations 
 
 <img alt="A branching chart halves each note value in turn from whole note through thirty-second note." src="../assets/graphics/durations.png" width="60%">
 
+(topic-006-1)=
 ## Rests
 
 Rests represent silence in musical notation. For each durational symbol there exists a corresponding rest. 
 
 <img alt="A branching chart pairs each rest with two rests of half its length, from whole through thirty-second rests." src="../assets/graphics/rests.png" width="60%">
 
+(quick-review-2)=
 ### Dots and ties
 
 Dots and ties allow for basic durations to be lengthened. A dot occurs after a pitch or a rest, and it increases its duration by half. For example, if a quarter note is equivalent in duration to two eighth notes, a dotted quarter note would be equivalent to *three* eighth notes. Generally, undotted notes divide into two notes; dotted notes divide into three. Thus, undotted notes are typically used to represent the beat level in simple meter, while dotted notes are used to represent the beat in compound meter.
@@ -33,3 +37,10 @@ A *tie* lengthens a duration by connecting two adjacent identical pitches. Ties 
 In the example below, the duration of the first pitch is longer than a single measure, so it is represented by tying the dotted half note, which lasts the full measure, to the first beat of the subsequent measure. 
 
 <a href="../assets/graphics/ties.png"><img alt="A tie joins a dotted half note filling a three-four measure to the first beat of the next measure." src="../assets/graphics/ties.png" width="50%"></a>
+
+(check-006)=
+## Before you move on
+
+Show two ways to write the duration of a dotted quarter note.
+
+Next · [Beams and borrowed divisions](ch-007-beams.md)

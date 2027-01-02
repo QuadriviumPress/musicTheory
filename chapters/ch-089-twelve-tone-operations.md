@@ -4,6 +4,8 @@ title: "Twelve-Tone Music — Operations"
 
 # Twelve-Tone Music — Operations
 
+[Before you move on](#check-089)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -23,3 +25,10 @@ It's important that you know the difference between *operations* and row forms, 
 You need to memorize the effect of transposing, inverting, or retrograding any particular type of row. That is, you should know what kind of ***row form*** results when you perform any *operation* on it. For example, if you *transpose* a **P-form,** what kind of row form results? What about when you retrograde an **RI-form**? The flowchart below will be helpful:
 
 [![Inversion connects the left and right columns. Retrograde connects the top and bottom rows, and transposition stays within each family.](../assets/graphics/postTonal/abstracted-row-class.svg)](../assets/graphics/postTonal/abstracted-row-class.svg)
+
+(check-089)=
+## Before you move on
+
+How does reversing the order of a row differ from inverting its intervals?
+
+Next · [Twelve-Tone Music — Intervallic Structure](ch-090-twelve-tone-intervallic-structure.md)

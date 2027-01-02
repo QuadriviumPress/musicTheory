@@ -4,6 +4,8 @@ title: "Harmonic syntax - prolongation"
 
 # Harmonic syntax - prolongation
 
+[Change-of-figure prolongation](#topic-039-1) · [Subsidiary harmonic progressions](#topic-039-4) · [Prolonging a progression](#topic-039-6) · [Before you move on](#check-039)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Bracket a span that prolongs one harmony. Which intervening chords support that 
 
 Following are the primary techniques used to prolong functional zones in an idealized classical phrase. Examples of specific progressions and notational conventions are provided.
 
+(topic-039-1)=
 ## Change-of-figure prolongation
 
 A *change-of-figure prolongation* occurs when the bass repeats (or is sustained, or drops an octave) while one or more of the upper voices change. The function remains the same (T/S/D), but the Roman numeral may change.
@@ -85,6 +88,7 @@ Following is a **T1 D5 T1** *divider* prolongation. What single change can make 
 
 <iframe src="https://trinket.io/embed/music/a23ec68873" width="100%" height="350" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
 
+(topic-039-4)=
 ## Subsidiary harmonic progressions
 
 The last type of prolongation is not contrapuntal, but instead involves weak versions of the typical **T–(S)–D–T** progression. When such a progression fails to produce a proper cadence — that is, it ends with contrapuntal chords such as **D7–T1** or **D4–T3**, or uses a "deceptive resolution" **D5–T6** (**V–VI**) in place of the cadential **D5–T1** — the progression is called a *subsidiary harmonic progression* (this term comes from Edward Aldwell & Carl Schachter; Steven Laitz calls the same progression an *embedded phrase model*). It is "subsidiary" (or "embedded") because instead of occupying the whole phrase, it is subsidiary to (or embedded in) a larger progression. 
@@ -115,6 +119,7 @@ Also common is a *change-of-figure* prolongation of **T1**: <strong>I–IV<sup>6
 
 <iframe src="https://trinket.io/embed/music/1e440d4768" width="100%" height="350" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
 
+(topic-039-6)=
 ## Prolonging a progression
 
 Occasionally, a contrapuntal chord is used not to prolong a single function, but to connect chords of different functions — in other words, to prolong a progression.
@@ -122,3 +127,10 @@ Occasionally, a contrapuntal chord is used not to prolong a single function, but
 The most common occurrence is when a bass line moves down by step from *do* to *sol*, which is especially common in minor. The bass line *do*–*te*–*le*–*sol* is harmonized by **T1 D7 S6 D5** (usually **i v<sup>6</sup> iv<sup>6</sup> V** — the chord qualities are important in this progression, called the "lament"). In this progression, the **S6** is a functional subdominant leading to the cadential **D5**. The **D7** chord, then, is simply a passing chord that connects **T1** with **S6**. To notate this, draw and arrow between **T** and **S** underneath the Roman numeral analysis. 
 
 <iframe src="https://trinket.io/embed/music/3b6de8a510" width="100%" height="350" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
+
+(check-039)=
+## Before you move on
+
+Which harmony remains in effect beneath a surface change of chords?
+
+Next · [Performing a harmonic analysis](ch-040-harmonic-analysis.md)

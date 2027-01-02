@@ -4,6 +4,8 @@ title: "Sonata form – thematic modules"
 
 # Sonata form – thematic modules
 
+[Primary theme module (P)](#topic-062-1) · [Subordinate theme module (S)](#topic-062-3) · [Retransition (RT)](#topic-062-5) · [Before you move on](#check-062)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Track a motive across two modules. Does its formal role change when it returns?
 
 The four thematic modules that comprise a typical two-part sonata exposition (P, TR, S, and C) create a thematic rotation that is found again in the recapitulation and often referenced in the development.
 
+(topic-062-1)=
 ## Primary theme module (P)
 
 The P theme has several functions: (1) establish the home key, (2) present the primary melodic material to begins the thematic cycle, and (3) begin the motion toward the MC and the EEC.
@@ -51,6 +54,7 @@ In the following example from Beethoven's Piano Sonata in G minor, Op. 49, No. 1
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:5NSEaoEaSNdD3XQM54e0C6" width="300" height="80" frameborder="0" allowtransparency="true"></iframe>
 
+(topic-062-3)=
 ## Subordinate theme module (S)
 
 The chief function of _S_, which is in the subordinate key of the sonata, is to lead to a PAC in that key — the _essential expositional closure (EEC)_. Because of its role in relation to this central harmonic event (and its corresponding cadence in the recapitulation, the ESC), the S module is of immense importance and interest in a sonata-form movement. Hepokoski and Darcy go so far as to say that "what happens in S makes a sonata a sonata" (p. 117). Because the EEC is of such structural importance, its arrival is often delayed and dramatized to a great degree.
@@ -65,6 +69,14 @@ The definitive characteristics of C are that it follows the EEC, and that it is 
 
 The C module will always be in the secondary key. It is post-cadential, and the harmonic goal of the exposition has already been reached. If C goes somewhere else, it is not C.
 
+(topic-062-5)=
 ## Retransition (RT)
 
 A retransition is like a _turnaround_ in pop/rock or blues music. It is a dominant chord or arrival in the home key that prepares the return to the home key at the beginning of the repeat of the exposition. The difference between an RT and a turnaround is that an RT follows a modulation. When the RT follows a secondary key of V, it turns I in the key of V into V into the key of I by repetition, melodic figuration, or the adding of a chordal seventh.
+
+(check-062)=
+## Before you move on
+
+What distinguishes a transition from a new theme?
+
+Next · [Sonata form – the recapitulation](ch-063-sonata-recap.md)

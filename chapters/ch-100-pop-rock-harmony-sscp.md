@@ -4,6 +4,8 @@ title: "The Singer/Songwriter chord progression"
 
 # The Singer/Songwriter chord progression
 
+[Before you move on](#check-100)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -40,3 +42,10 @@ Lastly, we find a "deceptive" variant of this progression from time to time. Her
 **&#124;&#124;: IV – I – V – VI :&#124;&#124;** ("deceptive" variant)  
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:4bAlvRdlQeyMxi6EokQduj" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br>
+
+(check-100)=
+## Before you move on
+
+How can a different starting point change the apparent tonic of a repeating pattern?
+
+Next · [The "Puff" progression](ch-101-pop-rock-harmony-puff.md)

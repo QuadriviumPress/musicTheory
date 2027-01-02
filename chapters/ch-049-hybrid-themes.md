@@ -4,6 +4,8 @@ title: "Hybrid themes"
 
 # Hybrid themes
 
+[Hybrid 1](#topic-049-1) · [The Compound Basic Idea](#topic-049-3) · [Hybrid 4](#topic-049-5) · [Before you move on](#check-049)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Name the opening and closing functions separately. Which familiar theme types do
 
 Hybrid themes mixes the [functional features](ch-055-theme-functions.md) of [sentences](ch-047-sentence.md) and [periods](ch-048-period.md). William Caplin has identified four primary types: 
 
+(topic-049-1)=
 ## Hybrid 1
 
 Hybrid 1 combines an [antecedent phrase](ch-055-theme-functions.md#antecedent) with a [continuation phrase](ch-055-theme-functions.md#continuation).
@@ -50,6 +53,7 @@ Notice that this four-measure phrase does not display any markers of [continuati
 
 
 
+(topic-049-3)=
 ## The Compound Basic Idea
 
 Just as we sometimes find composers combining different features of the two primary thematic types, we also often find combinations of different types of phrase. The "compound basic idea," or CBI, combines the melodic characteristics of the [antecedent function](ch-055-theme-functions.md#antecedent) with the harmonic characteristics of the [presentation](ch-055-theme-functions.md#presentation) function. Like an antecedent, it presents a basic idea followed by a contrasting one. But like a presentation, the compound basic idea simply prolongs tonic, without ending in a cadence. 
@@ -73,6 +77,7 @@ In this example, from Beethoven's Violin Sonata, Op. 30, the melodic structure o
 The concluding phrase is a typical continuation expressed through fragmentation, melodic sequence, and increased harmonic rhythm.
 
 
+(topic-049-5)=
 ## Hybrid 4
 
 Hybrid 4 resembles the period, with the exception that the first phrase is comprised of a "compound basic idea" rather than an antecedent. Following the [CBI](ch-049-hybrid-themes.md#the-compound-basic-idea), the concluding phrase expresses the function of a consequent, typically altering the return of the contrasting idea so that the theme ends with a strong cadence.
@@ -87,3 +92,10 @@ Hybrid 4 resembles the period, with the exception that the first phrase is compr
 <iframe src="https://embed.spotify.com/?uri=spotify%3Atrack%3A5AevVo3SRuHLJIZpz0WT6N" width="300" height="80" frameborder="0" allowtransparency="true"></iframe>
 
 The cello's presentation of the initiating phrase contains two distinct melodic ideas. But this phrase's conclusion, on the C4 in m. 4, is not sufficient to create cadential closure. When the remaining strings enter in m. 5, they work through the same basic and contrasting ideas, but are able to create a I:PAC to close the consequent phrase.
+
+(check-049)=
+## Before you move on
+
+Which features of a sentence and a period coexist in a hybrid theme?
+
+Next · [Compound period](ch-050-compound-period.md)

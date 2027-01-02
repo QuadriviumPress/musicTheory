@@ -4,6 +4,8 @@ title: "Performing a harmonic analysis"
 
 # Performing a harmonic analysis
 
+[Before you move on](#check-040)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -41,3 +43,10 @@ Following is an excerpt from the opening of Haydn's Piano Sonata in C Major, Hob
 [![A line extends the tonic label through the opening measures before the final subdominant, dominant and tonic progression.](../assets/graphics/harmony/XVI-21-prolongation.png)](../assets/graphics/harmony/XVI-21-prolongation.png)
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:6k7Sa5GrujYsn7Ul85gjWQ" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br/>
+
+(check-040)=
+## Before you move on
+
+What evidence would make you revise a Roman numeral in your analysis?
+
+Next · [Classical cadence types](ch-041-cadence-types.md)

@@ -4,6 +4,8 @@ title: "Sonata form – exposition types"
 
 # Sonata form – exposition types
 
+[The two-part exposition](#topic-059-1) · [The continuous exposition](#topic-059-2) · [Before you move on](#check-059)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -14,6 +16,7 @@ The exposition module of a sonata movement comes at or near the beginning of a s
 
 There are two main types of sonata expositions: the *two-part* exposition and the *continuous* exposition.
 
+(topic-059-1)=
 ## The two-part exposition
 
 The two-part exposition is divided into two parts: the first part ends with the arrival of the *medial caesura* (MC, the major cadence, often accompanied by a musical pause, in the middle of the exposition), and the second part follows the MC and ends with the *essential expositional closure* (EEC, the major PAC in the secondary key) and any postcadential/closing material that follows it.
@@ -63,6 +66,7 @@ The two MCs tend to adhere to one of the following patterns (the first being by 
 * V:HC followed by V:HC
 
 
+(topic-059-2)=
 ## The continuous exposition
 
 Unlike a two-part exposition, a continuous exposition has no MC followed by a secondary (S) theme. Instead, the transition (TR) module gives way to a "spinning out" of a series of related, fragmented melodic units. This succession of small, "spinning out" modules is called *Fortspinnung* (Ger., "spinning out"). These fragments are often, but not necessarily, taken from the primary (P) theme. *Fortspinnung* is often associated with TR in general, but in a continuous exposition, the process gets out of control and fails to produce a satisfactory MC. Instead, the motives continue to "spin out" and maintain a high level of energy right up to the EEC. 
@@ -79,3 +83,10 @@ We can abbreviate it:
 > **P TR=>FS / C**
 
 A continuous exposition may present no cadences that could be "candidates" for an MC, it may suggest the possibility of an upcoming MC that is evaded, or it may present an MC that fails to produce a satisfactory S theme (and thus is not really an MC). In each case, an EEC is achieved without first arriving at an MC and an S theme.
+
+(check-059)=
+## Before you move on
+
+What evidence would distinguish a continuous exposition from a two-part one?
+
+Next · [Sonata form – expositional modules and cadences](ch-060-sonata-theory-modules.md)

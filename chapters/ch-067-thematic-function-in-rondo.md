@@ -4,6 +4,8 @@ title: "Thematic Function in Rondo Form"
 
 # Thematic Function in Rondo Form
 
+[Interior Theme](#topic-067-1) · [Second-Theme Complex](#topic-067-2) · [Before you move on](#check-067)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -20,6 +22,7 @@ If the refrain is a rounded binary, it is common for it to be abridged when retu
 
 We distinguish between two types of episodic material: (1) interior themes, and (2) second-theme complexes. Because of the greater complexity, these two types of refrain are explored in more detail below.
 
+(topic-067-1)=
 ## Interior Theme
 
 Interior themes are the simplest type of episode. Thematically and tonally, they resemble a Minuet's Trio.
@@ -33,6 +36,7 @@ Interior themes are the simplest type of episode. Thematically and tonally, they
 1. Following a contrasting middle section, the recapitulation may not return. Thus, such an episode might be structured as AAB followed by a retransition.
 2. The recapitulation may return but not lead to a PAC, instead merging into a retransition section.
 
+(topic-067-2)=
 ## Second-Theme Complex
 
 
@@ -54,3 +58,10 @@ Cadential structure is *absolutely necessary* to determining a theme's function.
 2. TR function is given to phrases that modulate. When TR doesn't merge with S, it usually ends with a HC in the subordinate key.
 3. CL function follows a PAC in the subordinate key.
 4. RT usually contains a I:HC, optionally followed by "standing on the dominant."
+
+(check-067)=
+## Before you move on
+
+How does a refrain establish its function when it returns?
+
+Next · [Five-Part Rondo Form](ch-068-five-part-rondo.md)

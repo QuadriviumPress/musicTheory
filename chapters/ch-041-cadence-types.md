@@ -4,6 +4,8 @@ title: "Classical cadence types"
 
 # Classical cadence types
 
+[Authentic and half cadences](#topic-041-1) · [Simple, compound, and double cadences](#topic-041-2) · [Voice-leading in strict keyboard style](#topic-041-3) · [Before you move on](#check-041)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Compare two phrase endings. Check the final bass, soprano and harmony before nam
 
 A *cadence* is a point of arrival that punctuates the end of a musical unit, such as a phrase, theme, large formal section, or movement. A cadence is at once a harmonic, melodic, rhythmic, and formal event, but cadences tend to be grouped according to different ways in which harmony and melody articulate that point of arrival.
 
+(topic-041-1)=
 ## Authentic and half cadences
 
 These unit-ending points of arrival are first grouped into *authentic cadences* and *half cadences*. An authentic cadence occurs when a formal unit ends with the progression **D5–T1** (**V<sup>(7)</sup>–I**, *sol* to *do* in the bass voice). If the melody accompanying this harmonic progression arrives on *do*, it is called a *perfect authentic cadence*; it the melody ends on *mi* or *me* (or more rarely *sol*), it is called an *imperfect authentic cadence*.
@@ -21,6 +24,7 @@ Phrases that end on **V** without progressing to **I** are called *half cadences
 Differentiating between *perfect authentic cadences* (PAC), *imperfect authentic cadences* (IAC), and *half cadences* (HC) by ear and with a score is essential both to formal analysis and model composition.
 
 
+(topic-041-2)=
 ## Simple, compound, and double cadences
 
 Writers of Italian keyboard treatises like [Furno][Furno] and [Fenaroli][Fenaroli] (and, more recently, American historical theorists like [Robert O. Gjerdingen][Gjerdingen]) differentiate cadences according to the voice-leading found over the dominant harmony. These distinctions do not replace the above PAC/IAC/HC distinctions; rather they add another level of detail that is particularly helpful in model composition. These voice-leading distinctions provide three more cadence categories to complement PAC, IAC, and HC: the *simple cadence*, the *compound cadence*, and the *double cadence*.
@@ -49,6 +53,7 @@ A *double cadence* is a four-stage pattern over the cadential dominant used almo
 
 ![Double cadence.][Double]
 
+(topic-041-3)=
 ## Voice-leading in strict keyboard style
 
 In strict melodic keyboard style, always end an idealized phrase with a perfect authentic cadence (PAC). Approach the melody's final *do* by step whenever possible, from *re* or *ti*, preferably from *re*. When using compound or double cadences, use the orientation of upper voices shown in the above figures (transposed to the appropriate key, of course).
@@ -70,3 +75,10 @@ In either case, pay special attention to the cadential six-four version of the c
 [Cadential64-full]: ../assets/graphics/cadences/Cadential64-full.png
 [Cadential64-seventh]: ../assets/graphics/cadences/Cadential64-7th.png
 [Double]: ../assets/graphics/cadences/Double.png
+
+(check-041)=
+## Before you move on
+
+How do the final bass and soprano notes help distinguish two cadence types?
+
+Next · [Chromatically altered subdominant chords](ch-042-altered-subdominants.md)

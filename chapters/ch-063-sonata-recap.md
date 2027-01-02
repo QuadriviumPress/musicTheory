@@ -4,6 +4,8 @@ title: "Sonata form – the recapitulation"
 
 # Sonata form – the recapitulation
 
+[Thematic cycle](#topic-063-1) · [Recomposition](#topic-063-3) · [Hermeneutics](#topic-063-4) · [Before you move on](#check-063)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -14,6 +16,7 @@ The _recapitulation_ is the goal of the sonata, coming after the _exposition_ an
 
 In light of the importance of this relationship, an analysis of a recapitulation should always take place in light of the exposition.
 
+(topic-063-1)=
 ## Thematic cycle
 
 The recapitulation typically follows the same pattern of modules set forth in the exposition: { P TR ’ S / C } for a two-part exposition, { P TR ⇒ FS / C } for a continuous exposition (the apostrophe stands for the MC, the slash stands for the EEC/ESC).
@@ -22,6 +25,7 @@ The recapitulation typically follows the same pattern of modules set forth in th
 
 The harmonic goal of the recapitulation (and the sonata movement as a whole) is the _essential sonata closure (ESC)_. The ESC will always be a I:PAC, and will typically occur at the same thematic point in the recapitulation as the EEC in the exposition. It is often the exact same music as in the exposition, but transposed from the secondary key to the home key.
 
+(topic-063-3)=
 ## Recomposition
 
 The simplest exposition–recapitulation relationship occurs in a sonata with a I:HC MC in the exposition followed immediately by S in the dominant. In such a sonata, the composer can simply repeat P–TR verbatim in the recapitulation, and then repeat S–C verbatim, but transposed down a fifth. In such a sonata, there is no recomposition. Every bar in the recapitulation directly corresponds to a bar in the exposition, at pitch or transposed by fifth.
@@ -40,6 +44,7 @@ The point in the recapitulation at which alterations give way to renewed corresp
 
 Typically there are no alterations *post-crux*, but when there are, they should not be overlooked in an analysis.
 
+(topic-063-4)=
 ## Hermeneutics
 
 A sonata analysis only _begins_ with the finding and labeling of these modules, keys, and events. Once you have successfully analyzed the sonata structure, move into interpretation (the scholarly term for the study of musical or textual interpretation is _hermeneutics_). Sonata hermeneutics begins with interpretive questions like:
@@ -51,3 +56,10 @@ A sonata analysis only _begins_ with the finding and labeling of these modules, 
 * How do the unique elements of the piece in question relate to other pieces in its historical context?
 
 When writing, presenting, or discussing a sonata analysis, don't simply catalog structure. Begin with questions like these, and provide structural details only in service of explaining your answers to those questions (and others that are raised by your engagement with the piece).
+
+(check-063)=
+## Before you move on
+
+Which passage changes key in the recapitulation, and what does that accomplish?
+
+Next · [Sonata Form – the development](ch-064-sonata-development.md)

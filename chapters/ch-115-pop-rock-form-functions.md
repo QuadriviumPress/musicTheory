@@ -4,12 +4,15 @@ title: "Form in pop/rock music – Formal functions"
 
 # Form in pop/rock music – Formal functions
 
+[Functions for Primary Modules](#topic-115-1) · [Functions for Auxiliary Modules](#topic-115-3) · [Functions for Standout Passages Within Modules](#topic-115-4) · [Before you move on](#check-115)
+
 ```{tip} As you read
 :class: qp-chapter
 
 Explain what a section does for the section that follows it. Does it build expectation or provide arrival?
 ```
 
+(topic-115-1)=
 ## Functions for Primary Modules
 
 ### Strophe (A)
@@ -91,6 +94,7 @@ A short module that follows a chorus and serves only to close the cycle (not to 
 
 The second cycle of "Livin' on a Prayer" (audio above) ends with a brief, two-bar postchorus at 2:54.
 
+(topic-115-3)=
 ## Functions for Auxiliary Modules
 
 ### Introduction & mid-song introduction (I)
@@ -128,6 +132,7 @@ Spotify URI: [spotify:track:1C2QJNTmsTxCDBuIgai8QV](spotify:track:1C2QJNTmsTxCDB
 
 Closing rhetoric involves common patterns and techniques that signal that the end of the song is likely coming soon. Typical patterns and techniques include immediate repetition of a core module (except for the first core module) or part of a core module, thinning out of the texture, late-song intensification, fadeout, and bringing a previously harmonically open module to a point of harmonic closure. Closing rhetoric is typically found in outros, codas, and the last core module of a song (A or C).
 
+(topic-115-4)=
 ## Functions for Standout Passages Within Modules
 
 ### Refrain
@@ -150,3 +155,10 @@ Spotify URI: [spotify:track:2wd52lU3agY0P3x2hxPYhm](spotify:track:2wd52lU3agY0P3
 "Come On Eileen" (audio above) contains a one-phrase climb at the end of its verses and bridge ("Tu-ra-lu-ra...").
 
 [*Back to pop/rock form overview.*](ch-112-pop-rock-form.md)
+
+(check-115)=
+## Before you move on
+
+Which change in texture or register helps signal a new formal function?
+
+Next · [Form in pop/rock music – Analytical notation](ch-116-pop-rock-form-notation.md)

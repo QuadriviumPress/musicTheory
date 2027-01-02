@@ -4,6 +4,8 @@ title: "Sonata form – expositional modules and cadences"
 
 # Sonata form – expositional modules and cadences
 
+[Cadences](#topic-060-1) · [Primary theme (P)](#topic-060-6) · [Retransition (RT)](#topic-060-10) · [Before you move on](#check-060)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Label each module by its task. Which cadence gives the strongest evidence for th
 
 Following are definitions for important modules and cadences found in sonata-form expositions.
 
+(topic-060-1)=
 ## Cadences
 
 ## Medial caesura (MC)
@@ -58,6 +61,7 @@ Like the EEC, it is the "first satisfactory PAC [within S] that goes on to diffe
 
 ## Modules
 
+(topic-060-6)=
 ## Primary theme (P)
 
 The P theme has several functions: establish the home key (with or without a cadence), present the main melodic material that begins the thematic cycle, and begin the motion toward the MC and the EEC.
@@ -106,6 +110,14 @@ The C module will always be in the secondary key. It is post-cadential, and the 
 
 The C module's melodic material can be P-based, TR-based, wholly new, or a string of *codettas* (short phrase-length units containing flourishes and other stock gestures that each end with a repeat of the PAC in the secondary key).
 
+(topic-060-10)=
 ## Retransition (RT)
 
 A retransition is like a *turnaround* in pop/rock or blues music. It is a dominant chord or arrival in the home key that prepares the return to the home key at the beginning of the repeat of the exposition. The difference between an RT and a turnaround is that an RT follows a modulation. When the RT follows a secondary key of V, it turns I in the key of V into V into the key of I by repetition, melodic figuration, or the adding of a chordal seventh.
+
+(check-060)=
+## Before you move on
+
+Which cadence helps you locate the beginning of the secondary theme?
+
+Next · [Sonata form – structural points of arrival](ch-061-sonata-structural-points-of-arrival.md)

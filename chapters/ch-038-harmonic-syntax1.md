@@ -4,6 +4,8 @@ title: "Harmonic syntax - the idealized phrase"
 
 # Harmonic syntax - the idealized phrase
 
+[The idealized phrase](#topic-038-1) · [Before you move on](#check-038)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -23,6 +25,7 @@ That does not rule out T progressing to D, D progressing to S, etc. But it does 
 Higher-level musical structures also impact the norms according to which these harmonic functions progress. For now, we will consider one higher-level structure that influences chord-progression tendencies — the phrase — and we will limit our study to isolated, complete, self-sufficient phrases. This is an idealized, oversimplified setting — like strict voice-leading — that is useful for learning the basics. Some such phrases even exist in real music! But most of the time there are a number of competing factors that influence the chord-progression strategies employed by a composer at any given moment. However, the idealized phrase is a helpful starting point. Future study will explore how classical composers employ harmonic progressions in larger musical works that combine multiple phrases (which are not self-sufficient) into larger themes and movements.
 
 
+(topic-038-1)=
 ## The idealized phrase
 
 The *idealized phrase* (also called the *phrase model*) is a single musical phrase that progresses through an entire cycle of harmonic functions, beginning and ending on tonic. (Strict voice-leading exercises are such phrases.) These phrases begin with a point of stability (tonic), move away from that stable point, and then eventually lead to a point of high tension and resolution (an *authentic cadence*). This pattern of stability–instability–stability, or rest–motion–rest, with a single goal at the end, should be familiar both from species counterpoint and from strict keyboard-style voice-leading. (This pattern also governs large-scale formal structures in classical music.)
@@ -68,3 +71,10 @@ The following excerpt is from Mozart's Piano Sonata in A Major, K. 331, I., mm. 
 Not all classical phrases as neatly fit the general trends outlined in this resource. As discussed in [Style and tendency](ch-028-tendency.md), the principles of harmonic syntax are both reliable and bendable/breakable, and it is often the music that bends/breaks the "rules" in interesting ways that we care about the most. So in your own analyses, keep these principles in mind as *general* principles, and simultaneously look for where composers meet these expectations as well as where they break them. 
 
 For more details on the triggering and prolonging of harmonic functions in a classical phrase, see [Harmonic syntax – prolongation](ch-039-harmonic-syntax2.md).
+
+(check-038)=
+## Before you move on
+
+Mark the beginning, middle, and ending functions of a phrase.
+
+Next · [Harmonic syntax - prolongation](ch-039-harmonic-syntax2.md)

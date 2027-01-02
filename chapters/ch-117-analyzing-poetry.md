@@ -4,6 +4,8 @@ title: "Analyzing poetry"
 
 # Analyzing poetry
 
+[What is poetry?](#topic-117-1) · [How can we analyze poetry?](#topic-117-2) · [Before you move on](#check-117)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Mark stressed syllables and line endings. Do the rhyme scheme and stress pattern
 
 *This resource created by Jonathan Sircy, Department of English, Charleston Southern University.*
 
+(topic-117-1)=
 ## What is poetry?
 
 We can distinguish *poetry* from *prose* by its
@@ -22,6 +25,7 @@ We can distinguish *poetry* from *prose* by its
  
 Poetry favors the concrete and particular over the vague and abstract. Poetic language isn’t disconnected from normal communication. Rather, it conveys ideas and emotions with greater precision than everyday language.
 
+(topic-117-2)=
 ## How can we analyze poetry?
 
 There are several ways to skin the poetic cat. What follows are four large categories with accompanying questions that can help us systematically interpret a poem. Not only are these categories not mutually exclusive, they are often complementary.
@@ -56,3 +60,10 @@ Poems aren’t just in conversation with history. They’re in conversation with
 Every poem interprets life and thus, explicitly or implicitly, provides us with a view of the world. Defenders of poetry have long maintained that poetry is uniquely able to delight AND instruct; in fact, it often instructs BY delighting. That means every literary work presents actions/beliefs for us to applaud or denounce. This is often the most difficult thing to interpret about a particular work of art, and we must keep in mind that a work may present objectionable actions or beliefs in order to criticize them.
 
 **Chief question: What actions or beliefs does the poem support?**
+
+(check-117)=
+## Before you move on
+
+Where do the natural stresses of the words agree with the musical accents?
+
+Next · [Using Trinket](ch-118-trinket.md)

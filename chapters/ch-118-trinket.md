@@ -4,6 +4,8 @@ title: "Using Trinket"
 
 # Using Trinket
 
+[Notation guide](#topic-118-1) · [Before you move on](#check-118)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -15,6 +17,7 @@ Change one input in a small example. Predict the result before running it and co
 
 [Trinket](http://trinket.io) is a new tool for interactive music notation on the web. It can be added to any website that supports iFrames, and there are several music trinkets embedded in Open Music Theory (with more on the way as the textbook grows).
 
+(topic-118-1)=
 ## Notation guide
 
 Music notation is created by entering text into a box at the bottom of the trinket. Trinkets offer a limited set of musical features, in order to keep things simple. The text required for these features is provided below. Most of these features are included in the example trinket at the bottom of this page.
@@ -70,3 +73,10 @@ When using lyrics, simple type lyrics (or analytical notation) into the lyric bo
 Here is an example that uses many of the features listed above. (International readers, please forgive the movable-do!)
 
 <iframe src="https://trinket.io/embed/music/91c673df7c" width="100%" height="260" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
+
+(check-118)=
+## Before you move on
+
+How would you check that a shared notation exercise displays as intended?
+
+Next · [Melodic dictation demo](ch-119-melodic-dictation-demo.md)

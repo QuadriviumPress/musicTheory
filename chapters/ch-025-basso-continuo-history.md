@@ -4,6 +4,8 @@ title: "A brief history of basso continuo keyboard-style voice-leading"
 
 # A brief history of basso continuo keyboard-style voice-leading
 
+[Before you move on](#check-025)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -25,3 +27,10 @@ As this technique grew, publishers began publishing thoroughbass reductions of l
 To this day, harpsichordists performing in Baroque ensembles will often put their left hand to the same "bass" line that the cellos play, and will improvise right-hand chords (with contrapuntally sound embellishment) according to the figures provided with the bass line.
 
 Though most music students are not Baroque keyboard specialists in training, thoroughbass, or *basso continuo*, can be a valuable tool in the study of harmony and voice-leading. In the study of harmony, a thoroughbass line can play a valuable role as a harmonic *reduction* of a complex texture, in order to example and understand better the harmonic skeleton underlying a passage. In aural dictation, transcription, and analysis, the bass line and the melody are often the most prominent (and most important) lines in a passage, and knowing how the inner voices tend to relate to the bass line and melody can aid in a number of listening and aural-analysis tasks. In voice-leading, the *basso continuo* texture affords a straightforward environment in which to make a gradual, staged progression through the intricacies of writing musical lines in a harmonic texture—and to do so without paying significant attention to harmony.
+
+(check-025)=
+## Before you move on
+
+What decisions did a continuo player make during a performance?
+
+Next · [Generating Roman numerals from a figured bass line](ch-026-rnfrom-fb.md)

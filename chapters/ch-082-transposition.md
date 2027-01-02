@@ -4,6 +4,8 @@ title: "Transposition"
 
 # Transposition
 
+[Before you move on](#check-082)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -27,3 +29,10 @@ Alternatively, to determine the transpositional relationship *between* two thing
 [![Subtracting corresponding pitch classes gives four in every column, confirming the same transposition throughout.](../assets/graphics/postTonal/t4Measurement.png)](../assets/graphics/postTonal/t4Measurement.png)
 
 This is how I arrived at the *T4* arrow label in the musical example above, by “subtracting” the pitch class integers of m. 1 from the pitch-class integers in m. 18.
+
+(check-082)=
+## Before you move on
+
+What stays invariant when you transpose a pitch-class set?
+
+Next · [Inversion](ch-083-inversion.md)

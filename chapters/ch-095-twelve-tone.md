@@ -4,6 +4,8 @@ title: "Analyzing 12-tone music"
 
 # Analyzing 12-tone music
 
+[Prime form](#topic-095-1) · [Interval progressions](#topic-095-2) · [Before you move on](#check-095)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -14,6 +16,7 @@ The *pitch* material of a strict 12-tone work is entirely (or nearly entirely) d
 
 12-tone rows that can be related to each other by transposition, inversion, and/or retrograde operations are considered to be forms of the same row. Unless a row has certain properties that allow it to map onto itself when transposed, inverted, or retrograded, there will be 48 forms of the row: *prime* (**P**), *inversion* (**I**), *retrograde* (**R**), and *retrograde inversion* (**RI**) forms, transposed to begin on each of the 12 pitch classes.
 
+(topic-095-1)=
 ## Prime form
 
 The prime form of the row is the main form to which all other forms are referenced. In some pieces, one form of the row will clearly dominate the texture. If that is not the case, choose the most salient row at the beginning of the work and label it **P**. If more than one row seem equally salient at the beginning, flip a coin. The decision of which to call "prime" is not always important, but the analysis of the piece depends on a single row form serving as a point of reference.
@@ -38,6 +41,7 @@ This label is not always the same as the inversion *operation* that produces it.
 
 The relationship of retrograde inversion (**RI**) and inversion (**I**) forms is the same as that between retrograde (**R**) and prime (**P**). Retrograde inversion forms reverse the pitch classes of inversion forms and are named for the *last* pitch class in the row form.
 
+(topic-095-2)=
 ## Interval progressions
 
 Once you have determined (or decided) which row is *prime*, analyze its interval content in *ordered pitch-class intervals*. This will help you determine if subsequent row forms are **P**, **I**, **R**, or **RI** (or if they do not belong to the same row family).
@@ -65,3 +69,10 @@ Take care in determining these first, and it will be easy to classify row forms 
 
 
 [atonal]: ch-094-atonal.md
+
+(check-095)=
+## Before you move on
+
+How would you test a possible row boundary against the next statement?
+
+Next · [Glossary of atonal musical terms](ch-096-atonal-glossary.md)

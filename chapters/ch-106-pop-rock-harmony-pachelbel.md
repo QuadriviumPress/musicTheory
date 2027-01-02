@@ -4,6 +4,8 @@ title: "The Pachelbel progression"
 
 # The Pachelbel progression
 
+[Before you move on](#check-106)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -29,3 +31,10 @@ Here are a few of the numerous examples mentioned by Paravonian that feature the
 <iframe src="https://embed.spotify.com/?uri=spotify:track:0NJC0FDCODpPUntRTTQq97" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br>
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:27IRo2rYeizhRMDaNVplNM" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br>
+
+(check-106)=
+## Before you move on
+
+Which part of the bass pattern lets you anticipate the next harmony?
+
+Next · [Harmonic functions in minor](ch-107-pop-rock-harmony-minor.md)

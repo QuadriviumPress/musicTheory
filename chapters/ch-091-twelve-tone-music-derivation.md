@@ -4,6 +4,8 @@ title: "Twelve-Tone Music — Derived Rows"
 
 # Twelve-Tone Music — Derived Rows
 
+[Before you move on](#check-091)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -17,3 +19,10 @@ An example is offered below. This row (from Webern's String Quartet, Op. 28) has
 [![Brackets partition the row into six semitone pairs and three chromatic four-note groups.](../assets/graphics/postTonal/derivedRow.png)](../assets/graphics/postTonal/derivedRow.png)
 
 From a compositional and listener-oriented perspective, derived rows are very suggestive. Because the set-class content of a row doesn't change when it's transposed, inverted, etc., these set classes will circulate constantly throughout a piece, even if different row forms are used. Therefore, a derived row guarantees the regular recurrence of a very small selection of set class—thus ensuring a particular type of unity throughout a piece.
+
+(check-091)=
+## Before you move on
+
+How can a short segment generate a larger row?
+
+Next · [Twelve-Tone Music — Invariance](ch-092-twelve-tone-music-invariance.md)

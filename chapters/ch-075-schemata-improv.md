@@ -4,6 +4,8 @@ title: "Improvising a sentence with galant schemata"
 
 # Improvising a sentence with galant schemata
 
+[Putting it together](#topic-075-1) · [Presentation – Fast Prinner – Cadence](#topic-075-4) · [Sentential schema chains](#topic-075-7) · [Before you move on](#check-075)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -38,6 +40,7 @@ Following is a video that goes into more detail about tricky situations and spec
 <iframe src="https://player.vimeo.com/video/109188050" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe><br/>
 <a href="http://vimeo.com/109188050">Improvising a presentation phrase</a> on <a href="https://vimeo.com">Vimeo</a>.
 
+(topic-075-1)=
 ## Putting it together
 
 The simplest way to build an entire sentence is to begin with one of the four-stage presentation schemata above, and then follow it with either a 5-stage Prinner (which ends on an IAC) or some kind of continuation–cadence combination. Following are a few examples. You can use these as skeletons upon which to base an improvisation, or you can embellish these interactive examples to try out composing a simple sentence. (See the [Using Trinket](ch-118-trinket.md) page for details.)
@@ -58,6 +61,7 @@ By compressing the last two bars into a single bar, we can convert this into a P
 
 <iframe src="https://trinket.io/embed/music/bcc2fe55de" width="100%" height="300" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
 
+(topic-075-4)=
 ## Presentation – Fast Prinner – Cadence
 
 Instead of a Passo Indietro (half of a Prinner), we could use a full Prinner, but twice as fast. This allows the melody to move more in the latter half of the sentence, accomplishing the fragmentation and acceleration of melodic and harmonic rhythm that are common to continuation phrases.
@@ -91,9 +95,17 @@ To practice improvising using these schemata, you can play along with the mp3 au
 - [Sol–Fa–Mi – II chord on stage two](../assets/audio/schemata/sol-fa-miA.mp3)  
 - [Sol–Fa–Mi – VII chord on stage two](../assets/audio/schemata/sol-fa-miB.mp3)  
 
+(topic-075-7)=
 ## Sentential schema chains
 
 - [Jupiter – Passo Indietro – Compound HC](../assets/audio/schemata/Jup-PI-ComHC.mp3)  
 - [Jupiter – Passo Indietro – Compound PAC](../assets/audio/schemata/Jup-PI-ComPAC.mp3)  
 - [Meyer – 5-stage Prinner](../assets/audio/schemata/Meyer-PrinnerB.mp3)  
 - [Sol–Fa–Mi – Prinner (two bars) – Fa–Fi–Sol HC](../assets/audio/schemata/SFM-Prinner-FFSHC.mp3)
+
+(check-075)=
+## Before you move on
+
+Which schema would you choose to move from presentation to continuation?
+
+Next · [Pitch (class)](ch-076-pitch-class.md)

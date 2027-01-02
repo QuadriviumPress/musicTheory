@@ -4,6 +4,8 @@ title: "Composing in basso-continuo style"
 
 # Composing in basso-continuo style
 
+[Chord voicing](#topic-027-1) · [Before you move on](#check-027)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Compare two ways of spacing the upper voices. Which keeps the individual lines s
 
 *Basso continuo* (It. for "continuous bass" or "thoroughbass") is essentially a chordal version of first-species counterpoint. However, instead of composing a single line above a cantus firmus, one composes a succession of chords (performed in the right hand) above a bass line (performed in the left hand). *Basso continuo* writing, also referred to as *realizing a figured bass*, gives no consideration to melody, only to the use of proper chords and the smoothest voice-leading possible. Thus, *basso continuo* style is a simple place to begin engaging the "fundamental musical problems" that arise when more than two lines are combined. 
 
+(topic-027-1)=
 ## Chord voicing
 
 In strict keyboard-style writing, there are four voices: the bass line (which is usually a given in *basso continuo* style), and three *upper voices*: the *melody* or *soprano*, the *alto*, and the *tenor* (from highest to lowest). Since all three upper voices must be played by a single hand, they should never span more than an octave.
@@ -37,3 +40,10 @@ In some cases, these rules cannot be followed absolutely (such as when a functio
 - No parallel fifths or octaves between any pair of voices.  
 - No contrary fifths or octaves between outer voices.  
 - Do not approach an octave between the outer voices by similar motion unless the melody moves by step. (All other direct/hidden fifths and octaves are permissible.)
+
+(check-027)=
+## Before you move on
+
+Check how each voice moves between two adjacent chords.
+
+Next · [Style and tendency](ch-028-tendency.md)

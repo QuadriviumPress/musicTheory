@@ -4,6 +4,8 @@ title: "Set Class and Prime Form (1)"
 
 # Set Class and Prime Form (1)
 
+[Before you move on](#check-084)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -29,3 +31,10 @@ All pitch-class sets that are transpositionally and inversionally related belong
 The example below walks demonstrates using the motive from Bartók's "Subject and Reflection."
 
 [![Two orderings are reduced to start at zero and compared for compactness to select prime form.](../assets/graphics/postTonal/primeForm.png)](../assets/graphics/postTonal/primeForm.png)
+
+(check-084)=
+## Before you move on
+
+What makes two different pitch-class sets members of the same set class?
+
+Next · [Set Class and Prime Form (2)](ch-085-set-class-and-prime-form2.md)

@@ -4,6 +4,8 @@ title: "External Expansions"
 
 # External Expansions
 
+[Prefix](#topic-056-1) · [Suffix](#topic-056-2) · [Before you move on](#check-056)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Find material outside the core theme. Does it prepare the opening or extend the 
 
 A theme is often preceded or followed by material outside of its typical boundaries, but which is clearly dependent on the theme. This material is *external* to the theme itself— “before-the-beginning” or “after-the-end," as William Caplin as termed it.
 
+(topic-056-1)=
 ## Prefix
 
 An *prefix* is a passage—short or [long](ch-065-sonata-framing-modules.md#introduction)—that *precedes* a theme. Short prefixes lack distinct motivic material and/or harmonic progression. While connected to the theme that follows, when removed prefixes do not disturb the logic of the phrase itself. 
@@ -25,6 +28,7 @@ An *prefix* is a passage—short or [long](ch-065-sonata-framing-modules.md#intr
 
 Here, a one-measure, accompanimental prefix prepares the four-measure antecedent phrase that begins in m. 2. The prefix lacks both a characteristic melody and harmonic progression. 
 
+(topic-056-2)=
 ## Suffix
 
 A suffix prolongs the harmony that closed the theme. Suffixes are described, and given different names, according to what kind of cadence, PAC or HC, ends the theme to which they are attached.
@@ -54,3 +58,10 @@ When a *suffix* follows a half cadence, we refer to it as *standing on the domin
 <iframe src="https://embed.spotify.com/?uri=spotify:track:04zau0E0VspgiqNvTqCO7u" width="300" height="80" frameborder="0" allowtransparency="true"></iframe>
 
 This famous example begins with a one-measure [prefix](ch-056-external-expansions.md#prefix) followed a [compound sentence](ch-051-compound-sentence.md). The compound sentence ends with a half cadence in m. 16. (Notice the [augmented sixth chord](ch-042-altered-subdominants.md#augmented-sixth-chords) that precedes it.) The succeeding measures *stand on the dominant,* prolonging the cadence by emphasizing dominant harmony with scale degree 5 embellished melodically.
+
+(check-056)=
+## Before you move on
+
+What could you remove without changing the internal structure of the theme?
+
+Next · [Internal Expansions](ch-057-internal-expansions.md)

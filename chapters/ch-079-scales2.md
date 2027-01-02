@@ -4,6 +4,8 @@ title: "Collections and Scales"
 
 # Collections and Scales
 
+[Diatonic Collection (modes)](#topic-079-1) · [Whole Tone Collection](#topic-079-3) · [Other Collections and Scales](#topic-079-5) · [Before you move on](#check-079)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -14,6 +16,7 @@ Folk, pop, classical, and modern composers often organize pitch materials using 
 
 When characterizing many of these new musical resources, the word “collection” is often more appropriate than "scale." A *collection* is a group of notes — usually five or more. Imagine a collection as a source from which a composer can draw musical material — a kind of “soup” within which pitch-classes float freely. Collections by themselves do not imply a tonal center. But in a composition a composer may establish a tonal center by privileging one note of the collection, which we then call a *scale*. 
 
+(topic-079-1)=
 ## Diatonic Collection (modes)
 
 The *diatonic collection* is any transposition of the 7 white keys on the piano. Refer to these collections by the number of sharps and flats they contain: the “0-sharp” collection, the “1-sharp” collection, and so on. The “2-flat” collection, for example, contains the pitch classes {F, G, A, B-flat, C, D, E-flat}.
@@ -65,6 +68,7 @@ The black keys on the piano also form a pentatonic collection:
 <img src="../assets/graphics/postTonal/pentatonicBlack.png" alt="Black-key pentatonic scale on the treble staff." style="width:50%; margin:auto;" />
 
 
+(topic-079-3)=
 ## Whole Tone Collection
 
 This is a group of notes generated entirely by whole tones: {0,2,4,6,8,10}, for example.
@@ -83,6 +87,7 @@ The interval content of this collection is very homogeneous, and this intervalli
 
 Olivier Messiaen called such collections “modes of limited transposition." (The whole-tone scale is also a mode of limited transposition.) And as a result of the property, there are only three unique octatonic collections. We name these arbitrarily as OCT(0,1), OCT(1,2), and OCT(2,3). The numbers to the right of “OCT” are pitch classes within that scale. (E.g., the {0,1,3,4,6,7,9,10} collection I discussed above is OCT(1,2).) We can also call them C–C&#9839; octatonic, C&#9839;–D octatonic, and D–E&#9837; octatonic.
 
+(topic-079-5)=
 ## Other Collections and Scales
 
 There are many, many other collections and scales used by composers and musicians in the twentieth- and twenty-first centuries. Messiaen, for example, described five more [modes of limited transposition](http://en.wikipedia.org/wiki/Modes_of_limited_transposition), and there are other smaller collections that have the same property. [Acoustic scales](http://en.wikipedia.org/wiki/Acoustic_scale), formed from the first seven unique partials of the overtone series, are common in the music of Debussy, Bartok, and Crumb — occasionally as a representation of nature. Jazz musicians have an entire set of scales used for improvisation. Non-Western musics often have unique systems of scales and collections, such as the rāgas used in Indian classical music.
@@ -92,3 +97,10 @@ More generally, any large set of pitch classes that form the basis for a passage
 <hr/>
 
 *This resource was created by Brian Moseley and contains contributions from Meredith Cahill, Elise Campbell, and Kris Shaffer.*
+
+(check-079)=
+## Before you move on
+
+How does a collection differ from a particular ordering of its pitches?
+
+Next · [Symmetry and Centricity](ch-080-symmetry-and-centricity.md)

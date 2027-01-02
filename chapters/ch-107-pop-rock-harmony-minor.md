@@ -4,6 +4,8 @@ title: "Harmonic functions in minor"
 
 # Harmonic functions in minor
 
+[Before you move on](#check-107)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -21,3 +23,10 @@ For example, the common **S–D–T** progression in C major is **F–G–C**. I
 Songwriters like U2 (“One”) take advantage of this relationship in songs where the verse and chorus modules are in different keys. In both cases, the verse is in minor and is based on a chord progression that ends **bVI–bVII**, followed by a return to **I** at the beginning of the next phrase. In both cases, the chorus begins on **I** in the relative major, turning the **bVI–bVII** in the minor key into **IV–V** in the major key. This two-key approach with **VI–VII / IV–V** as “pivot” point has become increasingly common in recent years.
 
 <iframe class="spotify" src="https://embed.spotify.com/?uri=spotify:track:6mWBwQ20G3GdlXU7eEOWGR" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br/>
+
+(check-107)=
+## Before you move on
+
+How does the choice of seventh scale degree affect dominant function in minor?
+
+Next · [Pop/rock tonality that draws on diatonic modes](ch-108-pop-rock-harmony-everett-system2.md)

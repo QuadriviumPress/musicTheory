@@ -4,6 +4,8 @@ title: "The sentence"
 
 # The sentence
 
+[Presentation phrase (mm. 1–4)](#topic-047-1) · [Continuation phrase (mm. 5–10)](#topic-047-2) · [Phrase length](#topic-047-3) · [Before you move on](#check-047)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -14,6 +16,7 @@ The prototypical sentence is eight measures long and contains two four-measure p
 
 <img alt="A sentence begins with two statements of a basic idea without a cadence, then continues toward a cadence." src="../assets/graphics/ClassicalThemes/sentence.svg" onerror="this.src='../assets/graphics/ClassicalThemes/sentence.png'">
 
+(topic-047-1)=
 ## Presentation phrase (mm. 1–4)
 
 The presentation phrase begins the sentence and has two primary components, one melodic and the other harmonic. Melodically, it contains two repeated *basic ideas* (BI). Harmonically, it prolongs the tonic, by means of either a [subsidiary harmonic progression](ch-039-harmonic-syntax2.md#subsidiary-harmonic-progressions) or [contrapuntal chords](ch-039-harmonic-syntax2.md#contrapuntal-prolongation-passing-chord).
@@ -33,6 +36,7 @@ or
 
 Altogether, the two expressions of the basic idea and the tonic prolongation in this phrase exhibit [*presentation function*](ch-055-theme-functions.md#presentation). Hence, the name "presentation phrase."
 
+(topic-047-2)=
 ## Continuation phrase (mm. 5–10)
 
 Continuation phrases acquire momentum and lead to the cadence that ends the sentence. Three types of cadence typically end a sentence: PAC, IAC, or HC.
@@ -64,6 +68,14 @@ or
 
 And while mm. 5–8 employed fragments of the basic idea (the "characteristic" elements of the melody), mm. 8–10 *liquidates* those into elements unrelated to the basic idea (the "conventional" elements—scales and arpeggios, ending with a descending contour).
 
+(topic-047-3)=
 ## Phrase length
 
 Note the length of the phrases in this example: a four-bar presentation phrase is followed by a *six-bar* continuation phrase. The prototypical phrase is four measures, but this is commonly [expanded](ch-057-internal-expansions.md) or even compressed by composers. In the sentence, continuation phrases are more likely to undergo expansions or contractions than are presentation phrases.
+
+(check-047)=
+## Before you move on
+
+Where does repetition give way to continuation in a sentence?
+
+Next · [The period](ch-048-period.md)

@@ -4,6 +4,8 @@ title: "Minuet Form"
 
 # Minuet Form
 
+[Exposition](#topic-070-1) · [Recapitulation](#topic-070-3) · [Trio](#topic-070-4) · [Before you move on](#check-070)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -18,6 +20,7 @@ The first part in the two-part structure is the *first reprise*, and the second 
 
 Each section of the minuet's (or the trio's) small ternary form has its own formal function attached to it. The formal function exhibited in the A section is called *exposition* function; the B section *contrasting middle* function ; and the A' section *recapitulation* function.
 
+(topic-070-1)=
 ## Exposition
 
 At the least, the exposition module of the minuet typically contains a primary theme: tight-knit  (period, sentence, or hybrid), ending with a PAC, or occasionally a HC. It is common, however, for an exposition to have more complex structure, projecting not just primary theme, but secondary thematic function, transition, and closing. Not all of these functions are necessarily present. 
@@ -46,12 +49,21 @@ A contrasting middle section is significantly looser than the exposition. Though
 
 Contrasting middle passages end with a I:HC, creating a harmonic interruption. Commonly, the I:HC is followed by a post-cadential "[standing on the dominant][ch-056-external-expansions.md]."
 
+(topic-070-3)=
 ## Recapitulation
 
 The definitive characteristics of a minuet's *recapitulation* function are (1) the *return of the basic idea* from the A section at its beginning, (2) the *return of the home key* at its beginning, and (3) a final PAC in the home key.
 
 A recapitulation typically copies the thematic and phrase-structural features of the exposition, but altering the secondary theme so as to end in tonic. Commonly, the recapitulation [*expands* the exposition's closing phrase](ch-057-internal-expansions.md).
 
+(topic-070-4)=
 ## Trio
 
 Like the minuet, a trio is typically a rounded or simple binary form. It's primary job is to establish melodic and harmonic contrast. While contrasting tonally with the *main minuet* is a central feature of the Trio, Trio's often simply projection modal contrast. When the tonic stays the same, a major-key *main minuet* might be contrasted with a Trio marked *minore.* (The corresponding situation for a minor-key *main minuet* is a *maggiore* Trio.)
+
+(check-070)=
+## Before you move on
+
+Where do the written repeats fall in a minuet?
+
+Next · [Formal functions in the minuet](ch-071-minuet-form.md)

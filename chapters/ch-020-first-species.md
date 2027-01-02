@@ -4,7 +4,7 @@ title: "Composing a first-species counterpoint"
 
 # Composing a first-species counterpoint
 
-[Practice](#review-020-practice)
+[Practice](#review-020-practice) · [Before you move on](#check-020)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -81,3 +81,10 @@ Before composing a first-species exercise from scratch, try the following practi
 <iframe class="trinket" src="https://trinket.io/embed/music/585810f762" width="100%" height="300" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe><br/>
 
 [CF]: ch-019-cantus-firmus.md
+
+(check-020)=
+## Before you move on
+
+Check the approach to each perfect consonance in a first-species exercise.
+
+Next · [Composing a second-species counterpoint](ch-021-second-species.md)

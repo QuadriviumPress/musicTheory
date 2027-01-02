@@ -4,6 +4,8 @@ title: "Key signatures"
 
 # Key signatures
 
+[The circle of fifths](#topic-010-1) · [Before you move on](#check-010)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -22,6 +24,7 @@ Here is the same melody, with the key signature at the beginning of the staff to
 
 <a href="../assets/graphics/melodyWithKS.png"><img alt="A key signature after the clef replaces the repeated accidentals in the preceding melody." src="../assets/graphics/melodyWithKS.png"></a>
 
+(topic-010-1)=
 ## The circle of fifths
 
 The circle of fifths is an illustration that has been used in music theory pedagogy for hundreds of years. It conveniently summarizes the key signature needed for any key with up to seven flats or sharps. 
@@ -54,3 +57,10 @@ Below is a reference that shows how all of the key signatures should be written 
 <a href="../assets/graphics/flatsAlto.png"><img alt="The alto staff shows key signatures from one to seven flats, adding each new flat to the right." src="../assets/graphics/flatsAlto.png"></a>
 <a href="../assets/graphics/flatsTenor.png"><img alt="The tenor staff shows key signatures from one to seven flats, adding each new flat to the right." src="../assets/graphics/flatsTenor.png"></a>
 <a href="../assets/graphics/flatsBass.png"><img alt="The bass staff shows key signatures from one to seven flats, adding each new flat to the right." src="../assets/graphics/flatsBass.png"></a>
+
+(check-010)=
+## Before you move on
+
+How would you identify a major key from its last sharp?
+
+Next · [Intervals and dyads](ch-011-intervals.md)

@@ -4,12 +4,15 @@ title: "Galant schemata – summary"
 
 # Galant schemata – summary
 
+[Openings (presentations)](#topic-074-1) · [The Prinner](#topic-074-10) · [The Compound HC](#topic-074-19) · [Before you move on](#check-074)
+
 ```{tip} As you read
 :class: qp-chapter
 
 Compare two schemata by bass motion and scale degrees in the upper voice.
 ```
 
+(topic-074-1)=
 ## Openings (presentations)
 
 The following schemata tend to appear at the opening of themes, often as the framework for a presentation phrase in a [sentence](ch-047-sentence.md).
@@ -123,6 +126,7 @@ The melody of this schema is quite flexible. The bass/harmony are the more defin
 
 ## Continuing schemata
 
+(topic-074-10)=
 ## The Prinner
 
 | stage: | 1 | 2 | 3 | 4 |
@@ -250,6 +254,7 @@ This is a common approach to a half cadence, especially at the end of a sonata m
 | Roman numerals: | Cad. | V | I |
 | functions: | D | D | T |
 
+(topic-074-19)=
 ## The Compound HC
 
 | stage: | 1 | 2 |
@@ -264,3 +269,10 @@ This is a common approach to a half cadence, especially at the end of a sonata m
 (The Compound HC can be approached by any **S** chord, or even the end of the tonic prolongational zone.)
 
 There are, of course, more cadence patterns than these, but these are the most straightforward for framing an improvisation, or a simple model composition. See [Classical cadence types](ch-041-cadence-types.md) for more details about standard cadential patterns.
+
+(check-074)=
+## Before you move on
+
+Name two schemata that serve different functions and explain how you recognize them.
+
+Next · [Improvising a sentence with galant schemata](ch-075-schemata-improv.md)

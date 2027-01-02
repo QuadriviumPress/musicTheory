@@ -4,6 +4,8 @@ title: "Minor-pentatonic-based pop/rock tonality"
 
 # Minor-pentatonic-based pop/rock tonality
 
+[Before you move on](#check-111)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -23,3 +25,10 @@ Nirvana's "Smells Like Teen Spirit" exhibits the "rotated" version of this syste
 Related to this minor-pentatonic system is the usage of Phrygian mode in heavy metal and hard core. In many of these songs, power chords are applied to the same minor-pentatonic scale degrees, with the addition of **flat-II**. An example is Shelter's "The Message of the Bhagavat" (beginning at 0:14).
 
 <iframe class="spotify" src="https://embed.spotify.com/?uri=spotify:track:7otQ6jzuTljp0NurHHu57w" frameborder="0" allowtransparency="true"></iframe>
+
+(check-111)=
+## Before you move on
+
+Which scale degrees would you listen for to identify a minor pentatonic collection?
+
+Next · [Form in pop/rock music – Overview](ch-112-pop-rock-form.md)

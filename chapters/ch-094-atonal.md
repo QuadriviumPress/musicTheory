@@ -4,6 +4,8 @@ title: "Analyzing atonal music"
 
 # Analyzing atonal music
 
+[Intervals](#topic-094-1) · [The 12-pitch-class cycle — clock face](#topic-094-2) · [Common pitch-class collections](#topic-094-3) · [Before you move on](#check-094)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,10 +14,12 @@ Find a recurring interval or collection. Does its placement reinforce a phrase b
 
 Following are a few tips, terms, and common structures that will be helpful for analyzing early twentieth-century atonal music, such as that composed by members of the Second Viennese School (Schönberg, Berg, Webern).
 
+(topic-094-1)=
 ## Intervals
 
 Always use *chromatic intervals* rather than diatonic intervals when analyzing and comparing pitch materials. (See [Intervals and dyads][intervals] resource.)
 
+(topic-094-2)=
 ## The 12-pitch-class cycle — clock face
 
 Atonal composers often begin with highly organized set of pitch classes, and then deploy the pitch classes in a wide variety of registers. Thus, it is helpful to eliminate register as a factor in order to find which motives, chords, and fragments belong in the same category. To do so, take a clock face with the twelve pitch-classes (spelling does not matter)
@@ -28,6 +32,7 @@ and mark all the pitch classes involved in the fragment. For example, here is a 
 
 This will make it easy to find the interval patterns in a set of pitch classes, no matter how they are distributed in the various registers and instruments on the score.
 
+(topic-094-3)=
 ## Common pitch-class collections
 
 **Diatonic** – The usual major and *natural*-minor collections (white key collection and all of its transpositions).
@@ -141,3 +146,10 @@ Some atonal composers like to make use of sets that invert and/or transpose onto
 [melodyDown]: ../assets/graphics/postTonal/melodyDown.png
 [tetra]: ../assets/graphics/postTonal/clockFace-tetraChord.png
 [tetraInverted]: ../assets/graphics/postTonal/clockFace-tetraChordInverted.png
+
+(check-094)=
+## Before you move on
+
+What evidence supports your choice of a segment in an atonal passage?
+
+Next · [Analyzing 12-tone music](ch-095-twelve-tone.md)

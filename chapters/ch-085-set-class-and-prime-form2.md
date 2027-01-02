@@ -4,6 +4,8 @@ title: "Set Class and Prime Form (2)"
 
 # Set Class and Prime Form (2)
 
+[Interval Class Vector](#topic-085-1) · [Before you move on](#check-085)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -20,6 +22,14 @@ Most of these set-class lists are organized similarly. Set classes that have the
 
 Prime form for each set class is show in parenthesis. The "Forte Number" (3-1, 9-1, etc.), often adjacent to the prime form, was given to each set class by the famous music theorist [Allen Forte][4], who was one of the first to describe the set class list.
 
+(topic-085-1)=
 ## Interval Class Vector
 
 The interval class vector next to each set class's prime form is particularly valuable. Think of it as a numeric representation of the "intervallic flavor" of each set class. IC vectors have six places <_ _ _ _ _ _> that are placeholders for interval classes 1–6. If a set class has a single interval class 1, it will have the digit 1 in the interval class vectors first placeholder. The IC vector <001110>, for example describes a trichord with 1 interval class 3, 1 interval class 4, and 1 interval class 5; that is, the major or minor triad, set class (037)!
+
+(check-085)=
+## Before you move on
+
+How would you check your choice of prime form against the inverted set?
+
+Next · [Complements](ch-086-complements.md)

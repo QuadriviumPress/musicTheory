@@ -4,6 +4,8 @@ title: "Introduction to strict voice-leading"
 
 # Introduction to strict voice-leading
 
+[Before you move on](#check-018)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -37,3 +39,10 @@ These traits are based in human perception and cognition, but they are often in 
 Also, note Schenker's expression "lead the ear." Counterpoint is not a pencil-and-paper (or lecture-and-homework) study. Rather, the exercises are mini- (micro-? nano-?) compositions that must be *performed*—with voice and/or keyboard, often with a partner—so that the ear, the fingers, the throat, and ultimately the mind can internalize the sound, sight, and feel of good (and bad) musical lines, and good (and bad) combinations of musical lines.
 
 The specific method we will use is called *species counterpoint*—so called because the study progresses through stages, or species, where one or two new musical "problems" are introduced. This approach has existed in some form since the early seventeenth century. The specific method we will use is very close to that articulated by Johann Joseph Fux, in his *Gradus ad parnassum* (*Steps to Parnassus*, 1725). Master composers from the eighteenth to the twenty-first centuries have used this method, or some variation on it. While Fux proposed five species, moving from two-voice combinations up to six- and eight-voice combinations, we will focus on species one through four, in two voices only.
+
+(check-018)=
+## Before you move on
+
+Why does species counterpoint introduce rhythmic freedom in stages?
+
+Next · [Composing a cantus firmus](ch-019-cantus-firmus.md)

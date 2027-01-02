@@ -4,6 +4,8 @@ title: "Syncopation in pop/rock music"
 
 # Syncopation in pop/rock music
 
+[Straight syncopations](#topic-097-1) · [Fake triplets](#topic-097-3) · [Demo](#topic-097-4) · [Before you move on](#check-097)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Tap a steady beat while tracking attacks. Where does a sound continue across an 
 
 *Syncopation* occurs when a rhythmic pattern that typically occurs on strong beats or strong parts of the beat occurs instead on weak beats or weak parts of the beat. Most pop/rock songs have a mixture of syncopated and "straight" rhythms. The syncopated rhythms are usually easy to sing, since they often match speech better than straight rhythms. However, they are more difficult than straight rhythms to sight-sing, dictate, or transcribe. 
 
+(topic-097-1)=
 ## Straight syncopations
 
 In contemporary pop/rock music, syncopation typically involves taking a series of notes of equal durations, cutting the duration of the first note in half, and shifting the rest early by that half duration.
@@ -42,6 +45,7 @@ Lastly, determine how the syncopated pattern begins. Does the offbeat pattern si
 
 Once you have determined the level of syncopation, the duration of the shift, and whether or not the pattern begins with a truncated onbeat note, the rhythmic pattern should be easy to notate. If, however, you are still having difficulty, try using the lyric syllables and the stress patterns of the lyrics to help you keep track of the individual notes and which ones are on/offbeat. Writing lyrics down before notating the rhythm can be a big help.
 
+(topic-097-3)=
 ## Fake triplets
 
 Another common rhythmic pattern in pop/rock is to divide a beat (or two beats) into three almost-equal groups. For example, dividing a half note into two dotted-eighth notes and an eighth note (3+3+2). Since this pattern approximates a triplet while still maintaining the simple division of beats by 2, 4, 8, etc., we can call them *fake triplets*.
@@ -64,6 +68,7 @@ In the opening of "Electric Co." by U2, the guitar plays subdivisions (sixteenth
 
 <iframe class="spotify"  src="https://embed.spotify.com/?uri=spotify:track:7sSdgidO7APGUdad4Ssw0L" frameborder="0" allowtransparency="true"></iframe>
 
+(topic-097-4)=
 ## Demo
 
 The following video walks through the process of transcribing straight syncopations in the song "Shh" by Frou Frou.
@@ -74,3 +79,10 @@ The following video walks through the process of transcribing straight syncopati
 [quarterToEighth]: ../assets/graphics/syncopation/quarterToEighth.png
 [halfToQuarter]: ../assets/graphics/syncopation/halfToQuarter.png
 [eighthToSixteenth]: ../assets/graphics/syncopation/eighthToSixteenth.png
+
+(check-097)=
+## Before you move on
+
+Where does an accent contradict the expected metric emphasis?
+
+Next · [Harmony in pop/rock music](ch-098-pop-rock-harmony.md)

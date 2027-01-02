@@ -4,6 +4,8 @@ title: "The \"Puff\" progression"
 
 # The "Puff" progression
 
+[Before you move on](#check-101)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -17,3 +19,10 @@ The “puff” progression is named after “Puff, the Magic dragon” by Peter,
 <iframe src="https://embed.spotify.com/?uri=spotify:track:3hqsBLMAqJqrhr434Z7WlA" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br>
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:61Q9oJNd9hJQFhSDh6Qlap" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br>
+
+(check-101)=
+## Before you move on
+
+Which bass motion helps you recognize this progression?
+
+Next · [The blues progression](ch-102-pop-rock-harmony-blues.md)

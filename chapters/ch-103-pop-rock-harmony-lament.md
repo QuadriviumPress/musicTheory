@@ -4,6 +4,8 @@ title: "The lament progression"
 
 # The lament progression
 
+[Before you move on](#check-103)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -17,3 +19,10 @@ This progression need not be included in a cycle, but occasionally it does. It i
 The opening of the verse in Muse’s “Thoughts of a Dying Atheist” is a prominent example from recent pop/rock music (it is followed by a [circle-of-fifths progression](ch-104-pop-rock-harmony-fifths.md)).
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:7LB6xhGZ0jCbP3PfUDA7yw" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br>
+
+(check-103)=
+## Before you move on
+
+Trace the descending line that gives the lament pattern its name.
+
+Next · [Circle-of-fifths progression, minor mode](ch-104-pop-rock-harmony-fifths.md)

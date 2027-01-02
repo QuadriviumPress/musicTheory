@@ -4,6 +4,8 @@ title: "Melodic keyboard-style voice-leading"
 
 # Melodic keyboard-style voice-leading
 
+[Before you move on](#check-031)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -24,3 +26,10 @@ These melodic constraints may make following the *law of the shortest way* and c
 In general, if you follow the figures, double the correct chord tone, move the upper voices as little as possible and in contrary or oblique motion to the bass, and take special care when the melody makes the latter impossible, your voice leading will sound smooth and will be fairly easy to perform. Those are the goals of strict keyboard-style voice-leading.
 
 A number of specific situations come up frequently enough that they are worth tucking away as "stock patterns" to be pulled out when appropriate. See the [Keyboard-style voice-leading schemata](ch-032-kbvlschemata.md) resource.
+
+(check-031)=
+## Before you move on
+
+What makes the upper voice sound like a melody in its own right?
+
+Next · [Keyboard-style voice-leading schemata](ch-032-kbvlschemata.md)

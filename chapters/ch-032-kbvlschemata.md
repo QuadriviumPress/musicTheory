@@ -4,6 +4,8 @@ title: "Keyboard-style voice-leading schemata"
 
 # Keyboard-style voice-leading schemata
 
+[Voice exchange](#topic-032-1) · [Deceptive resolution](#topic-032-4) · [Leaving out the third](#topic-032-6) · [Before you move on](#check-032)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -13,6 +15,7 @@ Reduce a keyboard pattern to its outer voices. Which motions make the pattern re
 Following are a number of *schemata* for keyboard-style voice-leading. Some of these are patterns that are common enough to warrant special attention (and memorization). Others require non-default voice-leading or doublings. In any case, these are worth memorizing to assist both in composition/arranging and in recognition of standard patterns. (Some will also come in handy for chorale-style voice-leading.)
 
 
+(topic-032-1)=
 ## Voice exchange
 
 A *voice exchange* occurs when the melody and bass lines exchange pitches over the course of a simple contrapuntal prolongation. For example, in the progression **T1 D2 T3**, the bass begins on *do* and ends on *mi*. In a voice exchange, the melody would reverse this, starting on *mi* and ending on *do*. This common pattern can use a **V<sup>6/4</sup>**, **V<sup>4/3</sup>**, or a **VII<sup>6/3</sup>** chord for **D2**:
@@ -56,6 +59,7 @@ The standard champagne progression (above) uses a **I<sup>6</sup>** chord for **
 
 The champagne progression should only be used to prolong tonic function.
 
+(topic-032-4)=
 ## Deceptive resolution
 
 A *deceptive resolution* occurs When a **D5** (**V** or **V<sup>7</sup>**) chord does not progress, as expected, to **I**  to form an authentic cadence, but instead progresses to **VI**. In the deceptive resolution, it is important for *ti* to resolve to *do*—as it would in an authentic cadence—not *la*/*le*. This fulfills its role as a tendency tone, helps the "deception" to work, and avoids the dissonant augmented second *ti*–*le* in minor. This results in a non-standard doubling of VI (*do*, rather than the bass).
@@ -80,6 +84,7 @@ or leave out the fifth of the **V<sup>7</sup>** chord, and double the bass:
 
 The incomplete **V<sup>7</sup>** is preferable to the incomplete **I**, but voice-leading into the **V<sup>7</sup>** will usually dictate which option you choose.
 
+(topic-032-6)=
 ## Leaving out the third
 
 When an **S4** progresses into a **D5**, and both are *seventh chords*, it can be impossible to prepare and resolve the functional dissonances of both chords while fully voicing them.
@@ -104,3 +109,10 @@ Instead, leave *la*/*le* out of the **S4** chord and double the bass. This will 
 [T1dropFifth]: ../assets/graphics/harmony/T1dropFifth.png
 [VE63]: ../assets/graphics/harmony/VE63.png
 [VE64]: ../assets/graphics/harmony/VE64.png
+
+(check-032)=
+## Before you move on
+
+Which outer-voice pattern helps you recognize a familiar schema?
+
+Next · [Realizing a figured bass line in melodic keyboard style](ch-033-melodic-kb.md)

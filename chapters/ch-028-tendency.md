@@ -4,6 +4,8 @@ title: "Style and tendency"
 
 # Style and tendency
 
+[Before you move on](#check-028)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -23,3 +25,10 @@ That word *tendencies* is an important one. There are rarely absolutes in the mu
 Over time, as we familiarize ourselves with a musical style, the tendencies of the style become *expectations* in our mind, and composers can, in turn, compose with those listener expectations in mind. Though those tendencies are subjective, and to a large extent statistical, the shared stylistic knowledge and the shared psychological expectancy create a kind of quasi-objective language. That musical "language," like spoken/written languages, is both reliable and bendable/breakable. The meaningfulness of a piece of music is dependent on that reliability. But its specialness is dependent on the ability for the "rules" of that language to be bent, even broken.
 
 With this in mind, as we progress in our study of voice-leading, we will encounter more exceptions to the prescriptive rules, even in strict-style composition, and our hard-and-fast strictures will transition more and more into the language of tendency.
+
+(check-028)=
+## Before you move on
+
+Which expectation in a passage depends on its style?
+
+Next · [Tendency tones and functional harmonic dissonances](ch-029-tendency-tones-functional-dissonances.md)

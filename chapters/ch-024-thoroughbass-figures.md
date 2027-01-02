@@ -4,6 +4,8 @@ title: "Introduction to thoroughbass"
 
 # Introduction to thoroughbass
 
+[Figures](#topic-024-1) · [Chords of the fifth and chords of the sixth](#topic-024-3) · [Chromatic alteration](#topic-024-4) · [Before you move on](#check-024)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -31,6 +33,7 @@ Thoroughbass is a simple, and foundational, concept. Master it early, and subseq
 
 Note on figure placement: Thoroughbass figures can appear above or below the bass line. Both are common, but in this book, we generally place them *above* the bass line. This connects them to our habits of interval analysis during species counterpoint, keeps figures separate from other harmonic symbols we will place below the bass line, and make typesetting in notation software easier when both figures and other symbols are in play simultaneously.
 
+(topic-024-1)=
 ## Figures
 
 In general, a thoroughbass figure indicates the *simple intervals above the bass* for all pitch classes present in the chord. 
@@ -70,6 +73,7 @@ Other shortcuts generally follow two simple rules:
 
 Only seven figures are given above. If you see a figure you do not recognize, simply follow the intervals (using the two shortcut rules). Likewise, if analyzing a chord that is not a triad or seventh chord, simply label the *simple* intervals you see/hear above the bass, from top to bottom in descending order: 7/6/3 or 5/4, for example. In time, you will become familiar with a number of other harmonic possibilities, and their corresponding figures.
 
+(topic-024-3)=
 ## Chords of the fifth and chords of the sixth
 
 All chords can be categorized as either a *chord of the fifth* or a *chord of the sixth*. This distinction will be important for our study of voice-leading.
@@ -78,6 +82,7 @@ A *chord of the fifth* contains a fifth above the bass, but no sixth above the b
 
 A *chord of the sixth* contains a sixth above the bass.
 
+(topic-024-4)=
 ## Chromatic alteration
 
 If a note is chromatically altered (different than the key signature), the figure must be altered as well. Since bass notes are already present in the bass, a chromatic alteration in the bass will not make it into the figure. However, any other alteration in the upper voices (such as a raised leading tone in minor) must be reflected in the figure. To do so, simply put a sharp, flat, or natural to the left of the appropriate number. 
@@ -95,3 +100,10 @@ Keep in mind that some chords have abbreviated figures. For example, it is commo
 [full]: ../assets/graphics/harmony/figuresFull.png
 [abbrev]: ../assets/graphics/harmony/figuresAbbrev.png
 [chrom]: ../assets/graphics/harmony/figuresChrom.png
+
+(check-024)=
+## Before you move on
+
+What do the figures tell you about the notes above a bass?
+
+Next · [A brief history of basso continuo keyboard-style voice-leading](ch-025-basso-continuo-history.md)

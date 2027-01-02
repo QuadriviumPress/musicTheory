@@ -4,12 +4,15 @@ title: "Form in pop/rock music – Formal containers and module structures"
 
 # Form in pop/rock music – Formal containers and module structures
 
+[Formal Containers](#topic-114-1) · [Module structures](#topic-114-2) · [Before you move on](#check-114)
+
 ```{tip} As you read
 :class: qp-chapter
 
 Identify a repeated unit and count the phrases it contains. Which parts vary on repetition?
 ```
 
+(topic-114-1)=
 ## Formal Containers
 
 ### Phrase
@@ -75,6 +78,7 @@ Bon Jovi's "Livin' on a Prayer" (discussed in the [Pop/rock form overview](ch-11
 Note the use of a mid-song introduction between cycles, and the use of an instrumental chorus (guitar solo) to begin the third cycle, where we might also expect a bridge. The outro is chorus-based, simply a repetition of the chorus ― an example of chorusification.
 
 
+(topic-114-2)=
 ## Module structures
 
 ### Two-part (aa’)
@@ -108,3 +112,10 @@ In conventional lettering, an *srdc* module could employ an *aaba* structure (wi
 Carl Perkins's "Blue Suede Shoes" contains a clear *srdc* structure in its second strophe (0:19; find a recording and complete module analysis on the [Pop/rock form overview](ch-112-pop-rock-form.md)). It contains four four-bar phrases (following a [16-bar blues](ch-102-pop-rock-harmony-blues.md) structure). The first two phrases (statement–restatement) contain the same harmony (tonic prolongation), melodies which begin identically, and though the lyrics differ, the rhythmic and rhyme schemes are the same. The third phrase (departure) brings a new melody, new harmony (move to the subdominant), and the title lyrics (this is a refrain shared with other strophes in the song). The final phrase (conclusion) closes out the poetic unit and the blues harmonic progression.
 
 [*Back to pop/rock form overview.*](ch-112-pop-rock-form.md)
+
+(check-114)=
+## Before you move on
+
+How can several smaller modules form one larger section?
+
+Next · [Form in pop/rock music – Formal functions](ch-115-pop-rock-form-functions.md)

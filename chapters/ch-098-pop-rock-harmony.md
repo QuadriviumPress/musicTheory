@@ -4,6 +4,8 @@ title: "Harmony in pop/rock music"
 
 # Harmony in pop/rock music
 
+[Harmonic functions in minor](#topic-098-1) · [Schemata](#topic-098-2) · [Before you move on](#check-098)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -29,10 +31,12 @@ Following is a chart of bass scale degrees and the roots/Roman numerals most typ
 
 *Bass scale degrees and commonly associated harmonies in pop/rock music. Less common chords are enclosed in square brackets.*
 
+(topic-098-1)=
 ## Harmonic functions in minor
 
 Harmonic functions in minor keys of pop/rock songs, particularly in the last couple decades, tend to deviate from classical syntax in different ways than major-key songs. See the [Harmonic functions in minor](ch-107-pop-rock-harmony-minor.md) resource for more details about this.
 
+(topic-098-2)=
 ## Schemata
 
 There are a number of common stock chord progressions that recur in many pop/rock songs. Typically, these stock progressions, or schemata, will occur in cyclical patterns; that is, the same progression will repeat multiple times in a row. This is particularly common in choruses of verse-chorus songs, but also happens in verses, strophes, and bridges. This is helpful for identifying harmonies by ear, since in addition to listening for bass scale degrees and considering whether the harmonies are chords of the fifth (5/3 or 7) or chords of the sixth (typically 6/3 or 6/5), we can listen for common patterns that we’ve heard in other songs. Following are a number of common schemata for pop/rock harmonic progressions.
@@ -94,3 +98,10 @@ System 1: Pop/rock tonality that strongly resembles common-practice classical to
 [System 5: Minor-pentatonic-based pop/rock tonality.](ch-111-pop-rock-harmony-everett-system5.md)
 
 System 6: Chromatically inflected minor-pentatonic-based pop/rock tonality.
+
+(check-098)=
+## Before you move on
+
+Which feature of the bass line helps you hear the harmonic rhythm?
+
+Next · [The "50s doo-wop" progression](ch-099-pop-rock-harmony-doo-wop.md)

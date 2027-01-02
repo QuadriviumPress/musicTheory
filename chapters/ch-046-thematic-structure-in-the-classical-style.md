@@ -4,6 +4,8 @@ title: "Thematic Structure in the Classical Style"
 
 # Thematic Structure in the Classical Style
 
+[Before you move on](#check-046)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -15,3 +17,10 @@ Thematic structure in the classical style is incredibly diverse and interesting,
 Our descriptions of classical thematic structure are borrowed primarily from William Caplin, whose treatise [*Classical Form*](https://openlibrary.org/works/OL2689355W/Classical_form), borrows ideas from Arnold Schoenberg and Erwin Ratz. Caplin's explanations of the various types of theme found in the classical style is systematic and practical while allowing for flexible application. 
 
 Many music theorists have studied how themes are expanded and contracted. The two short resources here, on [external](ch-056-external-expansions.md) and [internal](ch-057-internal-expansions.md) expansions, borrow from William Rothstein's [*Phrase Rhythm in Tonal Music*](https://openlibrary.org/books/OL2059999M/Phrase_rhythm_in_tonal_music).
+
+(check-046)=
+## Before you move on
+
+Which repeating idea helps you hear the boundaries of a theme?
+
+Next · [The sentence](ch-047-sentence.md)

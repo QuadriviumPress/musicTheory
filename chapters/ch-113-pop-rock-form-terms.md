@@ -4,6 +4,8 @@ title: "Form in pop/rock music – Terminology and basic concepts"
 
 # Form in pop/rock music – Terminology and basic concepts
 
+[Poetic terminology](#topic-113-1) · [Lyric-invariant](#topic-113-3) · [Harmonic aspects of form](#topic-113-4) · [Before you move on](#check-113)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Distinguish a recurring refrain within a verse from a separate chorus.
 
 This document is a glossary of terms and concepts that we will use in our analysis of pop/rock music. Terms, concepts, definitions, and notational guidelines in this document are taken either from common convention; the published or unpublished work of Jason Summach, John Covach, Walter Everett, Mark Spicer, or Daniel Harrison; or some combination thereof.
 
+(topic-113-1)=
 ## Poetic terminology
 
 ### Foot
@@ -54,6 +57,7 @@ For more poetic structures and terms, see Vanier College's resource, [Poetry's S
 
 A module or phrase is lyric-variant if each time it appears it brings (mostly) different lyrics.
 
+(topic-113-3)=
 ## Lyric-invariant
 
 A module or phrase is lyric-invariant if each time it appears it brings (mostly) the same lyrics. Lyric invariance tends to come at points of formal closure (tail refrains at the ends of strophes, choruses at the end of a verse-chorus song’s formal cycle).
@@ -78,6 +82,7 @@ HTML link: [https://open.spotify.com/track/0J6mQxEZnlRt9ymzFntA6z](https://open.
 Spotify URI: [spotify:track:0J6mQxEZnlRt9ymzFntA6z](spotify:track:0J6mQxEZnlRt9ymzFntA6z)  
 
 
+(topic-113-4)=
 ## Harmonic aspects of form
 
 ### On-tonic
@@ -111,3 +116,10 @@ Spotify URI: [spotify:track:2XkuSbp5say8nZW8g6156Z](spotify:track:2XkuSbp5say8nZ
 
 
 [*Back to pop/rock form overview.*](ch-112-pop-rock-form.md)
+
+(check-113)=
+## Before you move on
+
+How would you distinguish a refrain from a chorus?
+
+Next · [Form in pop/rock music – Formal containers and module structures](ch-114-pop-rock-form-containers.md)

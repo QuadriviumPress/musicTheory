@@ -4,6 +4,8 @@ title: "Types of contrapuntal motion"
 
 # Types of contrapuntal motion
 
+[Before you move on](#check-014)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -37,3 +39,10 @@ or
 [contrary]: ../assets/graphics/intervals/contrary.png
 [oblique1]: ../assets/graphics/intervals/oblique1.png
 [oblique2]: ../assets/graphics/intervals/oblique2.png
+
+(check-014)=
+## Before you move on
+
+Draw two voices in contrary motion and then in oblique motion.
+
+Next · [Sight-singing tips](ch-015-sight-singing.md)

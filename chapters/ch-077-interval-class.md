@@ -4,6 +4,8 @@ title: "Interval (class)"
 
 # Interval (class)
 
+[Pitch interval](#topic-077-1) · [Ordered intervals](#topic-077-3) · [Summary](#topic-077-5) · [Before you move on](#check-077)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -12,6 +14,7 @@ Compare the two distances around a pitch-class circle. Which gives the interval 
 
 Because intervals are dependent upon the pitches that create them, the consonance and dissonance of intervals in tonal music is determined by tonality itself. Imagine the interval created by G and B-flat, a minor third. In the context of G minor, this is a consonant interval. Respelled as G and A-sharp, it creates a dissonant augmented second. From a tonal perspective, the two intervals are different even though they are the same in isolation.
 
+(topic-077-1)=
 ## Pitch interval
 
 When analyzing post-tonal music, we will often want to assert that similarity, especially when assuming the enharmonic equivalence of pitches. For us, the intervals G-B-flat and G-A-sharp *are* the same.
@@ -22,6 +25,7 @@ Pitch intervals are the distance between *pitches* as measured in half steps. Th
 
 Pitch-class intervals are the distance between *pitch classes* as measured in semitones. Returning to our G4-A-sharp5 interval, we are now interested just in the pitch classes G and A-sharp. To go from G to A-sharp in pitch-class terms, we just have to move up 3.
 
+(topic-077-3)=
 ## Ordered intervals
 
 These intervals can be calculated with respect to their *order* (G4 to A-sharp5 is not the same as A-sharp5 to G4) or without worrying about order (G4 to A-sharp5 is the same as A-sharp5 to G4).
@@ -54,6 +58,14 @@ The unordered pitch interval from G4 to A-sharp5 is 15.
 
 The unordered pitch-class interval from G to A-sharp is 3.
 
+(topic-077-5)=
 ## Summary
 
 Using various combinations of pitch interval, pitch-class interval, ordered, and unordered, we arrive at four different conceptions of interval. To wrap your mind around each of these and begin to understand their various analytical uses, think of them on a sliding scale of most concrete — the ordered pitch interval — to most abstract — the unordered pitch-class interval.
+
+(check-077)=
+## Before you move on
+
+Why do complementary intervals belong to the same interval class?
+
+Next · [Modulo Arithmetic](ch-078-mod12.md)

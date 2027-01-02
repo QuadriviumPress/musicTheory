@@ -4,6 +4,8 @@ title: "Analyzing a post-tonal piece from scratch"
 
 # Analyzing a post-tonal piece from scratch
 
+[Starting out](#topic-093-1) · [Get your hands dirty](#topic-093-2) · [Before you move on](#check-093)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -14,6 +16,7 @@ What makes post-tonal music so interesting is the uniqueness of each piece. As G
 
 However, there are some general principles that can guide our engagement with post-tonal works. Keeping these principles — really, *questions* — in mind early in the analytical process can help us relate what we are hearing to what we already know, and can help us figure out what tools and procedures to use as we dig deeper into the piece.
 
+(topic-093-1)=
 ## Starting out
 
 When engaging a post-tonal work for the first time, the following three questions can offer great help in knowing how to conduct an analysis of the work:
@@ -26,6 +29,7 @@ When engaging a post-tonal work for the first time, the following three question
 
 None of these questions will give a fool-proof answer. However, if we ask all three and they all point in the same direction, that's a good sign that we should begin our analysis there.
 
+(topic-093-2)=
 ## Get your hands dirty
 
 Once these preliminary questions point us in one or two directions, we can start trying some things out and seeing what works. Whether you are looking for rhythmic motives, pitch-class collections, twelve-tone rows, or trichord/tetrachord cells, keep the following questions in mind as you work:
@@ -45,3 +49,10 @@ Always keep in mind your experience of the piece: what stood out to you the most
 <hr/>
 
 *This resource written by Kris Shaffer.*
+
+(check-093)=
+## Before you move on
+
+What would you mark on a score before assigning set classes?
+
+Next · [Analyzing atonal music](ch-094-atonal.md)

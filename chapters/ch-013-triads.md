@@ -4,6 +4,8 @@ title: "Triads and seventh chords"
 
 # Triads and seventh chords
 
+[Identifying and labeling triads](#topic-013-1) · [Building a triad](#topic-013-3) · [Seventh chords](#topic-013-5) · [Before you move on](#check-013)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -22,6 +24,7 @@ To quickly determine whether a three-note chord is a triad, arrange the three no
 
 ![A triad (A, C, E) on the diatonic circle of thirds.][circleOfThirds-triad]
 
+(topic-013-1)=
 ## Identifying and labeling triads
 
 Triads are identified according to their *root* and *quality*.
@@ -91,6 +94,7 @@ Following are the qualities and scale-degrees belonging to each triad in every m
 -   VII: major – *te*, *re*, *fa*  
 -   vii°: diminished – *ti*, *re*, *fa*
 
+(topic-013-3)=
 ## Building a triad
 
 To build a triad on the staff, identify the root, quality, and bass note from the lead-sheet symbol. The root and quality will tell you what three pitch classes belong to the triad. For example, **C<sup>+</sup>** tells you the root is C, and the quality is augmented. Since the quality is augmented, there is a major third above the root (E) and an augmented fifth above the root (G-sharp). Since there is no bass note appended to the lead-sheet symbol, the bass note is the same as the root: C. Write a C on the staff (in any comfortable register), then write the other chord tones (E and G-sharp) *above* the C (see the Caug triad in the above figure).
@@ -103,6 +107,7 @@ When all the members of the triad are as close to the bass note as they can be, 
 
 Each triad quality has its own distinct sound, and to an extent that sound is preserved even when the chord is *inverted* (when the pitch classes are arranged so that a pitch class other than the root is in the lowest voice). As you practice identifying and writing triads, be sure to play the triads, both to check your analysis/writing and to develop the ability to identify chord qualities quickly by ear.
 
+(topic-013-5)=
 ## Seventh chords
 
 A four-note chord whose pitch classes can be arranged as thirds is called a *seventh chord*.
@@ -158,3 +163,10 @@ Note that major-seventh and dominant-seventh chords have the same Roman numeral 
 [triads]: ../assets/graphics/triadsSeventhChords/triads.png
 [triads-LS]: ../assets/graphics/triadsSeventhChords/triads-LS.png
 [circleOfThirds-seventhRTFS]: ../assets/graphics/triadsSeventhChords/circleOfThirds-seventhRTFS.svg
+
+(check-013)=
+## Before you move on
+
+Which interval changes when a major triad becomes minor on the same root?
+
+Next · [Types of contrapuntal motion](ch-014-motion-types.md)

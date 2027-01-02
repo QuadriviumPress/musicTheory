@@ -4,6 +4,8 @@ title: "The small binary"
 
 # The small binary
 
+[First part](#topic-053-1) · [Before you move on](#check-053)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -20,6 +22,7 @@ Small binaries have two parts, each of which is usually repeated. Unlike the ["r
 </figure> 
 
 
+(topic-053-1)=
 ## First part
 Typically constructed as tight-knit [period](ch-048-period.md), [sentence](ch-047-sentence.md), or [hybrid](ch-049-hybrid-themes.md), the *first part* ends with cadential articulation in the home key or a closely related one. Because a small binary is often smaller than that of the *small ternary,* it is not uncommon to find a I:HC at the close of the first part.
 
@@ -34,3 +37,10 @@ The *second part* of a small binary quite often begins like a contrasting middle
 </figure> 
 
 In this small binary, the *first part* is created by a simple period that modulates to and closes in the dominant key with a V:PAC. A *contrasting middle* follows, where we see a typical ["standing on the dominant"](ch-056-external-expansions.md#suffix) to support a prolongation of V7. Notice that the motivic material in the *contrasting middle* is quite similar to the motivic material we hear in the *first part.* This is typical of a small binary, whose *second part* does not contrast with the *first part* to such a high degree as in the *small ternary.* Following the *contrasting middle*, the final four measures of this example resemble a continuation: the melodic motive we hear in the *contrasting material* is fragmented and sequenced, and begins, with the pickup to the penultimate measure, a cadence.
+
+(check-053)=
+## Before you move on
+
+How do the ends of the two sections establish the tonal plan?
+
+Next · [Classical theme types](ch-054-classical-themes.md)

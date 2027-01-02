@@ -4,6 +4,8 @@ title: "Harmonic functions"
 
 # Harmonic functions
 
+[The three common-practice harmonic functions](#topic-037-1) · [Finding the function of a chord](#topic-037-2) · [Labeling chords](#topic-037-3) · [Before you move on](#check-037)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -26,6 +28,7 @@ Because [tendency is style-specific](ch-028-tendency.md), the same chord can hav
 
 Our initial exploration of harmonic functions will engage the general "common practice" that is shared by most eighteenth- and nineteenth-century Western composers. As we explore specific genres, composers, and works within that common practice, we will have opportunity to explore the more nuanced differences between composers, as well as to move beyond common-practice Western art music to include other styles, such as pop/rock.
 
+(topic-037-1)=
 ## The three common-practice harmonic functions
 
 In common-practice music, harmonies tend to cluster around three high-level categories of harmonic function. These categories are traditionally called *tonic* (**T**), *subdominant* (**S** — also called *predominant*, **P** or **PD**), and *dominant* (**D**). Each of these functions has their own characteristic scale degrees, with their own characteristic tendencies. And each of these functions tend to participate in certain kinds of chord progressions more than others.
@@ -46,6 +49,7 @@ Interestingly, in common-practice music, a chord's function can be determined so
 
 The syntactic properties of these functions will be covered elsewhere. What follows simply explains how to determine the function of a chord in common-practice music with greater specificity.
 
+(topic-037-2)=
 ## Finding the function of a chord
 
 Each of the three harmonic functions — *tonic* (T), *subdominant* (S), and *dominant* (D) — have characteristic scale degrees. Tonic's characteristic scale degrees are 1, 3, 5, 6, and 7. Subdominant's characteristic scale degrees are 1, 2, 3, 4, and 6. Dominant's characteristic scale degrees are 2, 4, 5, 6, and 7.
@@ -75,6 +79,7 @@ Also note that because the III<sup>7</sup> chord's scale-degrees do not wholly b
 
 [This handout](../assets/graphics/Handouts/HarmoniesByBassScaleDegree.pdf) will help you determine the function of a chord from the bass scale degree and/or the Roman numeral.
 
+(topic-037-3)=
 ## Labeling chords
 
 There are two ways in which we will label chords according to function. The first is to label chords with Roman numerals, thoroughbass figures, and functional labels. When doing so, place the appropriate Roman numeral *below* the bass line, the thoroughbass figure *above* the bass line (since it represents the upper voices), and place a functional label **T**/**S**/**D** below the Roman numeral (no **Tx**; simply call a **VI** chord **T**). For now this label can simply apply T, S, or D to individual chords; in the future, we will alter this practice slightly in order to show [functional prolongation](ch-039-harmonic-syntax2.md). The first example shows individual chord functions, and the second example shows functional prolongation.
@@ -94,3 +99,10 @@ Quinn also advocates using what I call *interpreted functional bass*. This nomen
 In this text, we primarily use the first method of Roman numerals and (prolonged) harmonic functions, since it is the most common in North American music theory. However, functional bass can be helpful for identifying categories of chords that belong together. For example, in a dictation or transcription task, we might hear *re* in the bass but not know what specific chord it is. If context tells us it is likely a dominant chord, rather than subdominant, we can label it **D2**. This rules out **II** (a subdominant chord) but keeps open multiple dominant options like **V<sup>6/4</sup>** or **VII<sup>6</sup>** until we are able to make a final determination. Similarly, when composing, there are patterns that might take an **S4**, with the specific chord (**IV** or **II<sup>6</sup>**) determined by voice-leading rather than harmonic syntax, but where a **D4** chord (**V<sup>4/2</sup>**) would be syntactically inappropriate, regardless of voice-leading.
 
 Thus, when referring to specific chords, we will use Roman numerals to label the chords and functional labels to interpret their role in context. When referring to broader categories of chords, we will more often use functional bass.
+
+(check-037)=
+## Before you move on
+
+What makes a chord sound like a preparation for the dominant?
+
+Next · [Harmonic syntax - the idealized phrase](ch-038-harmonic-syntax1.md)

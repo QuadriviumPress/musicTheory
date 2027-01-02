@@ -4,12 +4,15 @@ title: "Beams and borrowed divisions"
 
 # Beams and borrowed divisions
 
+[Beams](#topic-007-1) · [Before you move on](#check-007)
+
 ```{tip} As you read
 :class: qp-chapter
 
 Redraw the beams in one measure to make the main beats visible. Keep every duration unchanged.
 ```
 
+(topic-007-1)=
 ## Beams
 
 It's important to remember that notation is intended to be read by performers. You should always strive to make your notation as easy to interpret as possible. Part of this includes grouping the rhythms such that they convey the beat unit and the beat division. *Beams* are used to group any notes at the beat division level or shorter that fall within the same beat. 
@@ -33,3 +36,10 @@ Typically, a meter is defined by the presence of a consistent beat division: div
 Likewise, *duplets* can be imported from simple meter into a compound meter.
 
 <a href="../assets/graphics/duplets.png"><img alt="Brackets marked 2 divide a dotted-quarter beat in six-eight time into two equal parts." src="../assets/graphics/duplets.png" width="70%"></a>
+
+(check-007)=
+## Before you move on
+
+How can beaming make the beat easier to see?
+
+Next · [Pitches and octave designations](ch-008-pitches.md)

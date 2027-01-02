@@ -4,6 +4,8 @@ title: "The blues progression"
 
 # The blues progression
 
+[Before you move on](#check-102)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -35,3 +37,10 @@ A straight 12-bar blues progression can be found in “Hound Dog” by Elvis Pre
 “Surfin’ USA” by the Beach Boys presents a 16-bar blues strophe with the two first phrases each beginning on two bars of V before two bars of I (V / I / instead of I / / / ).
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:6uixBHa9scQ9egf3EAYmVK" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br>
+
+(check-102)=
+## Before you move on
+
+Mark the places where the harmony changes in a blues cycle.
+
+Next · [The lament progression](ch-103-pop-rock-harmony-lament.md)

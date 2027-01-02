@@ -4,6 +4,8 @@ title: "Pop/rock tonality with modal borrowing"
 
 # Pop/rock tonality with modal borrowing
 
+[Before you move on](#check-109)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -19,3 +21,10 @@ Radiohead's "Everything in its Right Place" mixes elements of major-key tonality
 The Rolling Stones' "Brown Sugar" is firmly in a major key, largely built on **I**, **IV**, and **V**, but regularly borrows from Aeolian for its **flat-VI flat-VII I** progression, heard clearly at the end of the instrumental introduction.
 
 <iframe class="spotify" src="https://embed.spotify.com/?uri=spotify:track:6qiVgv4lsideE8c1Bxc867" frameborder="0" allowtransparency="true"></iframe>
+
+(check-109)=
+## Before you move on
+
+Which chord suggests borrowing from a parallel mode?
+
+Next · [Blues-based pop/rock tonality](ch-110-pop-rock-harmony-everett-system4.md)
