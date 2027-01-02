@@ -4,7 +4,7 @@ title: "Meter and time signatures"
 
 # Meter and time signatures
 
-[Examples](#review-004-practice) · [Before you move on](#check-004)
+[Examples](#review-004-practice) · [Grouping six eighth notes](#worked-02) · [Before you move on](#check-004)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -111,6 +111,27 @@ Following are the musical examples referenced in the above videos:
 <iframe src="https://embed.spotify.com/?uri=spotify:track:70TI9J2rsGIuXyFqVzOswh" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><p class="caption">Sonata No. 14 in C-sharp Minor, Op. 27, No. 2, "Moonlight," Movement I., Ludwig van Beethoven</p>
 
 <iframe src="https://embed.spotify.com/?uri=spotify:track:6M1Eo5wuTl8f5qbpLCuph0" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><p class="caption">St. Matthew Passion, No. 1, Chorus, "Kommt, ihr Töchter, helft mir klagen," J.S. Bach</p>
+
+(worked-02)=
+## Grouping six eighth notes
+
+**Quick reference** — In a typical 6/8 measure, two main beats each divide into three eighth notes. In 3/4, three beats each divide into two.
+
+```{admonition} Worked example
+**Problem** — Which meter fits six equal eighth notes with main accents on the first and fourth?
+
+**Strategy** — Count the subdivisions between the main accents.
+
+**Solution** — Each group contains three eighth notes. Two such groups suggest 6/8.
+
+**Check** — Two dotted quarters fill exactly six eighth notes.
+```
+
+```{warning} Common mistake
+A count of six written notes alone cannot settle the meter. Listen for the grouping across several measures.
+```
+
+**Explore further** — See [recognizing meter by ear](https://quadriviumpress.com/understandingMusicTheory/ch-09-meter/) in *Understanding Music Theory*.
 
 (check-004)=
 ## Before you move on

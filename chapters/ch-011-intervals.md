@@ -4,7 +4,7 @@ title: "Intervals and dyads"
 
 # Intervals and dyads
 
-[Chromatic intervals](#topic-011-1) · [Before you move on](#check-011)
+[Chromatic intervals](#topic-011-1) · [Spelling a fourth](#worked-09) · [Before you move on](#check-011)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -155,6 +155,27 @@ All other *harmonic* intervals are *dissonant*, and must be employed in very spe
 [compound]: ../assets/graphics/intervals/compound.png
 [inversion]: ../assets/graphics/intervals/inversion.png
 [intervalChart]: ../assets/graphics/intervals/intervalTable.png
+
+(worked-09)=
+## Spelling a fourth
+
+**Quick reference** — The letter span determines the interval number. Semitone distance helps determine its quality.
+
+```{admonition} Worked example
+**Problem** — What ascending interval runs from C to F sharp in the same octave?
+
+**Strategy** — Count the letter names inclusively, then compare with a perfect fourth.
+
+**Solution** — C through F spans four letters. F sharp is one semitone above F, so the interval is an augmented fourth.
+
+**Check** — It spans six semitones, one more than a perfect fourth.
+```
+
+```{warning} Common mistake
+C to G flat also spans six semitones on a piano, but its five letters make it a diminished fifth.
+```
+
+**Explore further** — See [interval names and qualities](https://quadriviumpress.com/understandingMusicTheory/ch-32-interval/) in *Understanding Music Theory*.
 
 (check-011)=
 ## Before you move on

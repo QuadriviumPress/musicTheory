@@ -35,6 +35,8 @@ or [write a first-species counterpoint](#review-020-practice).
 The text is licensed under [CC BY-SA 4.0](LICENSE-CONTENT.md), so it can be
 shared and adapted with attribution under the same license.
 
+**Worked examples** · [Grouping six eighth notes](chapters/ch-004-meter.md#worked-02) · [Spelling a fourth](chapters/ch-011-intervals.md#worked-09) · [Finding the root in an inversion](chapters/ch-013-triads.md#worked-11)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

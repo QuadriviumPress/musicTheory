@@ -4,7 +4,7 @@ title: "Triads and seventh chords"
 
 # Triads and seventh chords
 
-[Identifying and labeling triads](#topic-013-1) · [Building a triad](#topic-013-3) · [Seventh chords](#topic-013-5) · [Before you move on](#check-013)
+[Identifying and labeling triads](#topic-013-1) · [Building a triad](#topic-013-3) · [Seventh chords](#topic-013-5) · [Finding the root in an inversion](#worked-11) · [Before you move on](#check-013)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -163,6 +163,27 @@ Note that major-seventh and dominant-seventh chords have the same Roman numeral 
 [triads]: ../assets/graphics/triadsSeventhChords/triads.png
 [triads-LS]: ../assets/graphics/triadsSeventhChords/triads-LS.png
 [circleOfThirds-seventhRTFS]: ../assets/graphics/triadsSeventhChords/circleOfThirds-seventhRTFS.svg
+
+(worked-11)=
+## Finding the root in an inversion
+
+**Quick reference** — Stack the pitch names in thirds to find the root. The lowest sounding pitch determines the inversion.
+
+```{admonition} Worked example
+**Problem** — A chord contains E in the bass with G and C above. What is the triad and inversion?
+
+**Strategy** — Reorder the names without changing their spellings.
+
+**Solution** — C, E and G form a major third followed by a minor third. E is the third of C major, so this is first inversion.
+
+**Check** — The root-to-fifth span C to G is a perfect fifth.
+```
+
+```{warning} Common mistake
+The bass need not be the root. Keep track of the original bass while restacking the chord.
+```
+
+**Explore further** — See [naming triads](https://quadriviumpress.com/understandingMusicTheory/ch-37-naming-triads/) in *Understanding Music Theory*.
 
 (check-013)=
 ## Before you move on
